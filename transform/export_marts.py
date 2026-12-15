@@ -1,6 +1,6 @@
 """Export the dbt marts from DuckDB to sorted CSV files in data/marts/.
 
-The dashboards read these CSVs (Streamlit directly, Tableau through Google Sheets).
+The Streamlit dashboard reads these CSVs.
 CSV rather than the .duckdb file, because a DuckDB file's bytes change on every
 build even when the data doesn't. Sorted CSVs are byte-identical when the data is
 the same, which keeps the daily commit idempotent and the diffs readable.
@@ -41,7 +41,7 @@ def export(db_path: Path = DB_PATH, out_dir: Path = OUT_DIR) -> list[Path]:
     written = []
     for table, keys in TABLES.items():
         cols = [r[0] for r in con.execute(f"describe marts.{table}").fetchall()]
-        # Lists (e.g. event_points) become "18|20|0" so they survive CSV and Sheets.
+        # Lists (e.g. event_points) become "18|20|0" so they survive CSV.
         select = ", ".join(
             f"array_to_string({c}, '|') as {c}" if c == "event_points" else c for c in cols
         )

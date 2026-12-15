@@ -1,11 +1,11 @@
 # HSBC SVNS Sevens Dashboard
 
 An end-to-end data project on the HSBC SVNS rugby sevens series: men's and women's, SVNS and SVNS 2.
-A daily pipeline pulls match data, models it with dbt and DuckDB, and feeds two dashboards: Streamlit and Tableau Public.
+A daily pipeline pulls match data, models it with dbt and DuckDB, and feeds a Streamlit dashboard.
 
-> Status: **Phase 4 of 6, Streamlit dashboard.** Ingest, dbt models and the Streamlit app are done. Tableau Public is next.
+> Status: ingest, dbt models and the Streamlit dashboard are live and refresh daily.
 
-## What the dashboards show
+## What the dashboard shows
 
 - **Standings**, with a podium strip (1st, 2nd and 3rd at every tournament) and a medal table
 - **Point leaders**: points, tries and conversions per player, sortable by any column
@@ -15,8 +15,8 @@ A daily pipeline pulls match data, models it with dbt and DuckDB, and feeds two 
 ## Architecture
 
 ```
-svns.com JSON API ──► Python ingest ──► raw JSON ──► DuckDB + dbt ──► Streamlit
-   (daily, GitHub Actions)              (data/raw)     (marts)     └─► Google Sheets ──► Tableau Public
+svns.com JSON API ──► Python ingest ──► raw JSON ──► DuckDB + dbt ──► CSV marts ──► Streamlit
+   (daily, GitHub Actions)              (data/raw)     (models)      (data/marts)
 ```
 
 | Layer | Tool |
@@ -24,7 +24,7 @@ svns.com JSON API ──► Python ingest ──► raw JSON ──► DuckDB + 
 | Ingest | Python (`requests`) |
 | Storage | Raw JSON files + DuckDB |
 | Transform | dbt-duckdb |
-| Dashboards | Streamlit, Tableau Public (through Google Sheets) |
+| Dashboard | Streamlit (Community Cloud) |
 | Orchestration | GitHub Actions, daily at 06:00 UTC |
 
 ## Data model
