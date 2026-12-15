@@ -15,7 +15,7 @@ import streamlit as st
 
 from data import CHAMPIONSHIP_DATE, COMPETITIONS, GENDERS, load, logo_data_uri, team_style
 
-st.set_page_config(page_title="HSBC SVNS Sevens Dashboard", page_icon="🏉", layout="wide")
+st.set_page_config(page_title="HSBC SVNS Dashboard", page_icon="🏉", layout="wide")
 
 MEDALS = {1: "🥇", 2: "🥈", 3: "🥉"}
 STAR = ("M0,-1L0.2245,-0.309L0.9511,-0.309L0.3633,0.118L0.5878,0.809L0,0.382L-0.5878,0.809"
@@ -415,6 +415,8 @@ def scorers_chart(p: pd.DataFrame, key: str, title: str, n: int = 10, badges: bo
     top["cons_text"] = top["conversions"].astype(str) + " (" + (top["conversions"] * 2).astype(str) + " pts)"
     attempts = top["conversions"] + top["missed_conversions"]
     top["conv_pct"] = (top["conversions"] / attempts.where(attempts > 0)).fillna(0)
+    # No attempts means no rate, not 0%.
+    top["conv_text"] = (top["conv_pct"] * 100).round().astype(int).astype(str).add("%").where(attempts > 0, "N/A")
     top["label"] = top["value"].astype(str)
     if metric == "conversions":
         top["label"] = top["label"] + "  (" + (top["conv_pct"] * 100).round().astype(int).astype(str) + "%)"
@@ -432,7 +434,7 @@ def scorers_chart(p: pd.DataFrame, key: str, title: str, n: int = 10, badges: bo
     tooltip = [alt.Tooltip("player_name:N", title="Player"), alt.Tooltip("team_name:N", title="Team"),
                alt.Tooltip("points:Q", title="Points"),
                alt.Tooltip("tries_text:N", title="Tries"), alt.Tooltip("cons_text:N", title="Conversions"),
-               alt.Tooltip("conv_pct:Q", title="Conversion %", format=".0%")]
+               alt.Tooltip("conv_text:N", title="Conversion %")]
     bars = alt.Chart(top).mark_bar(cornerRadiusEnd=4, strokeWidth=1).encode(
         x=x, y=y, color=alt.Color("colour:N", scale=None), stroke=alt.Stroke("outline:N", scale=None),
         tooltip=tooltip)
@@ -474,7 +476,7 @@ def results_tab(comp: str, gender: str, leg: str, event_id: str | None) -> None:
 
 
 def main_page() -> None:
-    st.title("🏉 HSBC SVNS Sevens Dashboard")
+    st.title("🏉 HSBC SVNS Dashboard")
     st.caption("Standings, point leaders and team pages for the 2026/27 HSBC SVNS series, refreshed daily.")
 
     c1, c2 = st.columns([2, 1])

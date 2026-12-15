@@ -46,12 +46,6 @@ jobs:
           python -m transform.export_marts
           git diff --exit-code -- data
 
-      # Added in a later phase:
-      # - name: Export marts to Google Sheets for Tableau
-      #   env:
-      #     GOOGLE_SERVICE_ACCOUNT_JSON: ${{ secrets.GOOGLE_SERVICE_ACCOUNT_JSON }}
-      #   run: python -m export.to_sheets
-
       - name: Commit refreshed data if anything changed
         run: |
           git config user.name "github-actions[bot]"

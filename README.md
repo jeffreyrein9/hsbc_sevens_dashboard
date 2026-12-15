@@ -1,22 +1,22 @@
-# HSBC SVNS Sevens Dashboard
+# HSBC SVNS Dashboard
 
 An end-to-end data project on the HSBC SVNS rugby sevens series: men's and women's, SVNS and SVNS 2.
-A daily pipeline pulls match data, models it with dbt and DuckDB, and feeds two dashboards: Streamlit and Tableau Public.
+A daily pipeline pulls match data, models it with dbt and DuckDB, and feeds a Streamlit dashboard.
 
-> Status: **Phase 4 of 6, Streamlit dashboard.** Ingest, dbt models and the Streamlit app are done. Tableau Public is next.
+> Status: ingest, dbt models and the Streamlit dashboard are live and refresh daily.
 
-## What the dashboards show
+## What the dashboard shows
 
-- **Standings**, with a podium strip (1st, 2nd and 3rd at every tournament) and a medal table
-- **Point leaders**: points, tries and conversions per player, sortable by any column
-- **Team pages**: players, record, and an opponent summary (W-L, points for, against, differential)
-- **Filters**: competition (SVNS / SVNS 2 / Championship, which is coming in April 2027) and Men's / Women's
+- **Filters** at the top: competition (SVNS / SVNS 2 / Championship, coming in April 2027), Men's / Women's, and **Season or a single leg** (Dubai, Cape Town, ...). The leg filter changes every tab.
+- **Standings:** the top 3 at the latest tournament, a medal table, the series table and **"The race so far"**, a line chart of series points after each leg with one team highlighted. For a single leg it shows that tournament's podium and final placings.
+- **Point leaders:** a top-10 chart (by points, tries or conversions) and a table of every player, sortable by clicking any header.
+- **Team pages:** a banner in the team's colours with its flag, plus KPI cards, the race chart with the team highlighted, its top scorers, players and record against each opponent. Picking a leg, or clicking its dot on the race chart, filters the whole page to that tournament.
 
 ## Architecture
 
 ```
-svns.com JSON API ──► Python ingest ──► raw JSON ──► DuckDB + dbt ──► Streamlit
-   (daily, GitHub Actions)              (data/raw)     (marts)     └─► Google Sheets ──► Tableau Public
+svns.com JSON API ──► Python ingest ──► raw JSON ──► DuckDB + dbt ──► CSV marts ──► Streamlit
+   (daily, GitHub Actions)              (data/raw)     (models)      (data/marts)
 ```
 
 | Layer | Tool |
@@ -24,12 +24,12 @@ svns.com JSON API ──► Python ingest ──► raw JSON ──► DuckDB + 
 | Ingest | Python (`requests`) |
 | Storage | Raw JSON files + DuckDB |
 | Transform | dbt-duckdb |
-| Dashboards | Streamlit, Tableau Public (through Google Sheets) |
+| Dashboard | Streamlit (Community Cloud) |
 | Orchestration | GitHub Actions, daily at 06:00 UTC |
 
 ## Data model
 
-dbt builds everything from the raw JSON, in two layers. Staging models flatten the API responses, and the marts feed the dashboards.
+dbt builds everything from the raw JSON, in two layers. Staging models flatten the API responses, and the marts feed the dashboard.
 
 | Model | Grain | Used for |
 | --- | --- | --- |
@@ -39,9 +39,9 @@ dbt builds everything from the raw JSON, in two layers. Staging models flatten t
 | `fact_team_match` | team × match (each match twice, once from each side) | team pages |
 | `fact_player_match` | player × match (whole matchday squad) | player stats |
 | `mart_standings` | team × competition × season | standings, with W-L, points difference and medals |
-| `mart_player_leaders` | player × competition × season | sortable point leaders |
+| `mart_player_leaders` | player × competition × season | point leaders (season view) |
 | `mart_head_to_head` | team × opponent | opponent summaries |
-| `mart_finishes` | team × tournament (every team's finishing place) | podium strip, medal table, team finishing history |
+| `mart_finishes` | team × tournament (every team's finishing place) | podiums, medal table, race chart, team finishes |
 
 There are 46 dbt tests: unique and not-null keys, plus data checks such as:
 - a player's points equal 5 per try + 2 per conversion (+ 3 per penalty or drop goal)
@@ -51,7 +51,7 @@ There are 46 dbt tests: unique and not-null keys, plus data checks such as:
 - finishing places agree with the official series points (a better finish never earns fewer points)
 - anyone who scored was in the matchday squad
 
-The marts are exported to sorted CSVs in `data/marts/`, and the dashboards read those.
+The marts are exported to sorted CSVs in `data/marts/`, and the dashboard reads those.
 
 ## Streamlit dashboard
 
@@ -59,12 +59,18 @@ The marts are exported to sorted CSVs in `data/marts/`, and the dashboards read 
 streamlit run app/streamlit_app.py      # from the repo root, opens http://localhost:8501
 ```
 
-- **Main page:** Competition (SVNS / SVNS 2 / Championship) and Men's / Women's filters, then three tabs:
-  - **Standings:** top 3 at each tournament, a medal table, and the series table with points per tournament, W-L and points difference
-  - **Point leaders:** every player's matches, starts, replacement and non-playing-reserve selections, points, tries, conversions and conversion %, sortable by any column, with search, team and minimum-points filters
-  - **Results:** every match of a chosen tournament
-- **Team pages:** click a team, or a player's row, to open the team's page. It has a banner in the team's colours with its logo (from `app/logos/`, or a badge with the abbreviation until one is added), and shows key numbers, finishing places, players, record against each opponent and results. Links are shareable, e.g. `?team=2413`.
-- Team colours live in `data/seeds/team_styles.csv`. To add logos, see `app/logos/README.md`.
+- **Main page:** competition, Men's / Women's and Season / leg pickers, then three tabs:
+  - **Standings:** "Top 3 at {latest tournament}", a medal table, the series table (series points per leg, played, won, lost, PF, PA, PD) and "The race so far". Team buttons choose which team's line is coloured.
+  - **Point leaders:** a top-10 bar chart with a Points / Tries / Conversions picker. The tooltip gives tries and conversions with the points they earned, plus conversion % (N/A when a player has no attempts). Below it is a table of matches, starts, points, tries, conversions and conversion %, with search, team and minimum-points filters. Click a header to sort, and click it again to flip the order.
+  - **Results:** every match of a tournament.
+- **Team pages:** click a team name anywhere to open its page (links are shareable, e.g. `?team=2413`). Each page has:
+  - a banner in the team's colours with its flag
+  - a Season / leg picker that drives the KPI cards (series points, W-L, PF, PA, PD, podiums or finish)
+  - the race chart with this team highlighted; click a dot to pick that tournament, which gets a star
+  - top scorers in the team's colour, a players table, that tournament's matches, and the record against each opponent
+- **What counts as a match:** the API lists each matchday squad (starters, replacements and travelling reserves) but not minutes played. "Matches" counts games where a player was named in the matchday 12.
+- **Team colours** live in `data/seeds/team_styles.csv`, along with each team's country code. Flags are SVGs in `app/flags/`, from [flag-icons](https://github.com/lipis/flag-icons) (MIT licence).
+- **Tables** are drawn as HTML rather than Streamlit's grid, so headers and values can be centred together.
 
 **Deploying (free):** on [Streamlit Community Cloud](https://share.streamlit.io), choose **Create app**, pick this repo and branch `main`, and set the main file to `app/streamlit_app.py`. It redeploys on every push, including the daily data commit.
 
