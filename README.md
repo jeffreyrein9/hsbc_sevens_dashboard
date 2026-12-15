@@ -3,6 +3,8 @@
 An end-to-end data project on the HSBC SVNS rugby sevens series: men's and women's, SVNS and SVNS 2.
 A daily pipeline pulls match data, models it with dbt and DuckDB, and feeds a Streamlit dashboard.
 
+**▶ Live dashboard: [hsbcsevensdashboard-xzxkw8gju6mejgnmk3ebmt.streamlit.app](https://hsbcsevensdashboard-xzxkw8gju6mejgnmk3ebmt.streamlit.app/)**
+
 > Status: ingest, dbt models and the Streamlit dashboard are live and refresh daily.
 
 ## What the dashboard shows
