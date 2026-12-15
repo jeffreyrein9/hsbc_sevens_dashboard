@@ -1,0 +1,1716 @@
+{
+  "mascots": null,
+  "match": {
+    "attendance": null,
+    "competition": "Women's Sevens Series 2027",
+    "description": "Match 1",
+    "eventPhase": "Pool B",
+    "eventPhaseId": {
+      "subType": "B",
+      "type": "Pool"
+    },
+    "events": [
+      {
+        "abbr": "Cape Town",
+        "altId": "26a10704-1b2c-4ae5-84ea-313302343337",
+        "end": {
+          "gmtOffset": 2.0,
+          "label": "2026-12-06",
+          "millis": 1796515200000
+        },
+        "eventStatus": {
+          "eventStatusID": 1,
+          "eventStatusName": "Scheduled"
+        },
+        "id": "26a10704-1b2c-4ae5-84ea-313302343337",
+        "impactPlayers": null,
+        "label": "Women's Sevens Series 2027",
+        "metadata": {},
+        "rankingsWeight": 0.0,
+        "seriesAltId": null,
+        "seriesId": null,
+        "sport": "wrs",
+        "start": {
+          "gmtOffset": 2.0,
+          "label": "2026-12-05",
+          "millis": 1796428800000
+        },
+        "teamPerformances": null,
+        "winningTeam": null
+      }
+    ],
+    "kc": null,
+    "matchAltId": "68022e24-3473-4139-a64e-3fdb4c27da84",
+    "matchId": "68022e24-3473-4139-a64e-3fdb4c27da84",
+    "outcome": "A",
+    "rankingsWeight": null,
+    "scores": [
+      26,
+      12
+    ],
+    "sport": "wrs",
+    "status": "C",
+    "teams": [
+      {
+        "abbreviation": "USA",
+        "altId": "cc8bb81f-30ab-4536-be0f-d57b2532d83f",
+        "annotations": null,
+        "countryCode": null,
+        "id": "3974",
+        "metadata": {},
+        "name": "USA 7s"
+      },
+      {
+        "abbreviation": "CAN",
+        "altId": "41455e60-9f24-4c05-ae3b-99d65e12837a",
+        "annotations": null,
+        "countryCode": null,
+        "id": "3929",
+        "metadata": {},
+        "name": "Canada 7s"
+      }
+    ],
+    "time": {
+      "gmtOffset": 2.0,
+      "label": "2026-12-05",
+      "millis": 1796459400000
+    },
+    "venue": {
+      "altId": "15911ec1-b442-4ed3-842d-a8d92b2653a5",
+      "city": "Cape Town",
+      "country": "South Africa",
+      "id": "1144",
+      "name": "DHL Stadium"
+    },
+    "weather": {
+      "matchMaxTemperature": null,
+      "matchMinTemperature": null,
+      "matchPitchConditions": null,
+      "matchWeather": null,
+      "matchWindConditions": null
+    }
+  },
+  "motm": {
+    "motm": null,
+    "nominees": []
+  },
+  "officials": [
+    {
+      "official": {
+        "altId": "ed133257-d6b2-401a-991d-726bda037c57",
+        "caps": null,
+        "country": "New Zealand",
+        "dob": null,
+        "dod": null,
+        "firstMatch": null,
+        "gender": "F",
+        "hallOfFameInducted": null,
+        "hasBeenImpactPlayer": false,
+        "hasBeenPlayerOfFinal": false,
+        "hasLeftSquad": null,
+        "height": 0,
+        "id": "ed133257-d6b2-401a-991d-726bda037c57",
+        "isForward": null,
+        "isPlayerOfTheMatch": null,
+        "isPlayerOfTheMatchNominee": null,
+        "isReplacement": null,
+        "lastMatch": null,
+        "maiden": null,
+        "name": {
+          "display": "Chloe Sampson",
+          "first": {
+            "known": null,
+            "official": "Chloe"
+          },
+          "initials": "C",
+          "last": {
+            "known": null,
+            "official": "Sampson"
+          }
+        },
+        "nickname": null,
+        "pob": null,
+        "role": null,
+        "weight": 0
+      },
+      "position": "Referee"
+    }
+  ],
+  "teams": [
+    {
+      "disciplinary": {
+        "RC": [],
+        "YC": []
+      },
+      "scoring": {
+        "Con": [
+          {
+            "group": null,
+            "info": [],
+            "link": null,
+            "phase": "L1",
+            "playerAltId": "8ce56c50-4b98-4133-9da8-20e46af235c6",
+            "playerId": "8ce56c50-4b98-4133-9da8-20e46af235c6",
+            "points": null,
+            "position": {
+              "ex": null,
+              "ey": null,
+              "m": null,
+              "x": null,
+              "y": null
+            },
+            "teamIndex": 1,
+            "time": {
+              "label": "02:35",
+              "secs": 155
+            },
+            "timestamp": {
+              "gmtOffset": 0.0,
+              "label": "2026-12-05",
+              "millis": 1796459557266
+            },
+            "type": "C2",
+            "typeLabel": "Conversion"
+          },
+          {
+            "group": null,
+            "info": [],
+            "link": null,
+            "phase": "L2",
+            "playerAltId": "406c3d9e-034f-4dbb-9738-2aa23b4654cb",
+            "playerId": "59473",
+            "points": null,
+            "position": {
+              "ex": null,
+              "ey": null,
+              "m": null,
+              "x": null,
+              "y": null
+            },
+            "teamIndex": 1,
+            "time": {
+              "label": "08:05",
+              "secs": 485
+            },
+            "timestamp": {
+              "gmtOffset": 0.0,
+              "label": "2026-12-05",
+              "millis": 1796460126730
+            },
+            "type": "C2",
+            "typeLabel": "Conversion"
+          },
+          {
+            "group": null,
+            "info": [],
+            "link": null,
+            "phase": "L2",
+            "playerAltId": "406c3d9e-034f-4dbb-9738-2aa23b4654cb",
+            "playerId": "59473",
+            "points": null,
+            "position": {
+              "ex": null,
+              "ey": null,
+              "m": null,
+              "x": null,
+              "y": null
+            },
+            "teamIndex": 1,
+            "time": {
+              "label": "10:35",
+              "secs": 635
+            },
+            "timestamp": {
+              "gmtOffset": 0.0,
+              "label": "2026-12-05",
+              "millis": 1796460277256
+            },
+            "type": "C2",
+            "typeLabel": "Conversion"
+          }
+        ],
+        "Pen": [],
+        "Try": [
+          {
+            "group": null,
+            "info": [],
+            "link": null,
+            "phase": "L1",
+            "playerAltId": "3b3ed238-a67c-482b-854c-02f79e158ac9",
+            "playerId": "3b3ed238-a67c-482b-854c-02f79e158ac9",
+            "points": null,
+            "position": {
+              "ex": null,
+              "ey": null,
+              "m": null,
+              "x": null,
+              "y": null
+            },
+            "teamIndex": 1,
+            "time": {
+              "label": "02:10",
+              "secs": 130
+            },
+            "timestamp": {
+              "gmtOffset": 0.0,
+              "label": "2026-12-05",
+              "millis": 1796459534853
+            },
+            "type": "T5",
+            "typeLabel": "Try"
+          },
+          {
+            "group": null,
+            "info": [],
+            "link": null,
+            "phase": "L1",
+            "playerAltId": "f95bad07-b87a-4005-b9cd-3e9d4684d7d1",
+            "playerId": "76273",
+            "points": null,
+            "position": {
+              "ex": null,
+              "ey": null,
+              "m": null,
+              "x": null,
+              "y": null
+            },
+            "teamIndex": 1,
+            "time": {
+              "label": "07:10",
+              "secs": 430
+            },
+            "timestamp": {
+              "gmtOffset": 0.0,
+              "label": "2026-12-05",
+              "millis": 1796459885390
+            },
+            "type": "T5",
+            "typeLabel": "Try"
+          },
+          {
+            "group": null,
+            "info": [],
+            "link": null,
+            "phase": "L2",
+            "playerAltId": "c3bc0460-d900-4e51-9ef0-6a94340aa12a",
+            "playerId": "c3bc0460-d900-4e51-9ef0-6a94340aa12a",
+            "points": null,
+            "position": {
+              "ex": null,
+              "ey": null,
+              "m": null,
+              "x": null,
+              "y": null
+            },
+            "teamIndex": 1,
+            "time": {
+              "label": "07:35",
+              "secs": 455
+            },
+            "timestamp": {
+              "gmtOffset": 0.0,
+              "label": "2026-12-05",
+              "millis": 1796460100486
+            },
+            "type": "T5",
+            "typeLabel": "Try"
+          },
+          {
+            "group": null,
+            "info": [],
+            "link": null,
+            "phase": "L2",
+            "playerAltId": "3990bc98-b2c3-490e-b3ec-2d04c9e4327f",
+            "playerId": "3990bc98-b2c3-490e-b3ec-2d04c9e4327f",
+            "points": null,
+            "position": {
+              "ex": null,
+              "ey": null,
+              "m": null,
+              "x": null,
+              "y": null
+            },
+            "teamIndex": 1,
+            "time": {
+              "label": "10:05",
+              "secs": 605
+            },
+            "timestamp": {
+              "gmtOffset": 0.0,
+              "label": "2026-12-05",
+              "millis": 1796460251486
+            },
+            "type": "T5",
+            "typeLabel": "Try"
+          }
+        ],
+        "dropGoals": []
+      },
+      "teamList": {
+        "captainAltIds": null,
+        "captainIds": [
+          "bc22884e-6606-4a4d-a3c0-05379dfee4f7"
+        ],
+        "list": [
+          {
+            "number": "1",
+            "order": 30,
+            "player": {
+              "altId": "0211633b-78a5-43ea-b1b1-0fca182bc447",
+              "caps": 0,
+              "country": "United States",
+              "dob": {
+                "gmtOffset": 0.0,
+                "label": "2000-03-25",
+                "millis": 953942400000
+              },
+              "dod": null,
+              "firstMatch": null,
+              "gender": "F",
+              "hallOfFameInducted": null,
+              "hasBeenImpactPlayer": true,
+              "hasBeenPlayerOfFinal": true,
+              "hasLeftSquad": false,
+              "height": 162,
+              "id": "71764",
+              "isForward": false,
+              "isPlayerOfTheMatch": false,
+              "isPlayerOfTheMatchNominee": false,
+              "isReplacement": true,
+              "lastMatch": null,
+              "maiden": null,
+              "name": {
+                "display": "Ariana Ramsey",
+                "first": {
+                  "known": "Ariana",
+                  "official": "Ariana"
+                },
+                "initials": "A",
+                "last": {
+                  "known": "Ramsey",
+                  "official": "Ramsey"
+                }
+              },
+              "nickname": null,
+              "pob": "Pennsylvania, United States",
+              "role": "Player",
+              "weight": 63
+            },
+            "position": "Rep",
+            "positionLabel": "Replacement"
+          },
+          {
+            "number": "15",
+            "order": 30,
+            "player": {
+              "altId": "9c04d5ce-a033-489b-a55f-addb6610f973",
+              "caps": 0,
+              "country": "United States",
+              "dob": {
+                "gmtOffset": 0.0,
+                "label": "1999-08-06",
+                "millis": 933897600000
+              },
+              "dod": null,
+              "firstMatch": null,
+              "gender": "F",
+              "hallOfFameInducted": null,
+              "hasBeenImpactPlayer": false,
+              "hasBeenPlayerOfFinal": true,
+              "hasLeftSquad": false,
+              "height": 162,
+              "id": "72092",
+              "isForward": false,
+              "isPlayerOfTheMatch": false,
+              "isPlayerOfTheMatchNominee": false,
+              "isReplacement": true,
+              "lastMatch": null,
+              "maiden": null,
+              "name": {
+                "display": "Rachel Strasdas",
+                "first": {
+                  "known": "Rachel",
+                  "official": "Rachel"
+                },
+                "initials": "R",
+                "last": {
+                  "known": "Strasdas",
+                  "official": "Strasdas"
+                }
+              },
+              "nickname": null,
+              "pob": "Utah, United States",
+              "role": "Player",
+              "weight": 62
+            },
+            "position": "Rep",
+            "positionLabel": "Replacement"
+          },
+          {
+            "number": "26",
+            "order": 4,
+            "player": {
+              "altId": "73decd6d-3380-4d86-9877-2f5257876e8e",
+              "caps": 5,
+              "country": "United States",
+              "dob": {
+                "gmtOffset": 0.0,
+                "label": "2004-04-12",
+                "millis": 1081728000000
+              },
+              "dod": null,
+              "firstMatch": null,
+              "gender": "F",
+              "hallOfFameInducted": null,
+              "hasBeenImpactPlayer": false,
+              "hasBeenPlayerOfFinal": false,
+              "hasLeftSquad": false,
+              "height": null,
+              "id": "73decd6d-3380-4d86-9877-2f5257876e8e",
+              "isForward": false,
+              "isPlayerOfTheMatch": false,
+              "isPlayerOfTheMatchNominee": false,
+              "isReplacement": false,
+              "lastMatch": null,
+              "maiden": null,
+              "name": {
+                "display": "Ashley Cowdrey",
+                "first": {
+                  "known": "Ashley",
+                  "official": "Ashley Shannon"
+                },
+                "initials": "AS",
+                "last": {
+                  "known": "Cowdrey",
+                  "official": "Cowdrey"
+                }
+              },
+              "nickname": null,
+              "pob": null,
+              "role": "Player",
+              "weight": null
+            },
+            "position": "Bck",
+            "positionLabel": "Back"
+          },
+          {
+            "number": "22",
+            "order": 1,
+            "player": {
+              "altId": "3c6ac0a6-4f4b-4898-b93f-d6d416b04d63",
+              "caps": 1,
+              "country": "United States",
+              "dob": {
+                "gmtOffset": 0.0,
+                "label": "1998-05-22",
+                "millis": 895795200000
+              },
+              "dod": null,
+              "firstMatch": null,
+              "gender": "F",
+              "hallOfFameInducted": null,
+              "hasBeenImpactPlayer": false,
+              "hasBeenPlayerOfFinal": true,
+              "hasLeftSquad": false,
+              "height": 163,
+              "id": "73801",
+              "isForward": true,
+              "isPlayerOfTheMatch": false,
+              "isPlayerOfTheMatchNominee": false,
+              "isReplacement": false,
+              "lastMatch": null,
+              "maiden": null,
+              "name": {
+                "display": "Sammy Sullivan",
+                "first": {
+                  "known": "Sammy",
+                  "official": "Samantha Kate"
+                },
+                "initials": "SK",
+                "last": {
+                  "known": "Sullivan",
+                  "official": "Sullivan"
+                }
+              },
+              "nickname": null,
+              "pob": "Washington, United States",
+              "role": "Player",
+              "weight": 65
+            },
+            "position": "For",
+            "positionLabel": "Forward"
+          },
+          {
+            "number": "24",
+            "order": 4,
+            "player": {
+              "altId": "c3bc0460-d900-4e51-9ef0-6a94340aa12a",
+              "caps": 0,
+              "country": "United States",
+              "dob": {
+                "gmtOffset": 0.0,
+                "label": "2000-11-16",
+                "millis": 974332800000
+              },
+              "dod": null,
+              "firstMatch": null,
+              "gender": "F",
+              "hallOfFameInducted": null,
+              "hasBeenImpactPlayer": false,
+              "hasBeenPlayerOfFinal": true,
+              "hasLeftSquad": false,
+              "height": null,
+              "id": "c3bc0460-d900-4e51-9ef0-6a94340aa12a",
+              "isForward": false,
+              "isPlayerOfTheMatch": false,
+              "isPlayerOfTheMatchNominee": false,
+              "isReplacement": false,
+              "lastMatch": null,
+              "maiden": null,
+              "name": {
+                "display": "Su Adegoke",
+                "first": {
+                  "known": "Su",
+                  "official": "Susan Adesola"
+                },
+                "initials": "SA",
+                "last": {
+                  "known": "Adegoke",
+                  "official": "Adegoke"
+                }
+              },
+              "nickname": null,
+              "pob": null,
+              "role": "Player",
+              "weight": null
+            },
+            "position": "Bck",
+            "positionLabel": "Back"
+          },
+          {
+            "number": "67",
+            "order": 30,
+            "player": {
+              "altId": "797619f6-7161-4bac-a301-aa0f6f1ff4f5",
+              "caps": 0,
+              "country": "United States",
+              "dob": {
+                "gmtOffset": 0.0,
+                "label": "2008-03-25",
+                "millis": 1206403200000
+              },
+              "dod": null,
+              "firstMatch": null,
+              "gender": "F",
+              "hallOfFameInducted": null,
+              "hasBeenImpactPlayer": false,
+              "hasBeenPlayerOfFinal": false,
+              "hasLeftSquad": false,
+              "height": null,
+              "id": "797619f6-7161-4bac-a301-aa0f6f1ff4f5",
+              "isForward": false,
+              "isPlayerOfTheMatch": false,
+              "isPlayerOfTheMatchNominee": false,
+              "isReplacement": true,
+              "lastMatch": null,
+              "maiden": null,
+              "name": {
+                "display": "Fane Tausinga",
+                "first": {
+                  "known": "Fane",
+                  "official": "Fane Sinitalela"
+                },
+                "initials": "FS",
+                "last": {
+                  "known": "Tausinga",
+                  "official": "Tausinga"
+                }
+              },
+              "nickname": null,
+              "pob": null,
+              "role": "Player",
+              "weight": null
+            },
+            "position": "Rep",
+            "positionLabel": "Replacement"
+          },
+          {
+            "number": "13",
+            "order": 33,
+            "player": {
+              "altId": "49e851ed-373b-4b2d-9ca7-c550deea63d9",
+              "caps": 6,
+              "country": "United States",
+              "dob": {
+                "gmtOffset": 0.0,
+                "label": "1995-12-27",
+                "millis": 820022400000
+              },
+              "dod": null,
+              "firstMatch": null,
+              "gender": "F",
+              "hallOfFameInducted": null,
+              "hasBeenImpactPlayer": false,
+              "hasBeenPlayerOfFinal": true,
+              "hasLeftSquad": false,
+              "height": 162,
+              "id": "65040",
+              "isForward": false,
+              "isPlayerOfTheMatch": false,
+              "isPlayerOfTheMatchNominee": false,
+              "isReplacement": true,
+              "lastMatch": null,
+              "maiden": null,
+              "name": {
+                "display": "Sarah Levy",
+                "first": {
+                  "known": "Sarah",
+                  "official": "Sarah Iris"
+                },
+                "initials": "SI",
+                "last": {
+                  "known": "Levy",
+                  "official": "Levy"
+                }
+              },
+              "nickname": null,
+              "pob": null,
+              "role": "Player",
+              "weight": 63
+            },
+            "position": "NPR",
+            "positionLabel": "Non-Playing Reserve"
+          },
+          {
+            "number": "3",
+            "order": 30,
+            "player": {
+              "altId": "406c3d9e-034f-4dbb-9738-2aa23b4654cb",
+              "caps": 10,
+              "country": "United States",
+              "dob": {
+                "gmtOffset": 0.0,
+                "label": "1998-04-29",
+                "millis": 893808000000
+              },
+              "dod": null,
+              "firstMatch": null,
+              "gender": "F",
+              "hallOfFameInducted": null,
+              "hasBeenImpactPlayer": false,
+              "hasBeenPlayerOfFinal": true,
+              "hasLeftSquad": false,
+              "height": 160,
+              "id": "59473",
+              "isForward": false,
+              "isPlayerOfTheMatch": false,
+              "isPlayerOfTheMatchNominee": false,
+              "isReplacement": true,
+              "lastMatch": null,
+              "maiden": null,
+              "name": {
+                "display": "Kayla Canett",
+                "first": {
+                  "known": "Kayla",
+                  "official": "Kayla Merrill"
+                },
+                "initials": "KM",
+                "last": {
+                  "known": "Canett",
+                  "official": "Canett-Oca"
+                }
+              },
+              "nickname": null,
+              "pob": "California, United States",
+              "role": "Player",
+              "weight": 63
+            },
+            "position": "Rep",
+            "positionLabel": "Replacement"
+          },
+          {
+            "number": "12",
+            "order": 1,
+            "player": {
+              "altId": "bc22884e-6606-4a4d-a3c0-05379dfee4f7",
+              "caps": 0,
+              "country": "United States",
+              "dob": {
+                "gmtOffset": 0.0,
+                "label": "1994-10-14",
+                "millis": 782092800000
+              },
+              "dod": null,
+              "firstMatch": null,
+              "gender": "F",
+              "hallOfFameInducted": null,
+              "hasBeenImpactPlayer": true,
+              "hasBeenPlayerOfFinal": true,
+              "hasLeftSquad": false,
+              "height": 160,
+              "id": "65742",
+              "isForward": true,
+              "isPlayerOfTheMatch": false,
+              "isPlayerOfTheMatchNominee": false,
+              "isReplacement": false,
+              "lastMatch": null,
+              "maiden": null,
+              "name": {
+                "display": "Kristi Kirshe",
+                "first": {
+                  "known": "Kristi",
+                  "official": "Kristi Logan"
+                },
+                "initials": "KL",
+                "last": {
+                  "known": "Kirshe",
+                  "official": "Kirshe"
+                }
+              },
+              "nickname": null,
+              "pob": "Massachusetts, United States",
+              "role": "Player",
+              "weight": 65
+            },
+            "position": "For",
+            "positionLabel": "Forward"
+          },
+          {
+            "number": "4",
+            "order": 30,
+            "player": {
+              "altId": "3990bc98-b2c3-490e-b3ec-2d04c9e4327f",
+              "caps": 0,
+              "country": "United States",
+              "dob": {
+                "gmtOffset": 0.0,
+                "label": "2004-07-19",
+                "millis": 1090195200000
+              },
+              "dod": null,
+              "firstMatch": null,
+              "gender": "F",
+              "hallOfFameInducted": null,
+              "hasBeenImpactPlayer": false,
+              "hasBeenPlayerOfFinal": true,
+              "hasLeftSquad": false,
+              "height": null,
+              "id": "3990bc98-b2c3-490e-b3ec-2d04c9e4327f",
+              "isForward": false,
+              "isPlayerOfTheMatch": false,
+              "isPlayerOfTheMatchNominee": false,
+              "isReplacement": true,
+              "lastMatch": null,
+              "maiden": null,
+              "name": {
+                "display": "Sereana Vulaono",
+                "first": {
+                  "known": "Sereana",
+                  "official": "Sereana Cakau"
+                },
+                "initials": "SC",
+                "last": {
+                  "known": "Vulaono",
+                  "official": "Vulaono"
+                }
+              },
+              "nickname": null,
+              "pob": null,
+              "role": "Player",
+              "weight": null
+            },
+            "position": "Rep",
+            "positionLabel": "Replacement"
+          },
+          {
+            "number": "19",
+            "order": 4,
+            "player": {
+              "altId": "3b3ed238-a67c-482b-854c-02f79e158ac9",
+              "caps": 0,
+              "country": "United States",
+              "dob": {
+                "gmtOffset": 0.0,
+                "label": "2004-06-23",
+                "millis": 1087948800000
+              },
+              "dod": null,
+              "firstMatch": null,
+              "gender": "F",
+              "hallOfFameInducted": null,
+              "hasBeenImpactPlayer": false,
+              "hasBeenPlayerOfFinal": true,
+              "hasLeftSquad": false,
+              "height": null,
+              "id": "3b3ed238-a67c-482b-854c-02f79e158ac9",
+              "isForward": false,
+              "isPlayerOfTheMatch": false,
+              "isPlayerOfTheMatchNominee": false,
+              "isReplacement": false,
+              "lastMatch": null,
+              "maiden": null,
+              "name": {
+                "display": "Kaylen Thomas",
+                "first": {
+                  "known": "Kaylen",
+                  "official": "Kaylen Nicole"
+                },
+                "initials": "KN",
+                "last": {
+                  "known": "Thomas",
+                  "official": "Thomas"
+                }
+              },
+              "nickname": null,
+              "pob": "Tennessee, United States",
+              "role": "Player",
+              "weight": null
+            },
+            "position": "Bck",
+            "positionLabel": "Back"
+          },
+          {
+            "number": "28",
+            "order": 4,
+            "player": {
+              "altId": "8ce56c50-4b98-4133-9da8-20e46af235c6",
+              "caps": 8,
+              "country": "United States",
+              "dob": {
+                "gmtOffset": 0.0,
+                "label": "2005-09-19",
+                "millis": 1127088000000
+              },
+              "dod": null,
+              "firstMatch": null,
+              "gender": "F",
+              "hallOfFameInducted": null,
+              "hasBeenImpactPlayer": false,
+              "hasBeenPlayerOfFinal": true,
+              "hasLeftSquad": false,
+              "height": null,
+              "id": "8ce56c50-4b98-4133-9da8-20e46af235c6",
+              "isForward": false,
+              "isPlayerOfTheMatch": false,
+              "isPlayerOfTheMatchNominee": false,
+              "isReplacement": false,
+              "lastMatch": null,
+              "maiden": null,
+              "name": {
+                "display": "Sariah Ibarra",
+                "first": {
+                  "known": "Sariah",
+                  "official": "Sariah Dawsyn"
+                },
+                "initials": "SD",
+                "last": {
+                  "known": "Ibarra",
+                  "official": "Ibarra"
+                }
+              },
+              "nickname": null,
+              "pob": "California, United States",
+              "role": "Player",
+              "weight": null
+            },
+            "position": "Bck",
+            "positionLabel": "Back"
+          },
+          {
+            "number": "99",
+            "order": 1,
+            "player": {
+              "altId": "f95bad07-b87a-4005-b9cd-3e9d4684d7d1",
+              "caps": 5,
+              "country": "United States",
+              "dob": {
+                "gmtOffset": 0.0,
+                "label": "1999-11-04",
+                "millis": 941673600000
+              },
+              "dod": null,
+              "firstMatch": null,
+              "gender": "F",
+              "hallOfFameInducted": null,
+              "hasBeenImpactPlayer": false,
+              "hasBeenPlayerOfFinal": true,
+              "hasLeftSquad": false,
+              "height": 171,
+              "id": "76273",
+              "isForward": true,
+              "isPlayerOfTheMatch": false,
+              "isPlayerOfTheMatchNominee": false,
+              "isReplacement": false,
+              "lastMatch": null,
+              "maiden": null,
+              "name": {
+                "display": "Autumn Czaplicki",
+                "first": {
+                  "known": "Autumn",
+                  "official": "Autumn Lee"
+                },
+                "initials": "AL",
+                "last": {
+                  "known": "Czaplicki",
+                  "official": "Czaplicki"
+                }
+              },
+              "nickname": null,
+              "pob": "Pennsylvania, United States",
+              "role": "Player",
+              "weight": 77
+            },
+            "position": "For",
+            "positionLabel": "Forward"
+          }
+        ]
+      }
+    },
+    {
+      "disciplinary": {
+        "RC": [],
+        "YC": [
+          {
+            "group": null,
+            "info": [],
+            "link": null,
+            "phase": "L1",
+            "playerAltId": "b52935c4-7c3c-4437-8f1f-5868f7dc01c4",
+            "playerId": "75697",
+            "points": null,
+            "position": {
+              "ex": null,
+              "ey": null,
+              "m": null,
+              "x": null,
+              "y": null
+            },
+            "teamIndex": 0,
+            "time": {
+              "label": "02:10",
+              "secs": 130
+            },
+            "timestamp": {
+              "gmtOffset": 0.0,
+              "label": "2026-12-05",
+              "millis": 1796459940273
+            },
+            "type": "Yellow",
+            "typeLabel": "Yellow Card"
+          }
+        ]
+      },
+      "scoring": {
+        "Con": [
+          {
+            "group": null,
+            "info": [],
+            "link": null,
+            "phase": "L2",
+            "playerAltId": "dfb44095-2955-49b5-a922-b0dc413b742a",
+            "playerId": "62178",
+            "points": null,
+            "position": {
+              "ex": null,
+              "ey": null,
+              "m": null,
+              "x": null,
+              "y": null
+            },
+            "teamIndex": 0,
+            "time": {
+              "label": "09:25",
+              "secs": 565
+            },
+            "timestamp": {
+              "gmtOffset": 0.0,
+              "label": "2026-12-05",
+              "millis": 1796460214373
+            },
+            "type": "C2",
+            "typeLabel": "Conversion"
+          }
+        ],
+        "Pen": [],
+        "Try": [
+          {
+            "group": null,
+            "info": [],
+            "link": null,
+            "phase": "L1",
+            "playerAltId": "bde9ce8b-1f4d-4986-bc57-969d5da51070",
+            "playerId": "bde9ce8b-1f4d-4986-bc57-969d5da51070",
+            "points": null,
+            "position": {
+              "ex": null,
+              "ey": null,
+              "m": null,
+              "x": null,
+              "y": null
+            },
+            "teamIndex": 0,
+            "time": {
+              "label": "06:06",
+              "secs": 366
+            },
+            "timestamp": {
+              "gmtOffset": 0.0,
+              "label": "2026-12-05",
+              "millis": 1796459768620
+            },
+            "type": "T5",
+            "typeLabel": "Try"
+          },
+          {
+            "group": null,
+            "info": [],
+            "link": null,
+            "phase": "L2",
+            "playerAltId": "a91db181-0c4f-4fd0-b462-8596b1ef42b3",
+            "playerId": "a91db181-0c4f-4fd0-b462-8596b1ef42b3",
+            "points": null,
+            "position": {
+              "ex": null,
+              "ey": null,
+              "m": null,
+              "x": null,
+              "y": null
+            },
+            "teamIndex": 0,
+            "time": {
+              "label": "09:00",
+              "secs": 540
+            },
+            "timestamp": {
+              "gmtOffset": 0.0,
+              "label": "2026-12-05",
+              "millis": 1796460179286
+            },
+            "type": "T5",
+            "typeLabel": "Try"
+          }
+        ],
+        "dropGoals": []
+      },
+      "teamList": {
+        "captainAltIds": null,
+        "captainIds": [
+          "1ae85130-c4f7-48c0-bc2b-84bc7ca4a6b3"
+        ],
+        "list": [
+          {
+            "number": "17",
+            "order": 30,
+            "player": {
+              "altId": "a91db181-0c4f-4fd0-b462-8596b1ef42b3",
+              "caps": 0,
+              "country": "Canada",
+              "dob": {
+                "gmtOffset": 0.0,
+                "label": "2004-08-01",
+                "millis": 1091318400000
+              },
+              "dod": null,
+              "firstMatch": null,
+              "gender": "F",
+              "hallOfFameInducted": null,
+              "hasBeenImpactPlayer": false,
+              "hasBeenPlayerOfFinal": false,
+              "hasLeftSquad": false,
+              "height": null,
+              "id": "a91db181-0c4f-4fd0-b462-8596b1ef42b3",
+              "isForward": false,
+              "isPlayerOfTheMatch": false,
+              "isPlayerOfTheMatchNominee": false,
+              "isReplacement": true,
+              "lastMatch": null,
+              "maiden": null,
+              "name": {
+                "display": "Ava Van Santen",
+                "first": {
+                  "known": "Ava",
+                  "official": "Ava Emily"
+                },
+                "initials": "A",
+                "last": {
+                  "known": "Van Santen",
+                  "official": "Van Santen"
+                }
+              },
+              "nickname": null,
+              "pob": "Langley, Canada",
+              "role": "Player",
+              "weight": null
+            },
+            "position": "Rep",
+            "positionLabel": "Replacement"
+          },
+          {
+            "number": "47",
+            "order": 30,
+            "player": {
+              "altId": "7a80a056-c30a-4e83-b52c-9262dd30c4a1",
+              "caps": 0,
+              "country": "Canada",
+              "dob": {
+                "gmtOffset": 0.0,
+                "label": "2002-04-22",
+                "millis": 1019433600000
+              },
+              "dod": null,
+              "firstMatch": null,
+              "gender": "F",
+              "hallOfFameInducted": null,
+              "hasBeenImpactPlayer": false,
+              "hasBeenPlayerOfFinal": false,
+              "hasLeftSquad": false,
+              "height": null,
+              "id": "7a80a056-c30a-4e83-b52c-9262dd30c4a1",
+              "isForward": false,
+              "isPlayerOfTheMatch": false,
+              "isPlayerOfTheMatchNominee": false,
+              "isReplacement": true,
+              "lastMatch": null,
+              "maiden": null,
+              "name": {
+                "display": "Larah Wright",
+                "first": {
+                  "known": "Larah",
+                  "official": "Larah Ruth"
+                },
+                "initials": "LR",
+                "last": {
+                  "known": "Wright",
+                  "official": "Wright"
+                }
+              },
+              "nickname": null,
+              "pob": null,
+              "role": "Player",
+              "weight": null
+            },
+            "position": "Rep",
+            "positionLabel": "Replacement"
+          },
+          {
+            "number": "21",
+            "order": 4,
+            "player": {
+              "altId": "bde9ce8b-1f4d-4986-bc57-969d5da51070",
+              "caps": 0,
+              "country": "Canada",
+              "dob": {
+                "gmtOffset": 0.0,
+                "label": "2005-12-21",
+                "millis": 1135123200000
+              },
+              "dod": null,
+              "firstMatch": null,
+              "gender": "F",
+              "hallOfFameInducted": null,
+              "hasBeenImpactPlayer": false,
+              "hasBeenPlayerOfFinal": false,
+              "hasLeftSquad": false,
+              "height": null,
+              "id": "bde9ce8b-1f4d-4986-bc57-969d5da51070",
+              "isForward": false,
+              "isPlayerOfTheMatch": false,
+              "isPlayerOfTheMatchNominee": false,
+              "isReplacement": false,
+              "lastMatch": null,
+              "maiden": null,
+              "name": {
+                "display": "Adia Pye",
+                "first": {
+                  "known": "Adia",
+                  "official": "Adia Elise"
+                },
+                "initials": "AE",
+                "last": {
+                  "known": "Pye",
+                  "official": "Pye"
+                }
+              },
+              "nickname": null,
+              "pob": null,
+              "role": "Player",
+              "weight": null
+            },
+            "position": "Bck",
+            "positionLabel": "Back"
+          },
+          {
+            "number": "13",
+            "order": 30,
+            "player": {
+              "altId": "9b298357-e53c-4aab-bfa5-b8c41281236c",
+              "caps": 6,
+              "country": "Canada",
+              "dob": {
+                "gmtOffset": 0.0,
+                "label": "2003-06-15",
+                "millis": 1055635200000
+              },
+              "dod": null,
+              "firstMatch": null,
+              "gender": "F",
+              "hallOfFameInducted": null,
+              "hasBeenImpactPlayer": false,
+              "hasBeenPlayerOfFinal": false,
+              "hasLeftSquad": false,
+              "height": 168,
+              "id": "72805",
+              "isForward": false,
+              "isPlayerOfTheMatch": false,
+              "isPlayerOfTheMatchNominee": false,
+              "isReplacement": true,
+              "lastMatch": null,
+              "maiden": null,
+              "name": {
+                "display": "Krissy Scurfield",
+                "first": {
+                  "known": "Krissy",
+                  "official": "Krista Jane"
+                },
+                "initials": "KJ",
+                "last": {
+                  "known": "Scurfield",
+                  "official": "Scurfield"
+                }
+              },
+              "nickname": null,
+              "pob": null,
+              "role": "Player",
+              "weight": 70
+            },
+            "position": "Rep",
+            "positionLabel": "Replacement"
+          },
+          {
+            "number": "4",
+            "order": 4,
+            "player": {
+              "altId": "1ae85130-c4f7-48c0-bc2b-84bc7ca4a6b3",
+              "caps": 0,
+              "country": "Canada",
+              "dob": {
+                "gmtOffset": 0.0,
+                "label": "1994-02-20",
+                "millis": 761702400000
+              },
+              "dod": null,
+              "firstMatch": null,
+              "gender": "F",
+              "hallOfFameInducted": null,
+              "hasBeenImpactPlayer": false,
+              "hasBeenPlayerOfFinal": false,
+              "hasLeftSquad": false,
+              "height": 163,
+              "id": "56656",
+              "isForward": false,
+              "isPlayerOfTheMatch": false,
+              "isPlayerOfTheMatchNominee": false,
+              "isReplacement": false,
+              "lastMatch": null,
+              "maiden": null,
+              "name": {
+                "display": "Breanne Nicholas",
+                "first": {
+                  "known": "Breanne",
+                  "official": "Breanne"
+                },
+                "initials": "B",
+                "last": {
+                  "known": "Nicholas",
+                  "official": "Nicholas"
+                }
+              },
+              "nickname": null,
+              "pob": null,
+              "role": "Player",
+              "weight": 65
+            },
+            "position": "Bck",
+            "positionLabel": "Back"
+          },
+          {
+            "number": "20",
+            "order": 4,
+            "player": {
+              "altId": "0f017a1e-34eb-4bbc-870b-a2e6f9943427",
+              "caps": 0,
+              "country": "Canada",
+              "dob": {
+                "gmtOffset": 0.0,
+                "label": "1999-12-02",
+                "millis": 944092800000
+              },
+              "dod": null,
+              "firstMatch": null,
+              "gender": "F",
+              "hallOfFameInducted": null,
+              "hasBeenImpactPlayer": false,
+              "hasBeenPlayerOfFinal": false,
+              "hasLeftSquad": false,
+              "height": null,
+              "id": "0f017a1e-34eb-4bbc-870b-a2e6f9943427",
+              "isForward": false,
+              "isPlayerOfTheMatch": false,
+              "isPlayerOfTheMatchNominee": false,
+              "isReplacement": false,
+              "lastMatch": null,
+              "maiden": null,
+              "name": {
+                "display": "Maya Addai",
+                "first": {
+                  "known": "Maya",
+                  "official": "Maya Yaa"
+                },
+                "initials": "MY",
+                "last": {
+                  "known": "Addai",
+                  "official": "Addai"
+                }
+              },
+              "nickname": null,
+              "pob": null,
+              "role": "Player",
+              "weight": null
+            },
+            "position": "Bck",
+            "positionLabel": "Back"
+          },
+          {
+            "number": "3",
+            "order": 4,
+            "player": {
+              "altId": "a9841f42-f797-448b-9bcc-6ebd556bfd8d",
+              "caps": 0,
+              "country": "Canada",
+              "dob": {
+                "gmtOffset": 0.0,
+                "label": "1999-06-14",
+                "millis": 929318400000
+              },
+              "dod": null,
+              "firstMatch": null,
+              "gender": "F",
+              "hallOfFameInducted": null,
+              "hasBeenImpactPlayer": false,
+              "hasBeenPlayerOfFinal": false,
+              "hasLeftSquad": false,
+              "height": null,
+              "id": "a9841f42-f797-448b-9bcc-6ebd556bfd8d",
+              "isForward": false,
+              "isPlayerOfTheMatch": false,
+              "isPlayerOfTheMatchNominee": false,
+              "isReplacement": false,
+              "lastMatch": null,
+              "maiden": null,
+              "name": {
+                "display": "Vanessa Chiappetta",
+                "first": {
+                  "known": "Vanessa ",
+                  "official": "Vanessa Teresa"
+                },
+                "initials": "VT",
+                "last": {
+                  "known": "Chiappetta",
+                  "official": "Chiappetta"
+                }
+              },
+              "nickname": null,
+              "pob": null,
+              "role": "Player",
+              "weight": null
+            },
+            "position": "Bck",
+            "positionLabel": "Back"
+          },
+          {
+            "number": "70",
+            "order": 30,
+            "player": {
+              "altId": "75a05a7e-ba2f-4591-a8ba-d24714a26b2e",
+              "caps": 0,
+              "country": "Canada",
+              "dob": {
+                "gmtOffset": 0.0,
+                "label": "2005-01-07",
+                "millis": 1105056000000
+              },
+              "dod": null,
+              "firstMatch": null,
+              "gender": "F",
+              "hallOfFameInducted": null,
+              "hasBeenImpactPlayer": false,
+              "hasBeenPlayerOfFinal": false,
+              "hasLeftSquad": false,
+              "height": null,
+              "id": "75a05a7e-ba2f-4591-a8ba-d24714a26b2e",
+              "isForward": false,
+              "isPlayerOfTheMatch": false,
+              "isPlayerOfTheMatchNominee": false,
+              "isReplacement": true,
+              "lastMatch": null,
+              "maiden": null,
+              "name": {
+                "display": "Olivia Newsome",
+                "first": {
+                  "known": "Olivia",
+                  "official": "Olivia Marie"
+                },
+                "initials": "OM",
+                "last": {
+                  "known": "Newsome",
+                  "official": "Newsome"
+                }
+              },
+              "nickname": null,
+              "pob": null,
+              "role": "Player",
+              "weight": null
+            },
+            "position": "Rep",
+            "positionLabel": "Replacement"
+          },
+          {
+            "number": "23",
+            "order": 1,
+            "player": {
+              "altId": "b52935c4-7c3c-4437-8f1f-5868f7dc01c4",
+              "caps": 0,
+              "country": "Canada",
+              "dob": {
+                "gmtOffset": 0.0,
+                "label": "1999-06-12",
+                "millis": 929145600000
+              },
+              "dod": null,
+              "firstMatch": null,
+              "gender": "F",
+              "hallOfFameInducted": null,
+              "hasBeenImpactPlayer": false,
+              "hasBeenPlayerOfFinal": false,
+              "hasLeftSquad": false,
+              "height": 167,
+              "id": "75697",
+              "isForward": true,
+              "isPlayerOfTheMatch": false,
+              "isPlayerOfTheMatchNominee": false,
+              "isReplacement": false,
+              "lastMatch": null,
+              "maiden": null,
+              "name": {
+                "display": "Shalaya Valenzuela",
+                "first": {
+                  "known": "Shalaya",
+                  "official": "Shalaya Margaret"
+                },
+                "initials": "SM",
+                "last": {
+                  "known": "Valenzuela",
+                  "official": "Valenzuela"
+                }
+              },
+              "nickname": null,
+              "pob": null,
+              "role": "Player",
+              "weight": 65
+            },
+            "position": "For",
+            "positionLabel": "Forward"
+          },
+          {
+            "number": "28",
+            "order": 33,
+            "player": {
+              "altId": "75359536-32ef-44be-b69b-bcc755832f88",
+              "caps": 3,
+              "country": "Canada",
+              "dob": {
+                "gmtOffset": 0.0,
+                "label": "2001-08-25",
+                "millis": 998697600000
+              },
+              "dod": null,
+              "firstMatch": null,
+              "gender": "F",
+              "hallOfFameInducted": null,
+              "hasBeenImpactPlayer": false,
+              "hasBeenPlayerOfFinal": false,
+              "hasLeftSquad": false,
+              "height": null,
+              "id": "75359536-32ef-44be-b69b-bcc755832f88",
+              "isForward": false,
+              "isPlayerOfTheMatch": false,
+              "isPlayerOfTheMatchNominee": false,
+              "isReplacement": true,
+              "lastMatch": null,
+              "maiden": null,
+              "name": {
+                "display": "Aurora Bowie",
+                "first": {
+                  "known": "Aurora",
+                  "official": "Aurora Holland"
+                },
+                "initials": "A",
+                "last": {
+                  "known": "Bowie",
+                  "official": "Bowie"
+                }
+              },
+              "nickname": null,
+              "pob": null,
+              "role": "Player",
+              "weight": null
+            },
+            "position": "NPR",
+            "positionLabel": "Non-Playing Reserve"
+          },
+          {
+            "number": "27",
+            "order": 1,
+            "player": {
+              "altId": "8b1753d5-7eaf-4b68-9c43-09ea02d783a5",
+              "caps": 7,
+              "country": "Canada",
+              "dob": {
+                "gmtOffset": 0.0,
+                "label": "2001-08-11",
+                "millis": 997488000000
+              },
+              "dod": null,
+              "firstMatch": null,
+              "gender": "F",
+              "hallOfFameInducted": null,
+              "hasBeenImpactPlayer": false,
+              "hasBeenPlayerOfFinal": false,
+              "hasLeftSquad": false,
+              "height": null,
+              "id": "8b1753d5-7eaf-4b68-9c43-09ea02d783a5",
+              "isForward": true,
+              "isPlayerOfTheMatch": false,
+              "isPlayerOfTheMatchNominee": false,
+              "isReplacement": false,
+              "lastMatch": null,
+              "maiden": null,
+              "name": {
+                "display": "Lizzie Gibson",
+                "first": {
+                  "known": "Lizzie",
+                  "official": "Elizabeth Paige"
+                },
+                "initials": "EP",
+                "last": {
+                  "known": "Gibson",
+                  "official": "Gibson"
+                }
+              },
+              "nickname": null,
+              "pob": "Mississauga, Canada",
+              "role": "Player",
+              "weight": null
+            },
+            "position": "For",
+            "positionLabel": "Forward"
+          },
+          {
+            "number": "40",
+            "order": 1,
+            "player": {
+              "altId": "dfb44095-2955-49b5-a922-b0dc413b742a",
+              "caps": 31,
+              "country": "Canada",
+              "dob": {
+                "gmtOffset": 0.0,
+                "label": "2000-07-23",
+                "millis": 964310400000
+              },
+              "dod": null,
+              "firstMatch": null,
+              "gender": "F",
+              "hallOfFameInducted": null,
+              "hasBeenImpactPlayer": false,
+              "hasBeenPlayerOfFinal": true,
+              "hasLeftSquad": false,
+              "height": 170,
+              "id": "62178",
+              "isForward": true,
+              "isPlayerOfTheMatch": false,
+              "isPlayerOfTheMatchNominee": false,
+              "isReplacement": false,
+              "lastMatch": null,
+              "maiden": null,
+              "name": {
+                "display": "Taylor Perry",
+                "first": {
+                  "known": "Taylor",
+                  "official": "Taylor Elizabeth"
+                },
+                "initials": "TE",
+                "last": {
+                  "known": "Perry",
+                  "official": "Perry"
+                }
+              },
+              "nickname": null,
+              "pob": "Oakville, Canada",
+              "role": "Player",
+              "weight": null
+            },
+            "position": "For",
+            "positionLabel": "Forward"
+          },
+          {
+            "number": "88",
+            "order": 30,
+            "player": {
+              "altId": "1369de57-9e38-47dc-bd34-b5ab4e975b88",
+              "caps": 46,
+              "country": "Canada",
+              "dob": {
+                "gmtOffset": 0.0,
+                "label": "1997-06-13",
+                "millis": 866160000000
+              },
+              "dod": null,
+              "firstMatch": null,
+              "gender": "F",
+              "hallOfFameInducted": null,
+              "hasBeenImpactPlayer": false,
+              "hasBeenPlayerOfFinal": false,
+              "hasLeftSquad": false,
+              "height": 175,
+              "id": "65185",
+              "isForward": false,
+              "isPlayerOfTheMatch": false,
+              "isPlayerOfTheMatchNominee": false,
+              "isReplacement": true,
+              "lastMatch": null,
+              "maiden": null,
+              "name": {
+                "display": "Gabrielle Senft",
+                "first": {
+                  "known": "Gabrielle",
+                  "official": "Gabrielle Le Jewel"
+                },
+                "initials": "G",
+                "last": {
+                  "known": "Senft",
+                  "official": "Senft"
+                }
+              },
+              "nickname": null,
+              "pob": "Regina, Canada",
+              "role": "Player",
+              "weight": null
+            },
+            "position": "Rep",
+            "positionLabel": "Replacement"
+          }
+        ]
+      }
+    }
+  ]
+}

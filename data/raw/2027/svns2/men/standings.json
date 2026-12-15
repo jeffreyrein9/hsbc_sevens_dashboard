@@ -1,0 +1,231 @@
+{
+  "altId": "4028ef94-db00-4310-b443-01c5693ac0e0",
+  "entries": [
+    {
+      "eventPoints": [
+        "0",
+        "0",
+        "0"
+      ],
+      "position": "0",
+      "team": {
+        "abbreviation": "GBR",
+        "altId": "c9a2d16b-27a7-405e-a8ed-92109fe391dd",
+        "annotations": null,
+        "countryCode": null,
+        "id": "4179",
+        "metadata": {},
+        "name": "Great Britain 7s"
+      },
+      "totalPoints": "0"
+    },
+    {
+      "eventPoints": [
+        "0",
+        "0",
+        "0"
+      ],
+      "position": "0",
+      "team": {
+        "abbreviation": "GER",
+        "altId": "30f36cb6-2eea-4881-90a3-d9d6b12afd91",
+        "annotations": null,
+        "countryCode": null,
+        "id": "3893",
+        "metadata": {},
+        "name": "Germany 7s"
+      },
+      "totalPoints": "0"
+    },
+    {
+      "eventPoints": [
+        "0",
+        "0",
+        "0"
+      ],
+      "position": "0",
+      "team": {
+        "abbreviation": "KEN",
+        "altId": "073289dc-a9c5-435d-8009-f9a9dc003ced",
+        "annotations": null,
+        "countryCode": null,
+        "id": "2415",
+        "metadata": {},
+        "name": "Kenya 7s"
+      },
+      "totalPoints": "0"
+    },
+    {
+      "eventPoints": [
+        "0",
+        "0",
+        "0"
+      ],
+      "position": "0",
+      "team": {
+        "abbreviation": "URU",
+        "altId": "d33be877-250f-48dc-ab0c-7a1d47b50650",
+        "annotations": null,
+        "countryCode": null,
+        "id": "3919",
+        "metadata": {},
+        "name": "Uruguay 7s"
+      },
+      "totalPoints": "0"
+    },
+    {
+      "eventPoints": [
+        "0",
+        "0",
+        "0"
+      ],
+      "position": "0",
+      "team": {
+        "abbreviation": "SAM",
+        "altId": "62d803ca-beae-4b38-8efe-1709ed167dad",
+        "annotations": null,
+        "countryCode": null,
+        "id": "2418",
+        "metadata": {},
+        "name": "Samoa 7s"
+      },
+      "totalPoints": "0"
+    },
+    {
+      "eventPoints": [
+        "0",
+        "0",
+        "0"
+      ],
+      "position": "0",
+      "team": {
+        "abbreviation": "HKG",
+        "altId": "4822e284-fb28-42a7-b5a5-33e3150f2684",
+        "annotations": null,
+        "countryCode": null,
+        "id": "3895",
+        "metadata": {},
+        "name": "Hong Kong China 7s"
+      },
+      "totalPoints": "0"
+    }
+  ],
+  "events": [
+    {
+      "abbr": "Nairobi",
+      "altId": "4e41ddb5-650f-4f33-8f0b-5ac83b3764f6",
+      "end": {
+        "gmtOffset": 0.0,
+        "label": "2027-01-24",
+        "millis": 1800748800000
+      },
+      "eventStatus": {
+        "eventStatusID": 1,
+        "eventStatusName": "Scheduled"
+      },
+      "id": "4e41ddb5-650f-4f33-8f0b-5ac83b3764f6",
+      "impactPlayers": [],
+      "label": "HSBC SVNS 2 2027 Mens - Nairobi",
+      "metadata": {},
+      "rankingsWeight": 0.0,
+      "seriesAltId": null,
+      "seriesId": null,
+      "sport": "mrs",
+      "start": {
+        "gmtOffset": 0.0,
+        "label": "2027-01-23",
+        "millis": 1800662400000
+      },
+      "teamPerformances": [],
+      "winningTeam": null
+    },
+    {
+      "abbr": "Montevideo",
+      "altId": "9aad5de1-7597-467f-a4dd-9dd4ed1de340",
+      "end": {
+        "gmtOffset": 0.0,
+        "label": "2027-02-21",
+        "millis": 1803168000000
+      },
+      "eventStatus": {
+        "eventStatusID": 1,
+        "eventStatusName": "Scheduled"
+      },
+      "id": "9aad5de1-7597-467f-a4dd-9dd4ed1de340",
+      "impactPlayers": [],
+      "label": "HSBC SVNS 2 2027 Mens - Montevideo",
+      "metadata": {},
+      "rankingsWeight": 0.0,
+      "seriesAltId": null,
+      "seriesId": null,
+      "sport": "mrs",
+      "start": {
+        "gmtOffset": 0.0,
+        "label": "2027-02-20",
+        "millis": 1803081600000
+      },
+      "teamPerformances": [],
+      "winningTeam": null
+    },
+    {
+      "abbr": "Sao Paulo",
+      "altId": "9031960e-7941-4423-b98c-12873e7fedfc",
+      "end": {
+        "gmtOffset": 0.0,
+        "label": "2027-02-28",
+        "millis": 1803772800000
+      },
+      "eventStatus": {
+        "eventStatusID": 1,
+        "eventStatusName": "Scheduled"
+      },
+      "id": "9031960e-7941-4423-b98c-12873e7fedfc",
+      "impactPlayers": [],
+      "label": "HSBC SVNS 2 2027 Mens - Sao Paulo",
+      "metadata": {},
+      "rankingsWeight": 0.0,
+      "seriesAltId": null,
+      "seriesId": null,
+      "sport": "mrs",
+      "start": {
+        "gmtOffset": 0.0,
+        "label": "2027-02-27",
+        "millis": 1803686400000
+      },
+      "teamPerformances": [],
+      "winningTeam": null
+    }
+  ],
+  "id": "4028ef94-db00-4310-b443-01c5693ac0e0",
+  "series": {
+    "altId": "4028ef94-db00-4310-b443-01c5693ac0e0",
+    "id": "4028ef94-db00-4310-b443-01c5693ac0e0",
+    "impactPlayers": null,
+    "mainSeason": 2027,
+    "name": "HSBC SVNS 2 2027 - MRS",
+    "seriesTeamEvolution": {
+      "rankingBreakdownHeadings": [
+        {
+          "abbr": "Nairobi",
+          "altId": "4e41ddb5-650f-4f33-8f0b-5ac83b3764f6",
+          "id": "4e41ddb5-650f-4f33-8f0b-5ac83b3764f6",
+          "label": "HSBC SVNS 2 2027 Mens - Nairobi"
+        },
+        {
+          "abbr": "Montevideo",
+          "altId": "9aad5de1-7597-467f-a4dd-9dd4ed1de340",
+          "id": "9aad5de1-7597-467f-a4dd-9dd4ed1de340",
+          "label": "HSBC SVNS 2 2027 Mens - Montevideo"
+        },
+        {
+          "abbr": "Sao Paulo",
+          "altId": "9031960e-7941-4423-b98c-12873e7fedfc",
+          "id": "9031960e-7941-4423-b98c-12873e7fedfc",
+          "label": "HSBC SVNS 2 2027 Mens - Sao Paulo"
+        }
+      ],
+      "seriesStandings": []
+    },
+    "sport": "mrs"
+  }
+}

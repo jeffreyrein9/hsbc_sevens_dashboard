@@ -1,0 +1,402 @@
+{
+  "match": {
+    "attendance": null,
+    "competition": "Men's Sevens Series 2027",
+    "description": "Match 6",
+    "eventPhase": "Pool A",
+    "eventPhaseId": {
+      "subType": "A",
+      "type": "Pool"
+    },
+    "events": [
+      {
+        "abbr": "Dubai",
+        "altId": "92263486-d635-4cd8-866d-ac0563c9250e",
+        "end": {
+          "gmtOffset": 4.0,
+          "label": "2026-11-29",
+          "millis": 1795910400000
+        },
+        "eventStatus": {
+          "eventStatusID": 1,
+          "eventStatusName": "Scheduled"
+        },
+        "id": "92263486-d635-4cd8-866d-ac0563c9250e",
+        "impactPlayers": null,
+        "label": "Men's Sevens Series 2027",
+        "metadata": {},
+        "rankingsWeight": 0.0,
+        "seriesAltId": null,
+        "seriesId": null,
+        "sport": "mrs",
+        "start": {
+          "gmtOffset": 4.0,
+          "label": "2026-11-28",
+          "millis": 1795824000000
+        },
+        "teamPerformances": null,
+        "winningTeam": null
+      }
+    ],
+    "kc": null,
+    "matchAltId": "9a79d406-3396-4a31-840f-7a3f50f9526a",
+    "matchId": "9a79d406-3396-4a31-840f-7a3f50f9526a",
+    "outcome": "A",
+    "rankingsWeight": null,
+    "scores": [
+      33,
+      0
+    ],
+    "sport": "mrs",
+    "status": "C",
+    "teams": [
+      {
+        "abbreviation": "RSA",
+        "altId": "677a0ddd-e324-4626-bda8-b093529638f7",
+        "annotations": null,
+        "countryCode": null,
+        "id": "2420",
+        "metadata": {},
+        "name": "South Africa 7s"
+      },
+      {
+        "abbreviation": "AUS",
+        "altId": "42354b65-c030-4845-bbf6-c423878149c7",
+        "annotations": null,
+        "countryCode": null,
+        "id": "2409",
+        "metadata": {},
+        "name": "Australia 7s"
+      }
+    ],
+    "time": {
+      "gmtOffset": 4.0,
+      "label": "2026-11-28",
+      "millis": 1795863300000
+    },
+    "venue": {
+      "altId": "7615657a-9a1b-4904-a5f2-914db2453054",
+      "city": "Dubai",
+      "country": "United Arab Emirates",
+      "id": "892",
+      "name": "The Sevens Stadium"
+    },
+    "weather": {
+      "matchMaxTemperature": null,
+      "matchMinTemperature": null,
+      "matchPitchConditions": null,
+      "matchWeather": null,
+      "matchWindConditions": null
+    }
+  },
+  "timeline": [
+    {
+      "group": "Try",
+      "info": [],
+      "link": null,
+      "phase": "L1",
+      "playerAltId": "e1143437-1241-4b52-8fbc-e0d7f265eca7",
+      "playerId": "60230",
+      "points": 5,
+      "position": {
+        "ex": null,
+        "ey": null,
+        "m": null,
+        "x": null,
+        "y": null
+      },
+      "teamIndex": 0,
+      "time": {
+        "label": "00:50",
+        "secs": 50
+      },
+      "timestamp": {
+        "gmtOffset": 0.0,
+        "label": "2026-11-28",
+        "millis": 1795863471270
+      },
+      "type": "T5",
+      "typeLabel": "Try"
+    },
+    {
+      "group": "M Con",
+      "info": [],
+      "link": null,
+      "phase": "L1",
+      "playerAltId": "f3f91f8d-ea1c-49b1-9232-7cdc4c238073",
+      "playerId": "56625",
+      "points": 0,
+      "position": {
+        "ex": null,
+        "ey": null,
+        "m": null,
+        "x": null,
+        "y": null
+      },
+      "teamIndex": 0,
+      "time": {
+        "label": "01:20",
+        "secs": 80
+      },
+      "timestamp": {
+        "gmtOffset": 0.0,
+        "label": "2026-11-28",
+        "millis": 1795863505083
+      },
+      "type": "Miss Con",
+      "typeLabel": "Missed Conversion"
+    },
+    {
+      "group": "Try",
+      "info": [],
+      "link": null,
+      "phase": "L1",
+      "playerAltId": "7f22e9ab-0b42-4691-97cf-a9b9bdb7b98c",
+      "playerId": "7f22e9ab-0b42-4691-97cf-a9b9bdb7b98c",
+      "points": 5,
+      "position": {
+        "ex": null,
+        "ey": null,
+        "m": null,
+        "x": null,
+        "y": null
+      },
+      "teamIndex": 0,
+      "time": {
+        "label": "02:05",
+        "secs": 125
+      },
+      "timestamp": {
+        "gmtOffset": 0.0,
+        "label": "2026-11-28",
+        "millis": 1795863547553
+      },
+      "type": "T5",
+      "typeLabel": "Try"
+    },
+    {
+      "group": "Con",
+      "info": [],
+      "link": null,
+      "phase": "L1",
+      "playerAltId": "f3f91f8d-ea1c-49b1-9232-7cdc4c238073",
+      "playerId": "56625",
+      "points": 2,
+      "position": {
+        "ex": null,
+        "ey": null,
+        "m": null,
+        "x": null,
+        "y": null
+      },
+      "teamIndex": 0,
+      "time": {
+        "label": "02:30",
+        "secs": 150
+      },
+      "timestamp": {
+        "gmtOffset": 0.0,
+        "label": "2026-11-28",
+        "millis": 1795863573766
+      },
+      "type": "C2",
+      "typeLabel": "Conversion"
+    },
+    {
+      "group": "YC",
+      "info": [],
+      "link": null,
+      "phase": "L1",
+      "playerAltId": "6ab456d1-a792-4de0-afd2-0434ae1581cb",
+      "playerId": "66741",
+      "points": 0,
+      "position": {
+        "ex": null,
+        "ey": null,
+        "m": null,
+        "x": null,
+        "y": null
+      },
+      "teamIndex": 0,
+      "time": {
+        "label": "03:40",
+        "secs": 220
+      },
+      "timestamp": {
+        "gmtOffset": 0.0,
+        "label": "2026-11-28",
+        "millis": 1795863666546
+      },
+      "type": "Yellow",
+      "typeLabel": "Yellow Card"
+    },
+    {
+      "group": "Try",
+      "info": [],
+      "link": null,
+      "phase": "L1",
+      "playerAltId": "9ac647ed-03af-44fb-91be-75c5b8b4c795",
+      "playerId": "68843",
+      "points": 5,
+      "position": {
+        "ex": null,
+        "ey": null,
+        "m": null,
+        "x": null,
+        "y": null
+      },
+      "teamIndex": 0,
+      "time": {
+        "label": "05:10",
+        "secs": 310
+      },
+      "timestamp": {
+        "gmtOffset": 0.0,
+        "label": "2026-11-28",
+        "millis": 1795863743366
+      },
+      "type": "T5",
+      "typeLabel": "Try"
+    },
+    {
+      "group": "Con",
+      "info": [],
+      "link": null,
+      "phase": "L1",
+      "playerAltId": "f3f91f8d-ea1c-49b1-9232-7cdc4c238073",
+      "playerId": "56625",
+      "points": 2,
+      "position": {
+        "ex": null,
+        "ey": null,
+        "m": null,
+        "x": null,
+        "y": null
+      },
+      "teamIndex": 0,
+      "time": {
+        "label": "05:40",
+        "secs": 340
+      },
+      "timestamp": {
+        "gmtOffset": 0.0,
+        "label": "2026-11-28",
+        "millis": 1795863784200
+      },
+      "type": "C2",
+      "typeLabel": "Conversion"
+    },
+    {
+      "group": "Try",
+      "info": [],
+      "link": null,
+      "phase": "L1",
+      "playerAltId": "6ab456d1-a792-4de0-afd2-0434ae1581cb",
+      "playerId": "66741",
+      "points": 5,
+      "position": {
+        "ex": null,
+        "ey": null,
+        "m": null,
+        "x": null,
+        "y": null
+      },
+      "teamIndex": 0,
+      "time": {
+        "label": "08:40",
+        "secs": 520
+      },
+      "timestamp": {
+        "gmtOffset": 0.0,
+        "label": "2026-11-28",
+        "millis": 1795863953163
+      },
+      "type": "T5",
+      "typeLabel": "Try"
+    },
+    {
+      "group": "Con",
+      "info": [],
+      "link": null,
+      "phase": "L1",
+      "playerAltId": "f3f91f8d-ea1c-49b1-9232-7cdc4c238073",
+      "playerId": "56625",
+      "points": 2,
+      "position": {
+        "ex": null,
+        "ey": null,
+        "m": null,
+        "x": null,
+        "y": null
+      },
+      "teamIndex": 0,
+      "time": {
+        "label": "09:30",
+        "secs": 570
+      },
+      "timestamp": {
+        "gmtOffset": 0.0,
+        "label": "2026-11-28",
+        "millis": 1795863999163
+      },
+      "type": "C2",
+      "typeLabel": "Conversion"
+    },
+    {
+      "group": "Try",
+      "info": [],
+      "link": null,
+      "phase": "L2",
+      "playerAltId": "9ac647ed-03af-44fb-91be-75c5b8b4c795",
+      "playerId": "68843",
+      "points": 5,
+      "position": {
+        "ex": null,
+        "ey": null,
+        "m": null,
+        "x": null,
+        "y": null
+      },
+      "teamIndex": 0,
+      "time": {
+        "label": "08:20",
+        "secs": 500
+      },
+      "timestamp": {
+        "gmtOffset": 0.0,
+        "label": "2026-11-28",
+        "millis": 1795864193996
+      },
+      "type": "T5",
+      "typeLabel": "Try"
+    },
+    {
+      "group": "Con",
+      "info": [],
+      "link": null,
+      "phase": "L2",
+      "playerAltId": "f3f91f8d-ea1c-49b1-9232-7cdc4c238073",
+      "playerId": "56625",
+      "points": 2,
+      "position": {
+        "ex": null,
+        "ey": null,
+        "m": null,
+        "x": null,
+        "y": null
+      },
+      "teamIndex": 0,
+      "time": {
+        "label": "08:35",
+        "secs": 515
+      },
+      "timestamp": {
+        "gmtOffset": 0.0,
+        "label": "2026-11-28",
+        "millis": 1795864224093
+      },
+      "type": "C2",
+      "typeLabel": "Conversion"
+    }
+  ]
+}

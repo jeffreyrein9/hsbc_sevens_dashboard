@@ -1,0 +1,1720 @@
+{
+  "event": {
+    "abbr": "Cape Town",
+    "altId": "d45db457-09c9-4603-8991-5abbcb94277b",
+    "end": {
+      "gmtOffset": 2.0,
+      "label": "2026-12-06",
+      "millis": 1796508000000
+    },
+    "eventStatus": {
+      "eventStatusID": 1,
+      "eventStatusName": "Scheduled"
+    },
+    "id": "d45db457-09c9-4603-8991-5abbcb94277b",
+    "impactPlayers": null,
+    "label": "HSBC SVNS 2027 Mens - Cape Town",
+    "metadata": {},
+    "rankingsWeight": 0.0,
+    "seriesAltId": "b7430b31-4f62-4950-b229-c781f6ba490a",
+    "seriesId": "b7430b31-4f62-4950-b229-c781f6ba490a",
+    "sport": "mrs",
+    "start": {
+      "gmtOffset": 2.0,
+      "label": "2026-12-05",
+      "millis": 1796421600000
+    },
+    "teamPerformances": [],
+    "winningTeam": {
+      "abbreviation": "ARG",
+      "altId": "d31fb0f6-a435-4218-af36-df87298ffb98",
+      "annotations": null,
+      "countryCode": null,
+      "id": "2408",
+      "metadata": {},
+      "name": "Argentina 7s"
+    }
+  },
+  "matches": [
+    {
+      "attendance": null,
+      "competition": "Men's Sevens Series 2027",
+      "description": "Match 1",
+      "eventPhase": "Pool A",
+      "eventPhaseId": {
+        "subType": "A",
+        "type": "Pool"
+      },
+      "events": [
+        {
+          "abbr": null,
+          "altId": "d45db457-09c9-4603-8991-5abbcb94277b",
+          "end": {
+            "gmtOffset": 2.0,
+            "label": "2026-12-06",
+            "millis": 1796515200000
+          },
+          "eventStatus": {
+            "eventStatusID": 1,
+            "eventStatusName": "Scheduled"
+          },
+          "id": "d45db457-09c9-4603-8991-5abbcb94277b",
+          "impactPlayers": null,
+          "label": "Men's Sevens Series 2027",
+          "metadata": {},
+          "rankingsWeight": 0.0,
+          "seriesAltId": null,
+          "seriesId": null,
+          "sport": "mrs",
+          "start": {
+            "gmtOffset": 2.0,
+            "label": "2026-12-05",
+            "millis": 1796428800000
+          },
+          "teamPerformances": null,
+          "winningTeam": null
+        }
+      ],
+      "kc": null,
+      "matchAltId": "76a77106-93de-4e62-8c17-8e5491ebdc86",
+      "matchId": "76a77106-93de-4e62-8c17-8e5491ebdc86",
+      "outcome": "B",
+      "rankingsWeight": null,
+      "scores": [
+        17,
+        22
+      ],
+      "sport": "MRS",
+      "status": "C",
+      "teams": [
+        {
+          "abbreviation": "FRA",
+          "altId": "fc02bf33-8338-43ed-b133-ab9665ffbcc3",
+          "annotations": null,
+          "countryCode": null,
+          "id": "2414",
+          "metadata": {},
+          "name": "France 7s"
+        },
+        {
+          "abbreviation": "USA",
+          "altId": "2076af5f-6ef0-443a-a296-b88b5ef74174",
+          "annotations": null,
+          "countryCode": null,
+          "id": "2422",
+          "metadata": {},
+          "name": "USA 7s"
+        }
+      ],
+      "time": {
+        "gmtOffset": 2.0,
+        "label": "2026-12-05",
+        "millis": 1796465280000
+      },
+      "venue": {
+        "altId": "15911ec1-b442-4ed3-842d-a8d92b2653a5",
+        "city": "Cape Town",
+        "country": "South Africa",
+        "id": "1144",
+        "name": "DHL Stadium"
+      },
+      "weather": null
+    },
+    {
+      "attendance": null,
+      "competition": "Men's Sevens Series 2027",
+      "description": "Match 2",
+      "eventPhase": "Pool A",
+      "eventPhaseId": {
+        "subType": "A",
+        "type": "Pool"
+      },
+      "events": [
+        {
+          "abbr": null,
+          "altId": "d45db457-09c9-4603-8991-5abbcb94277b",
+          "end": {
+            "gmtOffset": 2.0,
+            "label": "2026-12-06",
+            "millis": 1796515200000
+          },
+          "eventStatus": {
+            "eventStatusID": 1,
+            "eventStatusName": "Scheduled"
+          },
+          "id": "d45db457-09c9-4603-8991-5abbcb94277b",
+          "impactPlayers": null,
+          "label": "Men's Sevens Series 2027",
+          "metadata": {},
+          "rankingsWeight": 0.0,
+          "seriesAltId": null,
+          "seriesId": null,
+          "sport": "mrs",
+          "start": {
+            "gmtOffset": 2.0,
+            "label": "2026-12-05",
+            "millis": 1796428800000
+          },
+          "teamPerformances": null,
+          "winningTeam": null
+        }
+      ],
+      "kc": null,
+      "matchAltId": "45ae13fc-081f-44d0-a7e9-f959a922d7ef",
+      "matchId": "45ae13fc-081f-44d0-a7e9-f959a922d7ef",
+      "outcome": "A",
+      "rankingsWeight": null,
+      "scores": [
+        12,
+        7
+      ],
+      "sport": "MRS",
+      "status": "C",
+      "teams": [
+        {
+          "abbreviation": "FIJ",
+          "altId": "5d67a9e9-ef86-4da9-a4b2-d9cd58734e3c",
+          "annotations": null,
+          "countryCode": null,
+          "id": "2413",
+          "metadata": {},
+          "name": "Fiji 7s"
+        },
+        {
+          "abbreviation": "NZL",
+          "altId": "f6ef636e-1798-44ca-af92-f9e1467c2b27",
+          "annotations": null,
+          "countryCode": null,
+          "id": "2416",
+          "metadata": {},
+          "name": "New Zealand 7s"
+        }
+      ],
+      "time": {
+        "gmtOffset": 2.0,
+        "label": "2026-12-05",
+        "millis": 1796466600000
+      },
+      "venue": {
+        "altId": "15911ec1-b442-4ed3-842d-a8d92b2653a5",
+        "city": "Cape Town",
+        "country": "South Africa",
+        "id": "1144",
+        "name": "DHL Stadium"
+      },
+      "weather": null
+    },
+    {
+      "attendance": null,
+      "competition": "Men's Sevens Series 2027",
+      "description": "Match 3",
+      "eventPhase": "Pool B",
+      "eventPhaseId": {
+        "subType": "B",
+        "type": "Pool"
+      },
+      "events": [
+        {
+          "abbr": null,
+          "altId": "d45db457-09c9-4603-8991-5abbcb94277b",
+          "end": {
+            "gmtOffset": 2.0,
+            "label": "2026-12-06",
+            "millis": 1796515200000
+          },
+          "eventStatus": {
+            "eventStatusID": 1,
+            "eventStatusName": "Scheduled"
+          },
+          "id": "d45db457-09c9-4603-8991-5abbcb94277b",
+          "impactPlayers": null,
+          "label": "Men's Sevens Series 2027",
+          "metadata": {},
+          "rankingsWeight": 0.0,
+          "seriesAltId": null,
+          "seriesId": null,
+          "sport": "mrs",
+          "start": {
+            "gmtOffset": 2.0,
+            "label": "2026-12-05",
+            "millis": 1796428800000
+          },
+          "teamPerformances": null,
+          "winningTeam": null
+        }
+      ],
+      "kc": null,
+      "matchAltId": "129998d0-443a-4436-b5aa-cfffbc93dc64",
+      "matchId": "129998d0-443a-4436-b5aa-cfffbc93dc64",
+      "outcome": "A",
+      "rankingsWeight": null,
+      "scores": [
+        26,
+        0
+      ],
+      "sport": "MRS",
+      "status": "C",
+      "teams": [
+        {
+          "abbreviation": "ARG",
+          "altId": "d31fb0f6-a435-4218-af36-df87298ffb98",
+          "annotations": null,
+          "countryCode": null,
+          "id": "2408",
+          "metadata": {},
+          "name": "Argentina 7s"
+        },
+        {
+          "abbreviation": "ESP",
+          "altId": "03d2b025-6115-410e-b918-f09f901719d9",
+          "annotations": null,
+          "countryCode": null,
+          "id": "3913",
+          "metadata": {},
+          "name": "Spain 7s"
+        }
+      ],
+      "time": {
+        "gmtOffset": 2.0,
+        "label": "2026-12-05",
+        "millis": 1796467920000
+      },
+      "venue": {
+        "altId": "15911ec1-b442-4ed3-842d-a8d92b2653a5",
+        "city": "Cape Town",
+        "country": "South Africa",
+        "id": "1144",
+        "name": "DHL Stadium"
+      },
+      "weather": null
+    },
+    {
+      "attendance": null,
+      "competition": "Men's Sevens Series 2027",
+      "description": "Match 4",
+      "eventPhase": "Pool B",
+      "eventPhaseId": {
+        "subType": "B",
+        "type": "Pool"
+      },
+      "events": [
+        {
+          "abbr": null,
+          "altId": "d45db457-09c9-4603-8991-5abbcb94277b",
+          "end": {
+            "gmtOffset": 2.0,
+            "label": "2026-12-06",
+            "millis": 1796515200000
+          },
+          "eventStatus": {
+            "eventStatusID": 1,
+            "eventStatusName": "Scheduled"
+          },
+          "id": "d45db457-09c9-4603-8991-5abbcb94277b",
+          "impactPlayers": null,
+          "label": "Men's Sevens Series 2027",
+          "metadata": {},
+          "rankingsWeight": 0.0,
+          "seriesAltId": null,
+          "seriesId": null,
+          "sport": "mrs",
+          "start": {
+            "gmtOffset": 2.0,
+            "label": "2026-12-05",
+            "millis": 1796428800000
+          },
+          "teamPerformances": null,
+          "winningTeam": null
+        }
+      ],
+      "kc": null,
+      "matchAltId": "46e481cc-18b6-4e47-b805-793f72b261a3",
+      "matchId": "46e481cc-18b6-4e47-b805-793f72b261a3",
+      "outcome": "A",
+      "rankingsWeight": null,
+      "scores": [
+        19,
+        12
+      ],
+      "sport": "MRS",
+      "status": "C",
+      "teams": [
+        {
+          "abbreviation": "RSA",
+          "altId": "677a0ddd-e324-4626-bda8-b093529638f7",
+          "annotations": null,
+          "countryCode": null,
+          "id": "2420",
+          "metadata": {},
+          "name": "South Africa 7s"
+        },
+        {
+          "abbreviation": "AUS",
+          "altId": "42354b65-c030-4845-bbf6-c423878149c7",
+          "annotations": null,
+          "countryCode": null,
+          "id": "2409",
+          "metadata": {},
+          "name": "Australia 7s"
+        }
+      ],
+      "time": {
+        "gmtOffset": 2.0,
+        "label": "2026-12-05",
+        "millis": 1796469240000
+      },
+      "venue": {
+        "altId": "15911ec1-b442-4ed3-842d-a8d92b2653a5",
+        "city": "Cape Town",
+        "country": "South Africa",
+        "id": "1144",
+        "name": "DHL Stadium"
+      },
+      "weather": null
+    },
+    {
+      "attendance": null,
+      "competition": "Men's Sevens Series 2027",
+      "description": "Match 5",
+      "eventPhase": "Pool A",
+      "eventPhaseId": {
+        "subType": "A",
+        "type": "Pool"
+      },
+      "events": [
+        {
+          "abbr": null,
+          "altId": "d45db457-09c9-4603-8991-5abbcb94277b",
+          "end": {
+            "gmtOffset": 2.0,
+            "label": "2026-12-06",
+            "millis": 1796515200000
+          },
+          "eventStatus": {
+            "eventStatusID": 1,
+            "eventStatusName": "Scheduled"
+          },
+          "id": "d45db457-09c9-4603-8991-5abbcb94277b",
+          "impactPlayers": null,
+          "label": "Men's Sevens Series 2027",
+          "metadata": {},
+          "rankingsWeight": 0.0,
+          "seriesAltId": null,
+          "seriesId": null,
+          "sport": "mrs",
+          "start": {
+            "gmtOffset": 2.0,
+            "label": "2026-12-05",
+            "millis": 1796428800000
+          },
+          "teamPerformances": null,
+          "winningTeam": null
+        }
+      ],
+      "kc": null,
+      "matchAltId": "8b6a7e1c-7ad7-46ba-a801-033ffc71491d",
+      "matchId": "8b6a7e1c-7ad7-46ba-a801-033ffc71491d",
+      "outcome": "A",
+      "rankingsWeight": null,
+      "scores": [
+        38,
+        12
+      ],
+      "sport": "MRS",
+      "status": "C",
+      "teams": [
+        {
+          "abbreviation": "NZL",
+          "altId": "f6ef636e-1798-44ca-af92-f9e1467c2b27",
+          "annotations": null,
+          "countryCode": null,
+          "id": "2416",
+          "metadata": {},
+          "name": "New Zealand 7s"
+        },
+        {
+          "abbreviation": "USA",
+          "altId": "2076af5f-6ef0-443a-a296-b88b5ef74174",
+          "annotations": null,
+          "countryCode": null,
+          "id": "2422",
+          "metadata": {},
+          "name": "USA 7s"
+        }
+      ],
+      "time": {
+        "gmtOffset": 2.0,
+        "label": "2026-12-05",
+        "millis": 1796477340000
+      },
+      "venue": {
+        "altId": "15911ec1-b442-4ed3-842d-a8d92b2653a5",
+        "city": "Cape Town",
+        "country": "South Africa",
+        "id": "1144",
+        "name": "DHL Stadium"
+      },
+      "weather": null
+    },
+    {
+      "attendance": null,
+      "competition": "Men's Sevens Series 2027",
+      "description": "Match 6",
+      "eventPhase": "Pool A",
+      "eventPhaseId": {
+        "subType": "A",
+        "type": "Pool"
+      },
+      "events": [
+        {
+          "abbr": null,
+          "altId": "d45db457-09c9-4603-8991-5abbcb94277b",
+          "end": {
+            "gmtOffset": 2.0,
+            "label": "2026-12-06",
+            "millis": 1796515200000
+          },
+          "eventStatus": {
+            "eventStatusID": 1,
+            "eventStatusName": "Scheduled"
+          },
+          "id": "d45db457-09c9-4603-8991-5abbcb94277b",
+          "impactPlayers": null,
+          "label": "Men's Sevens Series 2027",
+          "metadata": {},
+          "rankingsWeight": 0.0,
+          "seriesAltId": null,
+          "seriesId": null,
+          "sport": "mrs",
+          "start": {
+            "gmtOffset": 2.0,
+            "label": "2026-12-05",
+            "millis": 1796428800000
+          },
+          "teamPerformances": null,
+          "winningTeam": null
+        }
+      ],
+      "kc": null,
+      "matchAltId": "1ada828f-24eb-45c9-a308-53b1284ccc6b",
+      "matchId": "1ada828f-24eb-45c9-a308-53b1284ccc6b",
+      "outcome": "B",
+      "rankingsWeight": null,
+      "scores": [
+        19,
+        26
+      ],
+      "sport": "MRS",
+      "status": "C",
+      "teams": [
+        {
+          "abbreviation": "FIJ",
+          "altId": "5d67a9e9-ef86-4da9-a4b2-d9cd58734e3c",
+          "annotations": null,
+          "countryCode": null,
+          "id": "2413",
+          "metadata": {},
+          "name": "Fiji 7s"
+        },
+        {
+          "abbreviation": "FRA",
+          "altId": "fc02bf33-8338-43ed-b133-ab9665ffbcc3",
+          "annotations": null,
+          "countryCode": null,
+          "id": "2414",
+          "metadata": {},
+          "name": "France 7s"
+        }
+      ],
+      "time": {
+        "gmtOffset": 2.0,
+        "label": "2026-12-05",
+        "millis": 1796478660000
+      },
+      "venue": {
+        "altId": "15911ec1-b442-4ed3-842d-a8d92b2653a5",
+        "city": "Cape Town",
+        "country": "South Africa",
+        "id": "1144",
+        "name": "DHL Stadium"
+      },
+      "weather": null
+    },
+    {
+      "attendance": null,
+      "competition": "Men's Sevens Series 2027",
+      "description": "Match 7",
+      "eventPhase": "Pool B",
+      "eventPhaseId": {
+        "subType": "B",
+        "type": "Pool"
+      },
+      "events": [
+        {
+          "abbr": null,
+          "altId": "d45db457-09c9-4603-8991-5abbcb94277b",
+          "end": {
+            "gmtOffset": 2.0,
+            "label": "2026-12-06",
+            "millis": 1796515200000
+          },
+          "eventStatus": {
+            "eventStatusID": 1,
+            "eventStatusName": "Scheduled"
+          },
+          "id": "d45db457-09c9-4603-8991-5abbcb94277b",
+          "impactPlayers": null,
+          "label": "Men's Sevens Series 2027",
+          "metadata": {},
+          "rankingsWeight": 0.0,
+          "seriesAltId": null,
+          "seriesId": null,
+          "sport": "mrs",
+          "start": {
+            "gmtOffset": 2.0,
+            "label": "2026-12-05",
+            "millis": 1796428800000
+          },
+          "teamPerformances": null,
+          "winningTeam": null
+        }
+      ],
+      "kc": null,
+      "matchAltId": "e63d4ded-444f-4187-b2b0-701e676e9d94",
+      "matchId": "e63d4ded-444f-4187-b2b0-701e676e9d94",
+      "outcome": "B",
+      "rankingsWeight": null,
+      "scores": [
+        0,
+        12
+      ],
+      "sport": "MRS",
+      "status": "C",
+      "teams": [
+        {
+          "abbreviation": "ESP",
+          "altId": "03d2b025-6115-410e-b918-f09f901719d9",
+          "annotations": null,
+          "countryCode": null,
+          "id": "3913",
+          "metadata": {},
+          "name": "Spain 7s"
+        },
+        {
+          "abbreviation": "AUS",
+          "altId": "42354b65-c030-4845-bbf6-c423878149c7",
+          "annotations": null,
+          "countryCode": null,
+          "id": "2409",
+          "metadata": {},
+          "name": "Australia 7s"
+        }
+      ],
+      "time": {
+        "gmtOffset": 2.0,
+        "label": "2026-12-05",
+        "millis": 1796479980000
+      },
+      "venue": {
+        "altId": "15911ec1-b442-4ed3-842d-a8d92b2653a5",
+        "city": "Cape Town",
+        "country": "South Africa",
+        "id": "1144",
+        "name": "DHL Stadium"
+      },
+      "weather": null
+    },
+    {
+      "attendance": null,
+      "competition": "Men's Sevens Series 2027",
+      "description": "Match 8",
+      "eventPhase": "Pool B",
+      "eventPhaseId": {
+        "subType": "B",
+        "type": "Pool"
+      },
+      "events": [
+        {
+          "abbr": null,
+          "altId": "d45db457-09c9-4603-8991-5abbcb94277b",
+          "end": {
+            "gmtOffset": 2.0,
+            "label": "2026-12-06",
+            "millis": 1796515200000
+          },
+          "eventStatus": {
+            "eventStatusID": 1,
+            "eventStatusName": "Scheduled"
+          },
+          "id": "d45db457-09c9-4603-8991-5abbcb94277b",
+          "impactPlayers": null,
+          "label": "Men's Sevens Series 2027",
+          "metadata": {},
+          "rankingsWeight": 0.0,
+          "seriesAltId": null,
+          "seriesId": null,
+          "sport": "mrs",
+          "start": {
+            "gmtOffset": 2.0,
+            "label": "2026-12-05",
+            "millis": 1796428800000
+          },
+          "teamPerformances": null,
+          "winningTeam": null
+        }
+      ],
+      "kc": null,
+      "matchAltId": "09200aaa-2cdc-442a-8cc6-8b3c8b5a0415",
+      "matchId": "09200aaa-2cdc-442a-8cc6-8b3c8b5a0415",
+      "outcome": "B",
+      "rankingsWeight": null,
+      "scores": [
+        7,
+        33
+      ],
+      "sport": "MRS",
+      "status": "C",
+      "teams": [
+        {
+          "abbreviation": "ARG",
+          "altId": "d31fb0f6-a435-4218-af36-df87298ffb98",
+          "annotations": null,
+          "countryCode": null,
+          "id": "2408",
+          "metadata": {},
+          "name": "Argentina 7s"
+        },
+        {
+          "abbreviation": "RSA",
+          "altId": "677a0ddd-e324-4626-bda8-b093529638f7",
+          "annotations": null,
+          "countryCode": null,
+          "id": "2420",
+          "metadata": {},
+          "name": "South Africa 7s"
+        }
+      ],
+      "time": {
+        "gmtOffset": 2.0,
+        "label": "2026-12-05",
+        "millis": 1796481300000
+      },
+      "venue": {
+        "altId": "15911ec1-b442-4ed3-842d-a8d92b2653a5",
+        "city": "Cape Town",
+        "country": "South Africa",
+        "id": "1144",
+        "name": "DHL Stadium"
+      },
+      "weather": null
+    },
+    {
+      "attendance": null,
+      "competition": "Men's Sevens Series 2027",
+      "description": "Match 9",
+      "eventPhase": "Pool A",
+      "eventPhaseId": {
+        "subType": "A",
+        "type": "Pool"
+      },
+      "events": [
+        {
+          "abbr": null,
+          "altId": "d45db457-09c9-4603-8991-5abbcb94277b",
+          "end": {
+            "gmtOffset": 2.0,
+            "label": "2026-12-06",
+            "millis": 1796515200000
+          },
+          "eventStatus": {
+            "eventStatusID": 1,
+            "eventStatusName": "Scheduled"
+          },
+          "id": "d45db457-09c9-4603-8991-5abbcb94277b",
+          "impactPlayers": null,
+          "label": "Men's Sevens Series 2027",
+          "metadata": {},
+          "rankingsWeight": 0.0,
+          "seriesAltId": null,
+          "seriesId": null,
+          "sport": "mrs",
+          "start": {
+            "gmtOffset": 2.0,
+            "label": "2026-12-05",
+            "millis": 1796428800000
+          },
+          "teamPerformances": null,
+          "winningTeam": null
+        }
+      ],
+      "kc": null,
+      "matchAltId": "54c461b6-821e-4cf2-afd0-2c5a4b319eec",
+      "matchId": "54c461b6-821e-4cf2-afd0-2c5a4b319eec",
+      "outcome": "A",
+      "rankingsWeight": null,
+      "scores": [
+        19,
+        10
+      ],
+      "sport": "MRS",
+      "status": "C",
+      "teams": [
+        {
+          "abbreviation": "FIJ",
+          "altId": "5d67a9e9-ef86-4da9-a4b2-d9cd58734e3c",
+          "annotations": null,
+          "countryCode": null,
+          "id": "2413",
+          "metadata": {},
+          "name": "Fiji 7s"
+        },
+        {
+          "abbreviation": "USA",
+          "altId": "2076af5f-6ef0-443a-a296-b88b5ef74174",
+          "annotations": null,
+          "countryCode": null,
+          "id": "2422",
+          "metadata": {},
+          "name": "USA 7s"
+        }
+      ],
+      "time": {
+        "gmtOffset": 2.0,
+        "label": "2026-12-05",
+        "millis": 1796490600000
+      },
+      "venue": {
+        "altId": "15911ec1-b442-4ed3-842d-a8d92b2653a5",
+        "city": "Cape Town",
+        "country": "South Africa",
+        "id": "1144",
+        "name": "DHL Stadium"
+      },
+      "weather": null
+    },
+    {
+      "attendance": null,
+      "competition": "Men's Sevens Series 2027",
+      "description": "Match 10",
+      "eventPhase": "Pool A",
+      "eventPhaseId": {
+        "subType": "A",
+        "type": "Pool"
+      },
+      "events": [
+        {
+          "abbr": null,
+          "altId": "d45db457-09c9-4603-8991-5abbcb94277b",
+          "end": {
+            "gmtOffset": 2.0,
+            "label": "2026-12-06",
+            "millis": 1796515200000
+          },
+          "eventStatus": {
+            "eventStatusID": 1,
+            "eventStatusName": "Scheduled"
+          },
+          "id": "d45db457-09c9-4603-8991-5abbcb94277b",
+          "impactPlayers": null,
+          "label": "Men's Sevens Series 2027",
+          "metadata": {},
+          "rankingsWeight": 0.0,
+          "seriesAltId": null,
+          "seriesId": null,
+          "sport": "mrs",
+          "start": {
+            "gmtOffset": 2.0,
+            "label": "2026-12-05",
+            "millis": 1796428800000
+          },
+          "teamPerformances": null,
+          "winningTeam": null
+        }
+      ],
+      "kc": null,
+      "matchAltId": "2fc1a9de-adf6-4f6c-b883-8dfecfedf4ea",
+      "matchId": "2fc1a9de-adf6-4f6c-b883-8dfecfedf4ea",
+      "outcome": "A",
+      "rankingsWeight": null,
+      "scores": [
+        19,
+        14
+      ],
+      "sport": "MRS",
+      "status": "C",
+      "teams": [
+        {
+          "abbreviation": "FRA",
+          "altId": "fc02bf33-8338-43ed-b133-ab9665ffbcc3",
+          "annotations": null,
+          "countryCode": null,
+          "id": "2414",
+          "metadata": {},
+          "name": "France 7s"
+        },
+        {
+          "abbreviation": "NZL",
+          "altId": "f6ef636e-1798-44ca-af92-f9e1467c2b27",
+          "annotations": null,
+          "countryCode": null,
+          "id": "2416",
+          "metadata": {},
+          "name": "New Zealand 7s"
+        }
+      ],
+      "time": {
+        "gmtOffset": 2.0,
+        "label": "2026-12-05",
+        "millis": 1796491920000
+      },
+      "venue": {
+        "altId": "15911ec1-b442-4ed3-842d-a8d92b2653a5",
+        "city": "Cape Town",
+        "country": "South Africa",
+        "id": "1144",
+        "name": "DHL Stadium"
+      },
+      "weather": null
+    },
+    {
+      "attendance": null,
+      "competition": "Men's Sevens Series 2027",
+      "description": "Match 11",
+      "eventPhase": "Pool B",
+      "eventPhaseId": {
+        "subType": "B",
+        "type": "Pool"
+      },
+      "events": [
+        {
+          "abbr": null,
+          "altId": "d45db457-09c9-4603-8991-5abbcb94277b",
+          "end": {
+            "gmtOffset": 2.0,
+            "label": "2026-12-06",
+            "millis": 1796515200000
+          },
+          "eventStatus": {
+            "eventStatusID": 1,
+            "eventStatusName": "Scheduled"
+          },
+          "id": "d45db457-09c9-4603-8991-5abbcb94277b",
+          "impactPlayers": null,
+          "label": "Men's Sevens Series 2027",
+          "metadata": {},
+          "rankingsWeight": 0.0,
+          "seriesAltId": null,
+          "seriesId": null,
+          "sport": "mrs",
+          "start": {
+            "gmtOffset": 2.0,
+            "label": "2026-12-05",
+            "millis": 1796428800000
+          },
+          "teamPerformances": null,
+          "winningTeam": null
+        }
+      ],
+      "kc": null,
+      "matchAltId": "1b5af425-2f19-4a55-b4cf-f6b5b0ab75ef",
+      "matchId": "1b5af425-2f19-4a55-b4cf-f6b5b0ab75ef",
+      "outcome": "A",
+      "rankingsWeight": null,
+      "scores": [
+        40,
+        12
+      ],
+      "sport": "MRS",
+      "status": "C",
+      "teams": [
+        {
+          "abbreviation": "ARG",
+          "altId": "d31fb0f6-a435-4218-af36-df87298ffb98",
+          "annotations": null,
+          "countryCode": null,
+          "id": "2408",
+          "metadata": {},
+          "name": "Argentina 7s"
+        },
+        {
+          "abbreviation": "AUS",
+          "altId": "42354b65-c030-4845-bbf6-c423878149c7",
+          "annotations": null,
+          "countryCode": null,
+          "id": "2409",
+          "metadata": {},
+          "name": "Australia 7s"
+        }
+      ],
+      "time": {
+        "gmtOffset": 2.0,
+        "label": "2026-12-05",
+        "millis": 1796493240000
+      },
+      "venue": {
+        "altId": "15911ec1-b442-4ed3-842d-a8d92b2653a5",
+        "city": "Cape Town",
+        "country": "South Africa",
+        "id": "1144",
+        "name": "DHL Stadium"
+      },
+      "weather": null
+    },
+    {
+      "attendance": null,
+      "competition": "Men's Sevens Series 2027",
+      "description": "Match 12",
+      "eventPhase": "Pool B",
+      "eventPhaseId": {
+        "subType": "B",
+        "type": "Pool"
+      },
+      "events": [
+        {
+          "abbr": null,
+          "altId": "d45db457-09c9-4603-8991-5abbcb94277b",
+          "end": {
+            "gmtOffset": 2.0,
+            "label": "2026-12-06",
+            "millis": 1796515200000
+          },
+          "eventStatus": {
+            "eventStatusID": 1,
+            "eventStatusName": "Scheduled"
+          },
+          "id": "d45db457-09c9-4603-8991-5abbcb94277b",
+          "impactPlayers": null,
+          "label": "Men's Sevens Series 2027",
+          "metadata": {},
+          "rankingsWeight": 0.0,
+          "seriesAltId": null,
+          "seriesId": null,
+          "sport": "mrs",
+          "start": {
+            "gmtOffset": 2.0,
+            "label": "2026-12-05",
+            "millis": 1796428800000
+          },
+          "teamPerformances": null,
+          "winningTeam": null
+        }
+      ],
+      "kc": null,
+      "matchAltId": "b7875a98-d155-4eb0-9c22-dc0db70aba92",
+      "matchId": "b7875a98-d155-4eb0-9c22-dc0db70aba92",
+      "outcome": "A",
+      "rankingsWeight": null,
+      "scores": [
+        36,
+        14
+      ],
+      "sport": "MRS",
+      "status": "C",
+      "teams": [
+        {
+          "abbreviation": "RSA",
+          "altId": "677a0ddd-e324-4626-bda8-b093529638f7",
+          "annotations": null,
+          "countryCode": null,
+          "id": "2420",
+          "metadata": {},
+          "name": "South Africa 7s"
+        },
+        {
+          "abbreviation": "ESP",
+          "altId": "03d2b025-6115-410e-b918-f09f901719d9",
+          "annotations": null,
+          "countryCode": null,
+          "id": "3913",
+          "metadata": {},
+          "name": "Spain 7s"
+        }
+      ],
+      "time": {
+        "gmtOffset": 2.0,
+        "label": "2026-12-05",
+        "millis": 1796494860000
+      },
+      "venue": {
+        "altId": "15911ec1-b442-4ed3-842d-a8d92b2653a5",
+        "city": "Cape Town",
+        "country": "South Africa",
+        "id": "1144",
+        "name": "DHL Stadium"
+      },
+      "weather": null
+    },
+    {
+      "attendance": null,
+      "competition": "Men's Sevens Series 2027",
+      "description": "Match 13",
+      "eventPhase": "5th Place Semi Final",
+      "eventPhaseId": {
+        "subType": "Final",
+        "type": "Semi"
+      },
+      "events": [
+        {
+          "abbr": null,
+          "altId": "d45db457-09c9-4603-8991-5abbcb94277b",
+          "end": {
+            "gmtOffset": 2.0,
+            "label": "2026-12-06",
+            "millis": 1796515200000
+          },
+          "eventStatus": {
+            "eventStatusID": 1,
+            "eventStatusName": "Scheduled"
+          },
+          "id": "d45db457-09c9-4603-8991-5abbcb94277b",
+          "impactPlayers": null,
+          "label": "Men's Sevens Series 2027",
+          "metadata": {},
+          "rankingsWeight": 0.0,
+          "seriesAltId": null,
+          "seriesId": null,
+          "sport": "mrs",
+          "start": {
+            "gmtOffset": 2.0,
+            "label": "2026-12-05",
+            "millis": 1796428800000
+          },
+          "teamPerformances": null,
+          "winningTeam": null
+        }
+      ],
+      "kc": null,
+      "matchAltId": "a2496e06-cb08-4d5f-80d3-8ba260a069fe",
+      "matchId": "a2496e06-cb08-4d5f-80d3-8ba260a069fe",
+      "outcome": "A",
+      "rankingsWeight": null,
+      "scores": [
+        31,
+        7
+      ],
+      "sport": "MRS",
+      "status": "C",
+      "teams": [
+        {
+          "abbreviation": "NZL",
+          "altId": "f6ef636e-1798-44ca-af92-f9e1467c2b27",
+          "annotations": null,
+          "countryCode": null,
+          "id": "2416",
+          "metadata": {},
+          "name": "New Zealand 7s"
+        },
+        {
+          "abbreviation": "ESP",
+          "altId": "03d2b025-6115-410e-b918-f09f901719d9",
+          "annotations": null,
+          "countryCode": null,
+          "id": "3913",
+          "metadata": {},
+          "name": "Spain 7s"
+        }
+      ],
+      "time": {
+        "gmtOffset": 2.0,
+        "label": "2026-12-06",
+        "millis": 1796548440000
+      },
+      "venue": {
+        "altId": "15911ec1-b442-4ed3-842d-a8d92b2653a5",
+        "city": "Cape Town",
+        "country": "South Africa",
+        "id": "1144",
+        "name": "DHL Stadium"
+      },
+      "weather": null
+    },
+    {
+      "attendance": null,
+      "competition": "Men's Sevens Series 2027",
+      "description": "Match 14",
+      "eventPhase": "5th Place Semi Final",
+      "eventPhaseId": {
+        "subType": "Final",
+        "type": "Semi"
+      },
+      "events": [
+        {
+          "abbr": null,
+          "altId": "d45db457-09c9-4603-8991-5abbcb94277b",
+          "end": {
+            "gmtOffset": 2.0,
+            "label": "2026-12-06",
+            "millis": 1796515200000
+          },
+          "eventStatus": {
+            "eventStatusID": 1,
+            "eventStatusName": "Scheduled"
+          },
+          "id": "d45db457-09c9-4603-8991-5abbcb94277b",
+          "impactPlayers": null,
+          "label": "Men's Sevens Series 2027",
+          "metadata": {},
+          "rankingsWeight": 0.0,
+          "seriesAltId": null,
+          "seriesId": null,
+          "sport": "mrs",
+          "start": {
+            "gmtOffset": 2.0,
+            "label": "2026-12-05",
+            "millis": 1796428800000
+          },
+          "teamPerformances": null,
+          "winningTeam": null
+        }
+      ],
+      "kc": null,
+      "matchAltId": "b9cacdb5-0baa-4537-9240-9ca29d53afad",
+      "matchId": "b9cacdb5-0baa-4537-9240-9ca29d53afad",
+      "outcome": "A",
+      "rankingsWeight": null,
+      "scores": [
+        31,
+        21
+      ],
+      "sport": "MRS",
+      "status": "C",
+      "teams": [
+        {
+          "abbreviation": "AUS",
+          "altId": "42354b65-c030-4845-bbf6-c423878149c7",
+          "annotations": null,
+          "countryCode": null,
+          "id": "2409",
+          "metadata": {},
+          "name": "Australia 7s"
+        },
+        {
+          "abbreviation": "USA",
+          "altId": "2076af5f-6ef0-443a-a296-b88b5ef74174",
+          "annotations": null,
+          "countryCode": null,
+          "id": "2422",
+          "metadata": {},
+          "name": "USA 7s"
+        }
+      ],
+      "time": {
+        "gmtOffset": 2.0,
+        "label": "2026-12-06",
+        "millis": 1796549760000
+      },
+      "venue": {
+        "altId": "15911ec1-b442-4ed3-842d-a8d92b2653a5",
+        "city": "Cape Town",
+        "country": "South Africa",
+        "id": "1144",
+        "name": "DHL Stadium"
+      },
+      "weather": null
+    },
+    {
+      "attendance": null,
+      "competition": "Men's Sevens Series 2027",
+      "description": "Match 15",
+      "eventPhase": "Cup Semi Finals",
+      "eventPhaseId": {
+        "subType": "Final",
+        "type": "Semi"
+      },
+      "events": [
+        {
+          "abbr": null,
+          "altId": "d45db457-09c9-4603-8991-5abbcb94277b",
+          "end": {
+            "gmtOffset": 2.0,
+            "label": "2026-12-06",
+            "millis": 1796515200000
+          },
+          "eventStatus": {
+            "eventStatusID": 1,
+            "eventStatusName": "Scheduled"
+          },
+          "id": "d45db457-09c9-4603-8991-5abbcb94277b",
+          "impactPlayers": null,
+          "label": "Men's Sevens Series 2027",
+          "metadata": {},
+          "rankingsWeight": 0.0,
+          "seriesAltId": null,
+          "seriesId": null,
+          "sport": "mrs",
+          "start": {
+            "gmtOffset": 2.0,
+            "label": "2026-12-05",
+            "millis": 1796428800000
+          },
+          "teamPerformances": null,
+          "winningTeam": null
+        }
+      ],
+      "kc": null,
+      "matchAltId": "8e73bd7e-7c87-4643-91db-80a282e2e417",
+      "matchId": "8e73bd7e-7c87-4643-91db-80a282e2e417",
+      "outcome": "B",
+      "rankingsWeight": null,
+      "scores": [
+        19,
+        21
+      ],
+      "sport": "MRS",
+      "status": "C",
+      "teams": [
+        {
+          "abbreviation": "FRA",
+          "altId": "fc02bf33-8338-43ed-b133-ab9665ffbcc3",
+          "annotations": null,
+          "countryCode": null,
+          "id": "2414",
+          "metadata": {},
+          "name": "France 7s"
+        },
+        {
+          "abbreviation": "ARG",
+          "altId": "d31fb0f6-a435-4218-af36-df87298ffb98",
+          "annotations": null,
+          "countryCode": null,
+          "id": "2408",
+          "metadata": {},
+          "name": "Argentina 7s"
+        }
+      ],
+      "time": {
+        "gmtOffset": 2.0,
+        "label": "2026-12-06",
+        "millis": 1796554320000
+      },
+      "venue": {
+        "altId": "15911ec1-b442-4ed3-842d-a8d92b2653a5",
+        "city": "Cape Town",
+        "country": "South Africa",
+        "id": "1144",
+        "name": "DHL Stadium"
+      },
+      "weather": null
+    },
+    {
+      "attendance": null,
+      "competition": "Men's Sevens Series 2027",
+      "description": "Match 16",
+      "eventPhase": "Cup Semi Finals",
+      "eventPhaseId": {
+        "subType": "Final",
+        "type": "Semi"
+      },
+      "events": [
+        {
+          "abbr": null,
+          "altId": "d45db457-09c9-4603-8991-5abbcb94277b",
+          "end": {
+            "gmtOffset": 2.0,
+            "label": "2026-12-06",
+            "millis": 1796515200000
+          },
+          "eventStatus": {
+            "eventStatusID": 1,
+            "eventStatusName": "Scheduled"
+          },
+          "id": "d45db457-09c9-4603-8991-5abbcb94277b",
+          "impactPlayers": null,
+          "label": "Men's Sevens Series 2027",
+          "metadata": {},
+          "rankingsWeight": 0.0,
+          "seriesAltId": null,
+          "seriesId": null,
+          "sport": "mrs",
+          "start": {
+            "gmtOffset": 2.0,
+            "label": "2026-12-05",
+            "millis": 1796428800000
+          },
+          "teamPerformances": null,
+          "winningTeam": null
+        }
+      ],
+      "kc": null,
+      "matchAltId": "f2e60d6f-dc10-4fa8-bfb2-fbaed0b1117f",
+      "matchId": "f2e60d6f-dc10-4fa8-bfb2-fbaed0b1117f",
+      "outcome": "A",
+      "rankingsWeight": null,
+      "scores": [
+        21,
+        17
+      ],
+      "sport": "MRS",
+      "status": "C",
+      "teams": [
+        {
+          "abbreviation": "RSA",
+          "altId": "677a0ddd-e324-4626-bda8-b093529638f7",
+          "annotations": null,
+          "countryCode": null,
+          "id": "2420",
+          "metadata": {},
+          "name": "South Africa 7s"
+        },
+        {
+          "abbreviation": "FIJ",
+          "altId": "5d67a9e9-ef86-4da9-a4b2-d9cd58734e3c",
+          "annotations": null,
+          "countryCode": null,
+          "id": "2413",
+          "metadata": {},
+          "name": "Fiji 7s"
+        }
+      ],
+      "time": {
+        "gmtOffset": 2.0,
+        "label": "2026-12-06",
+        "millis": 1796555640000
+      },
+      "venue": {
+        "altId": "15911ec1-b442-4ed3-842d-a8d92b2653a5",
+        "city": "Cape Town",
+        "country": "South Africa",
+        "id": "1144",
+        "name": "DHL Stadium"
+      },
+      "weather": null
+    },
+    {
+      "attendance": null,
+      "competition": "Men's Sevens Series 2027",
+      "description": "Match 17",
+      "eventPhase": "7th Place Play-Off",
+      "eventPhaseId": {
+        "subType": "7th",
+        "type": "Play-Off"
+      },
+      "events": [
+        {
+          "abbr": null,
+          "altId": "d45db457-09c9-4603-8991-5abbcb94277b",
+          "end": {
+            "gmtOffset": 2.0,
+            "label": "2026-12-06",
+            "millis": 1796515200000
+          },
+          "eventStatus": {
+            "eventStatusID": 1,
+            "eventStatusName": "Scheduled"
+          },
+          "id": "d45db457-09c9-4603-8991-5abbcb94277b",
+          "impactPlayers": null,
+          "label": "Men's Sevens Series 2027",
+          "metadata": {},
+          "rankingsWeight": 0.0,
+          "seriesAltId": null,
+          "seriesId": null,
+          "sport": "mrs",
+          "start": {
+            "gmtOffset": 2.0,
+            "label": "2026-12-05",
+            "millis": 1796428800000
+          },
+          "teamPerformances": null,
+          "winningTeam": null
+        }
+      ],
+      "kc": null,
+      "matchAltId": "460df43e-a767-45ab-987a-1397939a8a9b",
+      "matchId": "460df43e-a767-45ab-987a-1397939a8a9b",
+      "outcome": "B",
+      "rankingsWeight": null,
+      "scores": [
+        5,
+        7
+      ],
+      "sport": "MRS",
+      "status": "C",
+      "teams": [
+        {
+          "abbreviation": "ESP",
+          "altId": "03d2b025-6115-410e-b918-f09f901719d9",
+          "annotations": null,
+          "countryCode": null,
+          "id": "3913",
+          "metadata": {},
+          "name": "Spain 7s"
+        },
+        {
+          "abbreviation": "USA",
+          "altId": "2076af5f-6ef0-443a-a296-b88b5ef74174",
+          "annotations": null,
+          "countryCode": null,
+          "id": "2422",
+          "metadata": {},
+          "name": "USA 7s"
+        }
+      ],
+      "time": {
+        "gmtOffset": 2.0,
+        "label": "2026-12-06",
+        "millis": 1796559600000
+      },
+      "venue": {
+        "altId": "15911ec1-b442-4ed3-842d-a8d92b2653a5",
+        "city": "Cape Town",
+        "country": "South Africa",
+        "id": "1144",
+        "name": "DHL Stadium"
+      },
+      "weather": null
+    },
+    {
+      "attendance": null,
+      "competition": "Men's Sevens Series 2027",
+      "description": "Match 18",
+      "eventPhase": "5th Place Play-Off",
+      "eventPhaseId": {
+        "subType": "5th",
+        "type": "Play-Off"
+      },
+      "events": [
+        {
+          "abbr": null,
+          "altId": "d45db457-09c9-4603-8991-5abbcb94277b",
+          "end": {
+            "gmtOffset": 2.0,
+            "label": "2026-12-06",
+            "millis": 1796515200000
+          },
+          "eventStatus": {
+            "eventStatusID": 1,
+            "eventStatusName": "Scheduled"
+          },
+          "id": "d45db457-09c9-4603-8991-5abbcb94277b",
+          "impactPlayers": null,
+          "label": "Men's Sevens Series 2027",
+          "metadata": {},
+          "rankingsWeight": 0.0,
+          "seriesAltId": null,
+          "seriesId": null,
+          "sport": "mrs",
+          "start": {
+            "gmtOffset": 2.0,
+            "label": "2026-12-05",
+            "millis": 1796428800000
+          },
+          "teamPerformances": null,
+          "winningTeam": null
+        }
+      ],
+      "kc": null,
+      "matchAltId": "8d2ae4f8-2705-45d5-a536-5ceb7643cf23",
+      "matchId": "8d2ae4f8-2705-45d5-a536-5ceb7643cf23",
+      "outcome": "A",
+      "rankingsWeight": null,
+      "scores": [
+        17,
+        12
+      ],
+      "sport": "MRS",
+      "status": "C",
+      "teams": [
+        {
+          "abbreviation": "NZL",
+          "altId": "f6ef636e-1798-44ca-af92-f9e1467c2b27",
+          "annotations": null,
+          "countryCode": null,
+          "id": "2416",
+          "metadata": {},
+          "name": "New Zealand 7s"
+        },
+        {
+          "abbreviation": "AUS",
+          "altId": "42354b65-c030-4845-bbf6-c423878149c7",
+          "annotations": null,
+          "countryCode": null,
+          "id": "2409",
+          "metadata": {},
+          "name": "Australia 7s"
+        }
+      ],
+      "time": {
+        "gmtOffset": 2.0,
+        "label": "2026-12-06",
+        "millis": 1796562240000
+      },
+      "venue": {
+        "altId": "15911ec1-b442-4ed3-842d-a8d92b2653a5",
+        "city": "Cape Town",
+        "country": "South Africa",
+        "id": "1144",
+        "name": "DHL Stadium"
+      },
+      "weather": null
+    },
+    {
+      "attendance": null,
+      "competition": "Men's Sevens Series 2027",
+      "description": "Match 19",
+      "eventPhase": "3rd Place Play-Off",
+      "eventPhaseId": {
+        "subType": "3rd",
+        "type": "Play-Off"
+      },
+      "events": [
+        {
+          "abbr": null,
+          "altId": "d45db457-09c9-4603-8991-5abbcb94277b",
+          "end": {
+            "gmtOffset": 2.0,
+            "label": "2026-12-06",
+            "millis": 1796515200000
+          },
+          "eventStatus": {
+            "eventStatusID": 1,
+            "eventStatusName": "Scheduled"
+          },
+          "id": "d45db457-09c9-4603-8991-5abbcb94277b",
+          "impactPlayers": null,
+          "label": "Men's Sevens Series 2027",
+          "metadata": {},
+          "rankingsWeight": 0.0,
+          "seriesAltId": null,
+          "seriesId": null,
+          "sport": "mrs",
+          "start": {
+            "gmtOffset": 2.0,
+            "label": "2026-12-05",
+            "millis": 1796428800000
+          },
+          "teamPerformances": null,
+          "winningTeam": null
+        }
+      ],
+      "kc": null,
+      "matchAltId": "10996981-3304-4739-8f5e-4b0442e80b17",
+      "matchId": "10996981-3304-4739-8f5e-4b0442e80b17",
+      "outcome": "A",
+      "rankingsWeight": null,
+      "scores": [
+        38,
+        17
+      ],
+      "sport": "MRS",
+      "status": "C",
+      "teams": [
+        {
+          "abbreviation": "FRA",
+          "altId": "fc02bf33-8338-43ed-b133-ab9665ffbcc3",
+          "annotations": null,
+          "countryCode": null,
+          "id": "2414",
+          "metadata": {},
+          "name": "France 7s"
+        },
+        {
+          "abbreviation": "FIJ",
+          "altId": "5d67a9e9-ef86-4da9-a4b2-d9cd58734e3c",
+          "annotations": null,
+          "countryCode": null,
+          "id": "2413",
+          "metadata": {},
+          "name": "Fiji 7s"
+        }
+      ],
+      "time": {
+        "gmtOffset": 2.0,
+        "label": "2026-12-06",
+        "millis": 1796566320000
+      },
+      "venue": {
+        "altId": "15911ec1-b442-4ed3-842d-a8d92b2653a5",
+        "city": "Cape Town",
+        "country": "South Africa",
+        "id": "1144",
+        "name": "DHL Stadium"
+      },
+      "weather": null
+    },
+    {
+      "attendance": null,
+      "competition": "Men's Sevens Series 2027",
+      "description": "Match 20",
+      "eventPhase": "Cup Final",
+      "eventPhaseId": {
+        "subType": "Final",
+        "type": "Final"
+      },
+      "events": [
+        {
+          "abbr": null,
+          "altId": "d45db457-09c9-4603-8991-5abbcb94277b",
+          "end": {
+            "gmtOffset": 2.0,
+            "label": "2026-12-06",
+            "millis": 1796515200000
+          },
+          "eventStatus": {
+            "eventStatusID": 1,
+            "eventStatusName": "Scheduled"
+          },
+          "id": "d45db457-09c9-4603-8991-5abbcb94277b",
+          "impactPlayers": null,
+          "label": "Men's Sevens Series 2027",
+          "metadata": {},
+          "rankingsWeight": 0.0,
+          "seriesAltId": null,
+          "seriesId": null,
+          "sport": "mrs",
+          "start": {
+            "gmtOffset": 2.0,
+            "label": "2026-12-05",
+            "millis": 1796428800000
+          },
+          "teamPerformances": null,
+          "winningTeam": null
+        }
+      ],
+      "kc": null,
+      "matchAltId": "5e861c90-7578-40cc-90d5-85f4d21451fb",
+      "matchId": "5e861c90-7578-40cc-90d5-85f4d21451fb",
+      "outcome": "A",
+      "rankingsWeight": null,
+      "scores": [
+        24,
+        17
+      ],
+      "sport": "MRS",
+      "status": "C",
+      "teams": [
+        {
+          "abbreviation": "ARG",
+          "altId": "d31fb0f6-a435-4218-af36-df87298ffb98",
+          "annotations": null,
+          "countryCode": null,
+          "id": "2408",
+          "metadata": {},
+          "name": "Argentina 7s"
+        },
+        {
+          "abbreviation": "RSA",
+          "altId": "677a0ddd-e324-4626-bda8-b093529638f7",
+          "annotations": null,
+          "countryCode": null,
+          "id": "2420",
+          "metadata": {},
+          "name": "South Africa 7s"
+        }
+      ],
+      "time": {
+        "gmtOffset": 2.0,
+        "label": "2026-12-06",
+        "millis": 1796569980000
+      },
+      "venue": {
+        "altId": "15911ec1-b442-4ed3-842d-a8d92b2653a5",
+        "city": "Cape Town",
+        "country": "South Africa",
+        "id": "1144",
+        "name": "DHL Stadium"
+      },
+      "weather": null
+    }
+  ]
+}

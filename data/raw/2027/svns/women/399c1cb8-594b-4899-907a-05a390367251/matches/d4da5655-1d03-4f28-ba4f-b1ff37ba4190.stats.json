@@ -1,0 +1,1547 @@
+{
+  "match": {
+    "attendance": null,
+    "competition": "Women's Sevens Series 2027",
+    "description": "Match 1",
+    "eventPhase": "Pool A",
+    "eventPhaseId": {
+      "subType": "A",
+      "type": "Pool"
+    },
+    "events": [
+      {
+        "abbr": "Dubai",
+        "altId": "399c1cb8-594b-4899-907a-05a390367251",
+        "end": {
+          "gmtOffset": 4.0,
+          "label": "2026-11-29",
+          "millis": 1795910400000
+        },
+        "eventStatus": {
+          "eventStatusID": 1,
+          "eventStatusName": "Scheduled"
+        },
+        "id": "399c1cb8-594b-4899-907a-05a390367251",
+        "impactPlayers": null,
+        "label": "Women's Sevens Series 2027",
+        "metadata": {},
+        "rankingsWeight": 0.0,
+        "seriesAltId": null,
+        "seriesId": null,
+        "sport": "wrs",
+        "start": {
+          "gmtOffset": 4.0,
+          "label": "2026-11-28",
+          "millis": 1795824000000
+        },
+        "teamPerformances": null,
+        "winningTeam": null
+      }
+    ],
+    "kc": null,
+    "matchAltId": "d4da5655-1d03-4f28-ba4f-b1ff37ba4190",
+    "matchId": "d4da5655-1d03-4f28-ba4f-b1ff37ba4190",
+    "outcome": "A",
+    "rankingsWeight": null,
+    "scores": [
+      31,
+      0
+    ],
+    "sport": "wrs",
+    "status": "C",
+    "teams": [
+      {
+        "abbreviation": "USA",
+        "altId": "cc8bb81f-30ab-4536-be0f-d57b2532d83f",
+        "annotations": null,
+        "countryCode": null,
+        "id": "3974",
+        "metadata": {},
+        "name": "USA 7s"
+      },
+      {
+        "abbreviation": "ESP",
+        "altId": "7bb9c3f9-e0d2-4cf0-ac51-400b4610cec7",
+        "annotations": null,
+        "countryCode": null,
+        "id": "3967",
+        "metadata": {},
+        "name": "Spain 7s"
+      }
+    ],
+    "time": {
+      "gmtOffset": 4.0,
+      "label": "2026-11-28",
+      "millis": 1795845600000
+    },
+    "venue": {
+      "altId": "7615657a-9a1b-4904-a5f2-914db2453054",
+      "city": "Dubai",
+      "country": "United Arab Emirates",
+      "id": "892",
+      "name": "The Sevens Stadium"
+    },
+    "weather": {
+      "matchMaxTemperature": null,
+      "matchMinTemperature": null,
+      "matchPitchConditions": null,
+      "matchWeather": null,
+      "matchWindConditions": null
+    }
+  },
+  "teamStats": [
+    {
+      "playerStats": [
+        {
+          "number": "2",
+          "player": {
+            "altId": "6ac1b04f-0139-4560-8343-47a119eedc27",
+            "caps": 10,
+            "country": "United States",
+            "dob": {
+              "gmtOffset": 0.0,
+              "label": "1996-08-12",
+              "millis": 839808000000
+            },
+            "dod": null,
+            "firstMatch": {
+              "gmtOffset": 2.0,
+              "label": "2018-06-08",
+              "millis": 1528464480000
+            },
+            "gender": "F",
+            "hallOfFameInducted": null,
+            "hasBeenImpactPlayer": true,
+            "hasBeenPlayerOfFinal": true,
+            "hasLeftSquad": false,
+            "height": 177,
+            "id": "63987",
+            "isForward": false,
+            "isPlayerOfTheMatch": false,
+            "isPlayerOfTheMatchNominee": false,
+            "isReplacement": false,
+            "lastMatch": {
+              "gmtOffset": 1.0,
+              "label": "2025-09-06",
+              "millis": 1757161800000
+            },
+            "maiden": null,
+            "name": {
+              "display": "Ilona Maher",
+              "first": {
+                "known": "Ilona",
+                "official": "Ilona Delsing Rosa"
+              },
+              "initials": "IDR",
+              "last": {
+                "known": "Maher",
+                "official": "Maher"
+              }
+            },
+            "nickname": null,
+            "pob": "Vermont, United States",
+            "role": "Player",
+            "weight": 0
+          },
+          "position": "Bck",
+          "positionLabel": "Back",
+          "stats": {
+            "Points": 10.0,
+            "Tries": 2.0
+          }
+        },
+        {
+          "number": "1",
+          "player": {
+            "altId": "0211633b-78a5-43ea-b1b1-0fca182bc447",
+            "caps": 0,
+            "country": "United States",
+            "dob": {
+              "gmtOffset": 0.0,
+              "label": "2000-03-25",
+              "millis": 953942400000
+            },
+            "dod": null,
+            "firstMatch": {
+              "gmtOffset": 9.0,
+              "label": "2021-07-29",
+              "millis": 1627549200000
+            },
+            "gender": "F",
+            "hallOfFameInducted": null,
+            "hasBeenImpactPlayer": true,
+            "hasBeenPlayerOfFinal": true,
+            "hasLeftSquad": false,
+            "height": 162,
+            "id": "71764",
+            "isForward": false,
+            "isPlayerOfTheMatch": false,
+            "isPlayerOfTheMatchNominee": false,
+            "isReplacement": false,
+            "lastMatch": {
+              "gmtOffset": 2.0,
+              "label": "2026-06-07",
+              "millis": 1780841100000
+            },
+            "maiden": null,
+            "name": {
+              "display": "Ariana Ramsey",
+              "first": {
+                "known": "Ariana",
+                "official": "Ariana"
+              },
+              "initials": "A",
+              "last": {
+                "known": "Ramsey",
+                "official": "Ramsey"
+              }
+            },
+            "nickname": null,
+            "pob": "Pennsylvania, United States",
+            "role": "Player",
+            "weight": 63
+          },
+          "position": "Bck",
+          "positionLabel": "Back",
+          "stats": {}
+        },
+        {
+          "number": "15",
+          "player": {
+            "altId": "9c04d5ce-a033-489b-a55f-addb6610f973",
+            "caps": 0,
+            "country": "United States",
+            "dob": {
+              "gmtOffset": 0.0,
+              "label": "1999-08-06",
+              "millis": 933897600000
+            },
+            "dod": null,
+            "firstMatch": {
+              "gmtOffset": -7.0,
+              "label": "2021-09-18",
+              "millis": 1631980800000
+            },
+            "gender": "F",
+            "hallOfFameInducted": null,
+            "hasBeenImpactPlayer": false,
+            "hasBeenPlayerOfFinal": true,
+            "hasLeftSquad": false,
+            "height": 162,
+            "id": "72092",
+            "isForward": true,
+            "isPlayerOfTheMatch": false,
+            "isPlayerOfTheMatchNominee": false,
+            "isReplacement": false,
+            "lastMatch": {
+              "gmtOffset": 2.0,
+              "label": "2026-06-07",
+              "millis": 1780841100000
+            },
+            "maiden": null,
+            "name": {
+              "display": "Rachel Strasdas",
+              "first": {
+                "known": "Rachel",
+                "official": "Rachel"
+              },
+              "initials": "R",
+              "last": {
+                "known": "Strasdas",
+                "official": "Strasdas"
+              }
+            },
+            "nickname": null,
+            "pob": "Utah, United States",
+            "role": "Player",
+            "weight": 62
+          },
+          "position": "For",
+          "positionLabel": "Forward",
+          "stats": {}
+        },
+        {
+          "number": "26",
+          "player": {
+            "altId": "73decd6d-3380-4d86-9877-2f5257876e8e",
+            "caps": 5,
+            "country": "United States",
+            "dob": {
+              "gmtOffset": 0.0,
+              "label": "2004-04-12",
+              "millis": 1081728000000
+            },
+            "dod": null,
+            "firstMatch": {
+              "gmtOffset": 1.0,
+              "label": "2024-07-14",
+              "millis": 1720974600000
+            },
+            "gender": "F",
+            "hallOfFameInducted": null,
+            "hasBeenImpactPlayer": false,
+            "hasBeenPlayerOfFinal": false,
+            "hasLeftSquad": false,
+            "height": 0,
+            "id": "73decd6d-3380-4d86-9877-2f5257876e8e",
+            "isForward": false,
+            "isPlayerOfTheMatch": false,
+            "isPlayerOfTheMatchNominee": false,
+            "isReplacement": true,
+            "lastMatch": {
+              "gmtOffset": -4.0,
+              "label": "2026-10-30",
+              "millis": 1793394900000
+            },
+            "maiden": null,
+            "name": {
+              "display": "Ashley Cowdrey",
+              "first": {
+                "known": "Ashley",
+                "official": "Ashley Shannon"
+              },
+              "initials": "AS",
+              "last": {
+                "known": "Cowdrey",
+                "official": "Cowdrey"
+              }
+            },
+            "nickname": null,
+            "pob": null,
+            "role": "Player",
+            "weight": 0
+          },
+          "position": "NPR",
+          "positionLabel": "Non-Playing Reserve",
+          "stats": {}
+        },
+        {
+          "number": "22",
+          "player": {
+            "altId": "3c6ac0a6-4f4b-4898-b93f-d6d416b04d63",
+            "caps": 1,
+            "country": "United States",
+            "dob": {
+              "gmtOffset": 0.0,
+              "label": "1998-05-22",
+              "millis": 895795200000
+            },
+            "dod": null,
+            "firstMatch": {
+              "gmtOffset": 12.0,
+              "label": "2022-06-06",
+              "millis": 1654474500000
+            },
+            "gender": "F",
+            "hallOfFameInducted": null,
+            "hasBeenImpactPlayer": false,
+            "hasBeenPlayerOfFinal": true,
+            "hasLeftSquad": false,
+            "height": 163,
+            "id": "73801",
+            "isForward": true,
+            "isPlayerOfTheMatch": false,
+            "isPlayerOfTheMatchNominee": false,
+            "isReplacement": false,
+            "lastMatch": {
+              "gmtOffset": 2.0,
+              "label": "2026-06-07",
+              "millis": 1780841100000
+            },
+            "maiden": null,
+            "name": {
+              "display": "Sammy Sullivan",
+              "first": {
+                "known": "Sammy",
+                "official": "Samantha Kate"
+              },
+              "initials": "SK",
+              "last": {
+                "known": "Sullivan",
+                "official": "Sullivan"
+              }
+            },
+            "nickname": null,
+            "pob": "Washington, United States",
+            "role": "Player",
+            "weight": 65
+          },
+          "position": "For",
+          "positionLabel": "Forward",
+          "stats": {}
+        },
+        {
+          "number": "24",
+          "player": {
+            "altId": "c3bc0460-d900-4e51-9ef0-6a94340aa12a",
+            "caps": 0,
+            "country": "United States",
+            "dob": {
+              "gmtOffset": 0.0,
+              "label": "2000-11-16",
+              "millis": 974332800000
+            },
+            "dod": null,
+            "firstMatch": {
+              "gmtOffset": -3.0,
+              "label": "2023-06-03",
+              "millis": 1685815200000
+            },
+            "gender": "F",
+            "hallOfFameInducted": null,
+            "hasBeenImpactPlayer": false,
+            "hasBeenPlayerOfFinal": true,
+            "hasLeftSquad": false,
+            "height": 0,
+            "id": "c3bc0460-d900-4e51-9ef0-6a94340aa12a",
+            "isForward": false,
+            "isPlayerOfTheMatch": false,
+            "isPlayerOfTheMatchNominee": false,
+            "isReplacement": true,
+            "lastMatch": {
+              "gmtOffset": 2.0,
+              "label": "2026-06-07",
+              "millis": 1780841100000
+            },
+            "maiden": null,
+            "name": {
+              "display": "Su Adegoke",
+              "first": {
+                "known": "Su",
+                "official": "Susan Adesola"
+              },
+              "initials": "SA",
+              "last": {
+                "known": "Adegoke",
+                "official": "Adegoke"
+              }
+            },
+            "nickname": null,
+            "pob": null,
+            "role": "Player",
+            "weight": 0
+          },
+          "position": "Rep",
+          "positionLabel": "Replacement",
+          "stats": {
+            "Points": 5.0,
+            "Tries": 1.0
+          }
+        },
+        {
+          "number": "13",
+          "player": {
+            "altId": "49e851ed-373b-4b2d-9ca7-c550deea63d9",
+            "caps": 6,
+            "country": "United States",
+            "dob": {
+              "gmtOffset": 0.0,
+              "label": "1995-12-27",
+              "millis": 820022400000
+            },
+            "dod": null,
+            "firstMatch": {
+              "gmtOffset": 0.0,
+              "label": "2018-11-09",
+              "millis": 1541792700000
+            },
+            "gender": "F",
+            "hallOfFameInducted": null,
+            "hasBeenImpactPlayer": false,
+            "hasBeenPlayerOfFinal": true,
+            "hasLeftSquad": false,
+            "height": 162,
+            "id": "65040",
+            "isForward": false,
+            "isPlayerOfTheMatch": false,
+            "isPlayerOfTheMatchNominee": false,
+            "isReplacement": true,
+            "lastMatch": {
+              "gmtOffset": 8.0,
+              "label": "2026-04-19",
+              "millis": 1776581340000
+            },
+            "maiden": null,
+            "name": {
+              "display": "Sarah Levy",
+              "first": {
+                "known": "Sarah",
+                "official": "Sarah Iris"
+              },
+              "initials": "SI",
+              "last": {
+                "known": "Levy",
+                "official": "Levy"
+              }
+            },
+            "nickname": null,
+            "pob": null,
+            "role": "Player",
+            "weight": 63
+          },
+          "position": "Rep",
+          "positionLabel": "Replacement",
+          "stats": {}
+        },
+        {
+          "number": "3",
+          "player": {
+            "altId": "406c3d9e-034f-4dbb-9738-2aa23b4654cb",
+            "caps": 10,
+            "country": "United States",
+            "dob": {
+              "gmtOffset": 0.0,
+              "label": "1998-04-29",
+              "millis": 893808000000
+            },
+            "dod": null,
+            "firstMatch": {
+              "gmtOffset": 4.0,
+              "label": "2016-12-01",
+              "millis": 1480584480000
+            },
+            "gender": "F",
+            "hallOfFameInducted": null,
+            "hasBeenImpactPlayer": false,
+            "hasBeenPlayerOfFinal": true,
+            "hasLeftSquad": false,
+            "height": 160,
+            "id": "59473",
+            "isForward": false,
+            "isPlayerOfTheMatch": false,
+            "isPlayerOfTheMatchNominee": false,
+            "isReplacement": false,
+            "lastMatch": {
+              "gmtOffset": 2.0,
+              "label": "2026-06-07",
+              "millis": 1780841100000
+            },
+            "maiden": null,
+            "name": {
+              "display": "Kayla Canett",
+              "first": {
+                "known": "Kayla",
+                "official": "Kayla Merrill"
+              },
+              "initials": "KM",
+              "last": {
+                "known": "Canett",
+                "official": "Canett-Oca"
+              }
+            },
+            "nickname": null,
+            "pob": "California, United States",
+            "role": "Player",
+            "weight": 63
+          },
+          "position": "Bck",
+          "positionLabel": "Back",
+          "stats": {
+            "Conversions": 3.0,
+            "MissedConversions": 2.0,
+            "Points": 6.0
+          }
+        },
+        {
+          "number": "12",
+          "player": {
+            "altId": "bc22884e-6606-4a4d-a3c0-05379dfee4f7",
+            "caps": 0,
+            "country": "United States",
+            "dob": {
+              "gmtOffset": 0.0,
+              "label": "1994-10-14",
+              "millis": 782092800000
+            },
+            "dod": null,
+            "firstMatch": {
+              "gmtOffset": 11.0,
+              "label": "2019-02-01",
+              "millis": 1548988080000
+            },
+            "gender": "F",
+            "hallOfFameInducted": null,
+            "hasBeenImpactPlayer": true,
+            "hasBeenPlayerOfFinal": true,
+            "hasLeftSquad": false,
+            "height": 160,
+            "id": "65742",
+            "isForward": true,
+            "isPlayerOfTheMatch": false,
+            "isPlayerOfTheMatchNominee": false,
+            "isReplacement": false,
+            "lastMatch": {
+              "gmtOffset": 2.0,
+              "label": "2026-06-07",
+              "millis": 1780841100000
+            },
+            "maiden": null,
+            "name": {
+              "display": "Kristi Kirshe",
+              "first": {
+                "known": "Kristi",
+                "official": "Kristi Logan"
+              },
+              "initials": "KL",
+              "last": {
+                "known": "Kirshe",
+                "official": "Kirshe"
+              }
+            },
+            "nickname": null,
+            "pob": "Massachusetts, United States",
+            "role": "Player",
+            "weight": 65
+          },
+          "position": "For",
+          "positionLabel": "Forward",
+          "stats": {}
+        },
+        {
+          "number": "4",
+          "player": {
+            "altId": "3990bc98-b2c3-490e-b3ec-2d04c9e4327f",
+            "caps": 0,
+            "country": "United States",
+            "dob": {
+              "gmtOffset": 0.0,
+              "label": "2004-07-19",
+              "millis": 1090195200000
+            },
+            "dod": null,
+            "firstMatch": {
+              "gmtOffset": -3.0,
+              "label": "2023-06-03",
+              "millis": 1685815200000
+            },
+            "gender": "F",
+            "hallOfFameInducted": null,
+            "hasBeenImpactPlayer": false,
+            "hasBeenPlayerOfFinal": true,
+            "hasLeftSquad": false,
+            "height": 0,
+            "id": "3990bc98-b2c3-490e-b3ec-2d04c9e4327f",
+            "isForward": false,
+            "isPlayerOfTheMatch": false,
+            "isPlayerOfTheMatchNominee": false,
+            "isReplacement": true,
+            "lastMatch": {
+              "gmtOffset": 2.0,
+              "label": "2026-06-07",
+              "millis": 1780841100000
+            },
+            "maiden": null,
+            "name": {
+              "display": "Sereana Vulaono",
+              "first": {
+                "known": "Sereana",
+                "official": "Sereana Cakau"
+              },
+              "initials": "SC",
+              "last": {
+                "known": "Vulaono",
+                "official": "Vulaono"
+              }
+            },
+            "nickname": null,
+            "pob": null,
+            "role": "Player",
+            "weight": 0
+          },
+          "position": "Rep",
+          "positionLabel": "Replacement",
+          "stats": {}
+        },
+        {
+          "number": "19",
+          "player": {
+            "altId": "3b3ed238-a67c-482b-854c-02f79e158ac9",
+            "caps": 0,
+            "country": "United States",
+            "dob": {
+              "gmtOffset": 0.0,
+              "label": "2004-06-23",
+              "millis": 1087948800000
+            },
+            "dod": null,
+            "firstMatch": {
+              "gmtOffset": 8.0,
+              "label": "2024-04-05",
+              "millis": 1712285580000
+            },
+            "gender": "F",
+            "hallOfFameInducted": null,
+            "hasBeenImpactPlayer": false,
+            "hasBeenPlayerOfFinal": true,
+            "hasLeftSquad": false,
+            "height": 0,
+            "id": "3b3ed238-a67c-482b-854c-02f79e158ac9",
+            "isForward": false,
+            "isPlayerOfTheMatch": false,
+            "isPlayerOfTheMatchNominee": false,
+            "isReplacement": false,
+            "lastMatch": {
+              "gmtOffset": 2.0,
+              "label": "2026-06-07",
+              "millis": 1780841100000
+            },
+            "maiden": null,
+            "name": {
+              "display": "Kaylen Thomas",
+              "first": {
+                "known": "Kaylen",
+                "official": "Kaylen Nicole"
+              },
+              "initials": "KN",
+              "last": {
+                "known": "Thomas",
+                "official": "Thomas"
+              }
+            },
+            "nickname": null,
+            "pob": "Tennessee, United States",
+            "role": "Player",
+            "weight": 0
+          },
+          "position": "Bck",
+          "positionLabel": "Back",
+          "stats": {
+            "Points": 5.0,
+            "Tries": 1.0
+          }
+        },
+        {
+          "number": "28",
+          "player": {
+            "altId": "8ce56c50-4b98-4133-9da8-20e46af235c6",
+            "caps": 8,
+            "country": "United States",
+            "dob": {
+              "gmtOffset": 0.0,
+              "label": "2005-09-19",
+              "millis": 1127088000000
+            },
+            "dod": null,
+            "firstMatch": {
+              "gmtOffset": 9.0,
+              "label": "2024-08-11",
+              "millis": 1723366800000
+            },
+            "gender": "F",
+            "hallOfFameInducted": null,
+            "hasBeenImpactPlayer": false,
+            "hasBeenPlayerOfFinal": true,
+            "hasLeftSquad": false,
+            "height": 0,
+            "id": "8ce56c50-4b98-4133-9da8-20e46af235c6",
+            "isForward": false,
+            "isPlayerOfTheMatch": false,
+            "isPlayerOfTheMatchNominee": false,
+            "isReplacement": true,
+            "lastMatch": {
+              "gmtOffset": 2.0,
+              "label": "2026-06-06",
+              "millis": 1780744200000
+            },
+            "maiden": null,
+            "name": {
+              "display": "Sariah Ibarra",
+              "first": {
+                "known": "Sariah",
+                "official": "Sariah Dawsyn"
+              },
+              "initials": "SD",
+              "last": {
+                "known": "Ibarra",
+                "official": "Ibarra"
+              }
+            },
+            "nickname": null,
+            "pob": "California, United States",
+            "role": "Player",
+            "weight": 0
+          },
+          "position": "Rep",
+          "positionLabel": "Replacement",
+          "stats": {
+            "Points": 5.0,
+            "Tries": 1.0
+          }
+        },
+        {
+          "number": "99",
+          "player": {
+            "altId": "f95bad07-b87a-4005-b9cd-3e9d4684d7d1",
+            "caps": 5,
+            "country": "United States",
+            "dob": {
+              "gmtOffset": 0.0,
+              "label": "1999-11-04",
+              "millis": 941673600000
+            },
+            "dod": null,
+            "firstMatch": {
+              "gmtOffset": 1.0,
+              "label": "2023-03-25",
+              "millis": 1679743800000
+            },
+            "gender": "F",
+            "hallOfFameInducted": null,
+            "hasBeenImpactPlayer": false,
+            "hasBeenPlayerOfFinal": true,
+            "hasLeftSquad": false,
+            "height": 171,
+            "id": "76273",
+            "isForward": false,
+            "isPlayerOfTheMatch": false,
+            "isPlayerOfTheMatchNominee": false,
+            "isReplacement": true,
+            "lastMatch": {
+              "gmtOffset": 2.0,
+              "label": "2026-06-07",
+              "millis": 1780829520000
+            },
+            "maiden": null,
+            "name": {
+              "display": "Autumn Czaplicki",
+              "first": {
+                "known": "Autumn",
+                "official": "Autumn Lee"
+              },
+              "initials": "AL",
+              "last": {
+                "known": "Czaplicki",
+                "official": "Czaplicki"
+              }
+            },
+            "nickname": null,
+            "pob": "Pennsylvania, United States",
+            "role": "Player",
+            "weight": 77
+          },
+          "position": "Rep",
+          "positionLabel": "Replacement",
+          "stats": {}
+        }
+      ],
+      "stats": {
+        "Conversions": 3.0,
+        "MissedConversions": 2.0,
+        "Points": 31.0,
+        "Tries": 5.0
+      }
+    },
+    {
+      "playerStats": [
+        {
+          "number": "80",
+          "player": {
+            "altId": "5a7974c4-0d7c-4fe1-ba0e-b95d2fe7bf06",
+            "caps": 0,
+            "country": "Spain",
+            "dob": {
+              "gmtOffset": 0.0,
+              "label": "2008-07-02",
+              "millis": 1214956800000
+            },
+            "dod": null,
+            "firstMatch": null,
+            "gender": "F",
+            "hallOfFameInducted": null,
+            "hasBeenImpactPlayer": false,
+            "hasBeenPlayerOfFinal": false,
+            "hasLeftSquad": false,
+            "height": 0,
+            "id": "5a7974c4-0d7c-4fe1-ba0e-b95d2fe7bf06",
+            "isForward": false,
+            "isPlayerOfTheMatch": false,
+            "isPlayerOfTheMatchNominee": false,
+            "isReplacement": true,
+            "lastMatch": null,
+            "maiden": null,
+            "name": {
+              "display": "Leire Aguilar",
+              "first": {
+                "known": "Leire",
+                "official": "Leire"
+              },
+              "initials": "L",
+              "last": {
+                "known": "Aguilar",
+                "official": "Aguilar Gil"
+              }
+            },
+            "nickname": null,
+            "pob": null,
+            "role": "Player",
+            "weight": 0
+          },
+          "position": "Rep",
+          "positionLabel": "Replacement",
+          "stats": {}
+        },
+        {
+          "number": "89",
+          "player": {
+            "altId": "5866d6dc-1d5d-4bfa-ae29-a8641e65158e",
+            "caps": 0,
+            "country": "Spain",
+            "dob": {
+              "gmtOffset": 0.0,
+              "label": "2007-10-29",
+              "millis": 1193616000000
+            },
+            "dod": null,
+            "firstMatch": {
+              "gmtOffset": 1.0,
+              "label": "2025-02-01",
+              "millis": 1738425600000
+            },
+            "gender": "F",
+            "hallOfFameInducted": null,
+            "hasBeenImpactPlayer": false,
+            "hasBeenPlayerOfFinal": false,
+            "hasLeftSquad": false,
+            "height": 0,
+            "id": "5866d6dc-1d5d-4bfa-ae29-a8641e65158e",
+            "isForward": false,
+            "isPlayerOfTheMatch": false,
+            "isPlayerOfTheMatchNominee": false,
+            "isReplacement": true,
+            "lastMatch": {
+              "gmtOffset": 2.0,
+              "label": "2026-06-07",
+              "millis": 1780834800000
+            },
+            "maiden": null,
+            "name": {
+              "display": "Martina Serrano",
+              "first": {
+                "known": "Martina",
+                "official": "Martina"
+              },
+              "initials": "M",
+              "last": {
+                "known": "Serrano",
+                "official": "Serrano Garcia"
+              }
+            },
+            "nickname": null,
+            "pob": null,
+            "role": "Player",
+            "weight": 0
+          },
+          "position": "Rep",
+          "positionLabel": "Replacement",
+          "stats": {}
+        },
+        {
+          "number": "2",
+          "player": {
+            "altId": "6d391385-7e82-4cb4-b6fb-835a14872599",
+            "caps": 24,
+            "country": "Spain",
+            "dob": {
+              "gmtOffset": 0.0,
+              "label": "2004-06-29",
+              "millis": 1088467200000
+            },
+            "dod": null,
+            "firstMatch": {
+              "gmtOffset": 2.0,
+              "label": "2022-12-09",
+              "millis": 1670605500000
+            },
+            "gender": "F",
+            "hallOfFameInducted": null,
+            "hasBeenImpactPlayer": false,
+            "hasBeenPlayerOfFinal": false,
+            "hasLeftSquad": false,
+            "height": 162,
+            "id": "75825",
+            "isForward": false,
+            "isPlayerOfTheMatch": false,
+            "isPlayerOfTheMatchNominee": false,
+            "isReplacement": true,
+            "lastMatch": {
+              "gmtOffset": 8.0,
+              "label": "2026-09-26",
+              "millis": 1790420400000
+            },
+            "maiden": null,
+            "name": {
+              "display": "Claudia Perez Perez",
+              "first": {
+                "known": "Claudia",
+                "official": "Claudia"
+              },
+              "initials": "C",
+              "last": {
+                "known": "Perez Perez ",
+                "official": "Perez Perez"
+              }
+            },
+            "nickname": null,
+            "pob": null,
+            "role": "Player",
+            "weight": 0
+          },
+          "position": "NPR",
+          "positionLabel": "Non-Playing Reserve",
+          "stats": {}
+        },
+        {
+          "number": "1",
+          "player": {
+            "altId": "eae7ef51-ae8e-4ecd-998a-6bc77676b24b",
+            "caps": 0,
+            "country": "Spain",
+            "dob": {
+              "gmtOffset": 0.0,
+              "label": "2003-11-19",
+              "millis": 1069200000000
+            },
+            "dod": null,
+            "firstMatch": {
+              "gmtOffset": 4.0,
+              "label": "2024-11-30",
+              "millis": 1732944120000
+            },
+            "gender": "F",
+            "hallOfFameInducted": null,
+            "hasBeenImpactPlayer": false,
+            "hasBeenPlayerOfFinal": false,
+            "hasLeftSquad": false,
+            "height": 0,
+            "id": "eae7ef51-ae8e-4ecd-998a-6bc77676b24b",
+            "isForward": true,
+            "isPlayerOfTheMatch": false,
+            "isPlayerOfTheMatchNominee": false,
+            "isReplacement": false,
+            "lastMatch": {
+              "gmtOffset": 2.0,
+              "label": "2026-06-06",
+              "millis": 1780763640000
+            },
+            "maiden": null,
+            "name": {
+              "display": "Marta Fresno",
+              "first": {
+                "known": "Marta",
+                "official": "Marta"
+              },
+              "initials": "M",
+              "last": {
+                "known": "Fresno  ",
+                "official": "Fresno Jimenez "
+              }
+            },
+            "nickname": null,
+            "pob": "Madrid, Spain",
+            "role": "Player",
+            "weight": 0
+          },
+          "position": "For",
+          "positionLabel": "Forward",
+          "stats": {}
+        },
+        {
+          "number": "21",
+          "player": {
+            "altId": "e79d8a60-5c24-4e21-b059-67abe552e18b",
+            "caps": 0,
+            "country": "Spain",
+            "dob": {
+              "gmtOffset": 0.0,
+              "label": "2004-04-30",
+              "millis": 1083283200000
+            },
+            "dod": null,
+            "firstMatch": {
+              "gmtOffset": -3.0,
+              "label": "2026-03-28",
+              "millis": 1774706760000
+            },
+            "gender": "F",
+            "hallOfFameInducted": null,
+            "hasBeenImpactPlayer": false,
+            "hasBeenPlayerOfFinal": false,
+            "hasLeftSquad": false,
+            "height": 0,
+            "id": "e79d8a60-5c24-4e21-b059-67abe552e18b",
+            "isForward": false,
+            "isPlayerOfTheMatch": false,
+            "isPlayerOfTheMatchNominee": false,
+            "isReplacement": true,
+            "lastMatch": {
+              "gmtOffset": 8.0,
+              "label": "2026-04-18",
+              "millis": 1776505080000
+            },
+            "maiden": null,
+            "name": {
+              "display": "Ametsa Ulibarri",
+              "first": {
+                "known": "Ametsa",
+                "official": "Ametsa"
+              },
+              "initials": "A",
+              "last": {
+                "known": "Ulibarri",
+                "official": "Ulibarri Perez De Nanclares"
+              }
+            },
+            "nickname": null,
+            "pob": null,
+            "role": "Player",
+            "weight": 0
+          },
+          "position": "Rep",
+          "positionLabel": "Replacement",
+          "stats": {}
+        },
+        {
+          "number": "11",
+          "player": {
+            "altId": "491a06cb-98bc-4f62-94cc-8c5234aaa797",
+            "caps": 0,
+            "country": "Spain",
+            "dob": {
+              "gmtOffset": 0.0,
+              "label": "2005-06-07",
+              "millis": 1118102400000
+            },
+            "dod": null,
+            "firstMatch": {
+              "gmtOffset": 4.0,
+              "label": "2024-11-30",
+              "millis": 1732953540000
+            },
+            "gender": "F",
+            "hallOfFameInducted": null,
+            "hasBeenImpactPlayer": false,
+            "hasBeenPlayerOfFinal": false,
+            "hasLeftSquad": false,
+            "height": 0,
+            "id": "491a06cb-98bc-4f62-94cc-8c5234aaa797",
+            "isForward": false,
+            "isPlayerOfTheMatch": false,
+            "isPlayerOfTheMatchNominee": false,
+            "isReplacement": true,
+            "lastMatch": {
+              "gmtOffset": 2.0,
+              "label": "2026-06-07",
+              "millis": 1780834800000
+            },
+            "maiden": null,
+            "name": {
+              "display": "Carmen Miranda Miralles",
+              "first": {
+                "known": "Carmen",
+                "official": "Carmen"
+              },
+              "initials": "C",
+              "last": {
+                "known": "Miranda Miralles",
+                "official": "Miranda Miralles"
+              }
+            },
+            "nickname": null,
+            "pob": null,
+            "role": "Player",
+            "weight": 0
+          },
+          "position": "Rep",
+          "positionLabel": "Replacement",
+          "stats": {}
+        },
+        {
+          "number": "6",
+          "player": {
+            "altId": "0368649c-2ad2-43ca-a0e1-164f9b334fe7",
+            "caps": 12,
+            "country": "Spain",
+            "dob": {
+              "gmtOffset": 0.0,
+              "label": "2000-04-15",
+              "millis": 955756800000
+            },
+            "dod": null,
+            "firstMatch": {
+              "gmtOffset": 0.0,
+              "label": "2017-11-05",
+              "millis": 1509840000000
+            },
+            "gender": "F",
+            "hallOfFameInducted": null,
+            "hasBeenImpactPlayer": false,
+            "hasBeenPlayerOfFinal": false,
+            "hasLeftSquad": false,
+            "height": 168,
+            "id": "62200",
+            "isForward": false,
+            "isPlayerOfTheMatch": false,
+            "isPlayerOfTheMatchNominee": false,
+            "isReplacement": false,
+            "lastMatch": {
+              "gmtOffset": 2.0,
+              "label": "2026-06-07",
+              "millis": 1780834800000
+            },
+            "maiden": null,
+            "name": {
+              "display": "Maria Garcia",
+              "first": {
+                "known": "Maria",
+                "official": "Maria"
+              },
+              "initials": "M",
+              "last": {
+                "known": "Garcia",
+                "official": "Garcia Gala"
+              }
+            },
+            "nickname": null,
+            "pob": null,
+            "role": "Player",
+            "weight": 57
+          },
+          "position": "Bck",
+          "positionLabel": "Back",
+          "stats": {}
+        },
+        {
+          "number": "7",
+          "player": {
+            "altId": "a9f90214-1281-43d7-8e40-d73db1dbb7ba",
+            "caps": 6,
+            "country": "Spain",
+            "dob": {
+              "gmtOffset": 0.0,
+              "label": "1997-02-05",
+              "millis": 855100800000
+            },
+            "dod": null,
+            "firstMatch": {
+              "gmtOffset": 2.0,
+              "label": "2018-11-17",
+              "millis": 1542468600000
+            },
+            "gender": "F",
+            "hallOfFameInducted": null,
+            "hasBeenImpactPlayer": false,
+            "hasBeenPlayerOfFinal": false,
+            "hasLeftSquad": false,
+            "height": 170,
+            "id": "65182",
+            "isForward": true,
+            "isPlayerOfTheMatch": false,
+            "isPlayerOfTheMatchNominee": false,
+            "isReplacement": false,
+            "lastMatch": {
+              "gmtOffset": 2.0,
+              "label": "2026-06-07",
+              "millis": 1780834800000
+            },
+            "maiden": null,
+            "name": {
+              "display": "Paula Requena",
+              "first": {
+                "known": "Paula",
+                "official": "Paula"
+              },
+              "initials": "P",
+              "last": {
+                "known": "Requena",
+                "official": "Requena Zamora"
+              }
+            },
+            "nickname": null,
+            "pob": null,
+            "role": "Player",
+            "weight": 75
+          },
+          "position": "For",
+          "positionLabel": "Forward",
+          "stats": {}
+        },
+        {
+          "number": "14",
+          "player": {
+            "altId": "e554a076-6999-4794-9632-7fb4bc710cac",
+            "caps": 0,
+            "country": "Spain",
+            "dob": {
+              "gmtOffset": 0.0,
+              "label": "2002-01-14",
+              "millis": 1010966400000
+            },
+            "dod": null,
+            "firstMatch": {
+              "gmtOffset": -7.0,
+              "label": "2022-04-30",
+              "millis": 1651341480000
+            },
+            "gender": "F",
+            "hallOfFameInducted": null,
+            "hasBeenImpactPlayer": false,
+            "hasBeenPlayerOfFinal": false,
+            "hasLeftSquad": false,
+            "height": 165,
+            "id": "73493",
+            "isForward": false,
+            "isPlayerOfTheMatch": false,
+            "isPlayerOfTheMatchNominee": false,
+            "isReplacement": false,
+            "lastMatch": {
+              "gmtOffset": 2.0,
+              "label": "2026-06-07",
+              "millis": 1780834800000
+            },
+            "maiden": null,
+            "name": {
+              "display": "Marta Cantabrana",
+              "first": {
+                "known": "Marta",
+                "official": "Marta Pilar"
+              },
+              "initials": "MP",
+              "last": {
+                "known": "Cantabrana",
+                "official": "Cantabrana Gil"
+              }
+            },
+            "nickname": null,
+            "pob": null,
+            "role": "Player",
+            "weight": 58
+          },
+          "position": "Bck",
+          "positionLabel": "Back",
+          "stats": {}
+        },
+        {
+          "number": "13",
+          "player": {
+            "altId": "f11fab33-2c75-422c-90a0-473f085161a1",
+            "caps": 0,
+            "country": "Spain",
+            "dob": {
+              "gmtOffset": 0.0,
+              "label": "2004-06-08",
+              "millis": 1086652800000
+            },
+            "dod": null,
+            "firstMatch": {
+              "gmtOffset": 4.0,
+              "label": "2024-11-30",
+              "millis": 1732944120000
+            },
+            "gender": "F",
+            "hallOfFameInducted": null,
+            "hasBeenImpactPlayer": false,
+            "hasBeenPlayerOfFinal": false,
+            "hasLeftSquad": false,
+            "height": 0,
+            "id": "f11fab33-2c75-422c-90a0-473f085161a1",
+            "isForward": false,
+            "isPlayerOfTheMatch": false,
+            "isPlayerOfTheMatchNominee": false,
+            "isReplacement": false,
+            "lastMatch": {
+              "gmtOffset": 2.0,
+              "label": "2026-06-07",
+              "millis": 1780834800000
+            },
+            "maiden": null,
+            "name": {
+              "display": "Abril Camacho Ruiz",
+              "first": {
+                "known": "Abril",
+                "official": "Abril"
+              },
+              "initials": "A",
+              "last": {
+                "known": "Camacho Ruiz",
+                "official": "Camacho Ruiz"
+              }
+            },
+            "nickname": null,
+            "pob": null,
+            "role": "Player",
+            "weight": 0
+          },
+          "position": "Bck",
+          "positionLabel": "Back",
+          "stats": {}
+        },
+        {
+          "number": "15",
+          "player": {
+            "altId": "7d992e78-6cc4-4fc0-869b-a4ba4535c740",
+            "caps": 1,
+            "country": "Spain",
+            "dob": {
+              "gmtOffset": 0.0,
+              "label": "2005-12-01",
+              "millis": 1133395200000
+            },
+            "dod": null,
+            "firstMatch": {
+              "gmtOffset": 1.0,
+              "label": "2023-09-30",
+              "millis": 1696092300000
+            },
+            "gender": "F",
+            "hallOfFameInducted": null,
+            "hasBeenImpactPlayer": false,
+            "hasBeenPlayerOfFinal": false,
+            "hasLeftSquad": false,
+            "height": 0,
+            "id": "7d992e78-6cc4-4fc0-869b-a4ba4535c740",
+            "isForward": false,
+            "isPlayerOfTheMatch": false,
+            "isPlayerOfTheMatchNominee": false,
+            "isReplacement": false,
+            "lastMatch": {
+              "gmtOffset": 2.0,
+              "label": "2026-06-07",
+              "millis": 1780834800000
+            },
+            "maiden": null,
+            "name": {
+              "display": "Jimena Blanco-Hortiguera",
+              "first": {
+                "known": "Jimena",
+                "official": "Jimena"
+              },
+              "initials": "J",
+              "last": {
+                "known": "Blanco-Hortiguera",
+                "official": "Blanco-Hortiguera Pedrero"
+              }
+            },
+            "nickname": null,
+            "pob": null,
+            "role": "Player",
+            "weight": 0
+          },
+          "position": "Bck",
+          "positionLabel": "Back",
+          "stats": {}
+        },
+        {
+          "number": "9",
+          "player": {
+            "altId": "e7c708b1-cb02-4c98-9817-af5bf69eeb9b",
+            "caps": 0,
+            "country": "Spain",
+            "dob": {
+              "gmtOffset": 0.0,
+              "label": "2001-09-08",
+              "millis": 999907200000
+            },
+            "dod": null,
+            "firstMatch": {
+              "gmtOffset": -8.0,
+              "label": "2025-02-21",
+              "millis": 1740181800000
+            },
+            "gender": "F",
+            "hallOfFameInducted": null,
+            "hasBeenImpactPlayer": false,
+            "hasBeenPlayerOfFinal": false,
+            "hasLeftSquad": false,
+            "height": 0,
+            "id": "e7c708b1-cb02-4c98-9817-af5bf69eeb9b",
+            "isForward": true,
+            "isPlayerOfTheMatch": false,
+            "isPlayerOfTheMatchNominee": false,
+            "isReplacement": false,
+            "lastMatch": {
+              "gmtOffset": 8.0,
+              "label": "2025-04-06",
+              "millis": 1743916980000
+            },
+            "maiden": null,
+            "name": {
+              "display": "Maria Del Mar Molina",
+              "first": {
+                "known": "Maria Del Mar",
+                "official": "Maria Del Mar"
+              },
+              "initials": "MDM",
+              "last": {
+                "known": "Molina",
+                "official": "Molina Colomina"
+              }
+            },
+            "nickname": null,
+            "pob": null,
+            "role": "Player",
+            "weight": 0
+          },
+          "position": "For",
+          "positionLabel": "Forward",
+          "stats": {}
+        },
+        {
+          "number": "5",
+          "player": {
+            "altId": "e5efa7bc-116c-484c-a8ce-20f6ee679f3b",
+            "caps": 4,
+            "country": "Spain",
+            "dob": {
+              "gmtOffset": 0.0,
+              "label": "2008-08-05",
+              "millis": 1217894400000
+            },
+            "dod": null,
+            "firstMatch": {
+              "gmtOffset": 1.0,
+              "label": "2026-04-11",
+              "millis": 1775919600000
+            },
+            "gender": "F",
+            "hallOfFameInducted": null,
+            "hasBeenImpactPlayer": false,
+            "hasBeenPlayerOfFinal": false,
+            "hasLeftSquad": false,
+            "height": 0,
+            "id": "e5efa7bc-116c-484c-a8ce-20f6ee679f3b",
+            "isForward": false,
+            "isPlayerOfTheMatch": false,
+            "isPlayerOfTheMatchNominee": false,
+            "isReplacement": true,
+            "lastMatch": {
+              "gmtOffset": 8.0,
+              "label": "2026-09-26",
+              "millis": 1790420400000
+            },
+            "maiden": null,
+            "name": {
+              "display": "Carmen Nwatu",
+              "first": {
+                "known": "Carmen Chideraa",
+                "official": "Carmen Chideraa"
+              },
+              "initials": "CC",
+              "last": {
+                "known": "Nwatu Rodrigo",
+                "official": "Nwatu Rodrigo"
+              }
+            },
+            "nickname": null,
+            "pob": null,
+            "role": "Player",
+            "weight": 0
+          },
+          "position": "Rep",
+          "positionLabel": "Replacement",
+          "stats": {}
+        }
+      ],
+      "stats": {}
+    }
+  ]
+}

@@ -1,0 +1,231 @@
+{
+  "altId": "ef8ff4c2-a0e1-4cac-ab08-f01de2003052",
+  "entries": [
+    {
+      "eventPoints": [
+        "0",
+        "0",
+        "0"
+      ],
+      "position": "0",
+      "team": {
+        "abbreviation": "BRA",
+        "altId": "575c177c-5feb-41e3-8581-5b283821428b",
+        "annotations": null,
+        "countryCode": null,
+        "id": "3928",
+        "metadata": {},
+        "name": "Brazil 7s"
+      },
+      "totalPoints": "0"
+    },
+    {
+      "eventPoints": [
+        "0",
+        "0",
+        "0"
+      ],
+      "position": "0",
+      "team": {
+        "abbreviation": "ARG",
+        "altId": "488f4d60-2cf8-490d-9c84-47bb5f9e76d8",
+        "annotations": null,
+        "countryCode": null,
+        "id": "3926",
+        "metadata": {},
+        "name": "Argentina 7s"
+      },
+      "totalPoints": "0"
+    },
+    {
+      "eventPoints": [
+        "0",
+        "0",
+        "0"
+      ],
+      "position": "0",
+      "team": {
+        "abbreviation": "GBR",
+        "altId": "6cdc9fed-fa74-4629-a3d1-adce97fcb721",
+        "annotations": null,
+        "countryCode": null,
+        "id": "4181",
+        "metadata": {},
+        "name": "Great Britain 7s"
+      },
+      "totalPoints": "0"
+    },
+    {
+      "eventPoints": [
+        "0",
+        "0",
+        "0"
+      ],
+      "position": "0",
+      "team": {
+        "abbreviation": "RSA",
+        "altId": "4a915ef2-e65f-4ffa-aa69-3354d45df4c6",
+        "annotations": null,
+        "countryCode": null,
+        "id": "3966",
+        "metadata": {},
+        "name": "South Africa 7s"
+      },
+      "totalPoints": "0"
+    },
+    {
+      "eventPoints": [
+        "0",
+        "0",
+        "0"
+      ],
+      "position": "0",
+      "team": {
+        "abbreviation": "CHN",
+        "altId": "c93c5de5-fdd0-42da-8115-2f9c0a988a50",
+        "annotations": null,
+        "countryCode": null,
+        "id": "3931",
+        "metadata": {},
+        "name": "China 7s"
+      },
+      "totalPoints": "0"
+    },
+    {
+      "eventPoints": [
+        "0",
+        "0",
+        "0"
+      ],
+      "position": "0",
+      "team": {
+        "abbreviation": "POL",
+        "altId": "d93e5273-a317-44ce-8012-66ee3b62409b",
+        "annotations": null,
+        "countryCode": null,
+        "id": "4382",
+        "metadata": {},
+        "name": "Poland 7s"
+      },
+      "totalPoints": "0"
+    }
+  ],
+  "events": [
+    {
+      "abbr": "Nairobi",
+      "altId": "6f643172-a9fa-4ad4-8c55-9eb5f257dcd9",
+      "end": {
+        "gmtOffset": 0.0,
+        "label": "2027-01-24",
+        "millis": 1800748800000
+      },
+      "eventStatus": {
+        "eventStatusID": 1,
+        "eventStatusName": "Scheduled"
+      },
+      "id": "6f643172-a9fa-4ad4-8c55-9eb5f257dcd9",
+      "impactPlayers": [],
+      "label": "HSBC SVNS 2 2027 Womens - Nairobi",
+      "metadata": {},
+      "rankingsWeight": 0.0,
+      "seriesAltId": null,
+      "seriesId": null,
+      "sport": "wrs",
+      "start": {
+        "gmtOffset": 0.0,
+        "label": "2027-01-23",
+        "millis": 1800662400000
+      },
+      "teamPerformances": [],
+      "winningTeam": null
+    },
+    {
+      "abbr": "Montevideo",
+      "altId": "a0abba26-a607-4537-ba75-725bf2ee0b7c",
+      "end": {
+        "gmtOffset": 0.0,
+        "label": "2027-02-21",
+        "millis": 1803168000000
+      },
+      "eventStatus": {
+        "eventStatusID": 1,
+        "eventStatusName": "Scheduled"
+      },
+      "id": "a0abba26-a607-4537-ba75-725bf2ee0b7c",
+      "impactPlayers": [],
+      "label": "HSBC SVNS 2 2027 Womens - Montevideo",
+      "metadata": {},
+      "rankingsWeight": 0.0,
+      "seriesAltId": null,
+      "seriesId": null,
+      "sport": "wrs",
+      "start": {
+        "gmtOffset": 0.0,
+        "label": "2027-02-20",
+        "millis": 1803081600000
+      },
+      "teamPerformances": [],
+      "winningTeam": null
+    },
+    {
+      "abbr": "Sao Paulo",
+      "altId": "920c3d4d-1777-44aa-86d6-4547b8f09db6",
+      "end": {
+        "gmtOffset": 0.0,
+        "label": "2027-02-28",
+        "millis": 1803772800000
+      },
+      "eventStatus": {
+        "eventStatusID": 1,
+        "eventStatusName": "Scheduled"
+      },
+      "id": "920c3d4d-1777-44aa-86d6-4547b8f09db6",
+      "impactPlayers": [],
+      "label": "HSBC SVNS 2 2027 Womens - Sao Paulo",
+      "metadata": {},
+      "rankingsWeight": 0.0,
+      "seriesAltId": null,
+      "seriesId": null,
+      "sport": "wrs",
+      "start": {
+        "gmtOffset": 0.0,
+        "label": "2027-02-27",
+        "millis": 1803686400000
+      },
+      "teamPerformances": [],
+      "winningTeam": null
+    }
+  ],
+  "id": "ef8ff4c2-a0e1-4cac-ab08-f01de2003052",
+  "series": {
+    "altId": "ef8ff4c2-a0e1-4cac-ab08-f01de2003052",
+    "id": "ef8ff4c2-a0e1-4cac-ab08-f01de2003052",
+    "impactPlayers": null,
+    "mainSeason": 2027,
+    "name": "HSBC SVNS 2 2027 - WRS",
+    "seriesTeamEvolution": {
+      "rankingBreakdownHeadings": [
+        {
+          "abbr": "Nairobi",
+          "altId": "6f643172-a9fa-4ad4-8c55-9eb5f257dcd9",
+          "id": "6f643172-a9fa-4ad4-8c55-9eb5f257dcd9",
+          "label": "HSBC SVNS 2 2027 Womens - Nairobi"
+        },
+        {
+          "abbr": "Montevideo",
+          "altId": "a0abba26-a607-4537-ba75-725bf2ee0b7c",
+          "id": "a0abba26-a607-4537-ba75-725bf2ee0b7c",
+          "label": "HSBC SVNS 2 2027 Womens - Montevideo"
+        },
+        {
+          "abbr": "Sao Paulo",
+          "altId": "920c3d4d-1777-44aa-86d6-4547b8f09db6",
+          "id": "920c3d4d-1777-44aa-86d6-4547b8f09db6",
+          "label": "HSBC SVNS 2 2027 Womens - Sao Paulo"
+        }
+      ],
+      "seriesStandings": []
+    },
+    "sport": "wrs"
+  }
+}

@@ -1,0 +1,1720 @@
+{
+  "event": {
+    "abbr": "Dubai",
+    "altId": "92263486-d635-4cd8-866d-ac0563c9250e",
+    "end": {
+      "gmtOffset": 4.0,
+      "label": "2026-11-29",
+      "millis": 1795896000000
+    },
+    "eventStatus": {
+      "eventStatusID": 1,
+      "eventStatusName": "Scheduled"
+    },
+    "id": "92263486-d635-4cd8-866d-ac0563c9250e",
+    "impactPlayers": null,
+    "label": "HSBC SVNS 2027 Mens - Dubai",
+    "metadata": {},
+    "rankingsWeight": 0.0,
+    "seriesAltId": "b7430b31-4f62-4950-b229-c781f6ba490a",
+    "seriesId": "b7430b31-4f62-4950-b229-c781f6ba490a",
+    "sport": "mrs",
+    "start": {
+      "gmtOffset": 4.0,
+      "label": "2026-11-28",
+      "millis": 1795809600000
+    },
+    "teamPerformances": [],
+    "winningTeam": {
+      "abbreviation": "FIJ",
+      "altId": "5d67a9e9-ef86-4da9-a4b2-d9cd58734e3c",
+      "annotations": null,
+      "countryCode": null,
+      "id": "2413",
+      "metadata": {},
+      "name": "Fiji 7s"
+    }
+  },
+  "matches": [
+    {
+      "attendance": null,
+      "competition": "Men's Sevens Series 2027",
+      "description": "Match 1",
+      "eventPhase": "Pool A",
+      "eventPhaseId": {
+        "subType": "A",
+        "type": "Pool"
+      },
+      "events": [
+        {
+          "abbr": null,
+          "altId": "92263486-d635-4cd8-866d-ac0563c9250e",
+          "end": {
+            "gmtOffset": 4.0,
+            "label": "2026-11-29",
+            "millis": 1795910400000
+          },
+          "eventStatus": {
+            "eventStatusID": 1,
+            "eventStatusName": "Scheduled"
+          },
+          "id": "92263486-d635-4cd8-866d-ac0563c9250e",
+          "impactPlayers": null,
+          "label": "Men's Sevens Series 2027",
+          "metadata": {},
+          "rankingsWeight": 0.0,
+          "seriesAltId": null,
+          "seriesId": null,
+          "sport": "mrs",
+          "start": {
+            "gmtOffset": 4.0,
+            "label": "2026-11-28",
+            "millis": 1795824000000
+          },
+          "teamPerformances": null,
+          "winningTeam": null
+        }
+      ],
+      "kc": null,
+      "matchAltId": "b493d473-5f55-49de-b6ca-ca2d0f24c4c6",
+      "matchId": "b493d473-5f55-49de-b6ca-ca2d0f24c4c6",
+      "outcome": "A",
+      "rankingsWeight": null,
+      "scores": [
+        22,
+        10
+      ],
+      "sport": "MRS",
+      "status": "C",
+      "teams": [
+        {
+          "abbreviation": "AUS",
+          "altId": "42354b65-c030-4845-bbf6-c423878149c7",
+          "annotations": null,
+          "countryCode": null,
+          "id": "2409",
+          "metadata": {},
+          "name": "Australia 7s"
+        },
+        {
+          "abbreviation": "USA",
+          "altId": "2076af5f-6ef0-443a-a296-b88b5ef74174",
+          "annotations": null,
+          "countryCode": null,
+          "id": "2422",
+          "metadata": {},
+          "name": "USA 7s"
+        }
+      ],
+      "time": {
+        "gmtOffset": 4.0,
+        "label": "2026-11-28",
+        "millis": 1795851000000
+      },
+      "venue": {
+        "altId": "7615657a-9a1b-4904-a5f2-914db2453054",
+        "city": "Dubai",
+        "country": "United Arab Emirates",
+        "id": "892",
+        "name": "The Sevens Stadium"
+      },
+      "weather": null
+    },
+    {
+      "attendance": null,
+      "competition": "Men's Sevens Series 2027",
+      "description": "Match 2",
+      "eventPhase": "Pool A",
+      "eventPhaseId": {
+        "subType": "A",
+        "type": "Pool"
+      },
+      "events": [
+        {
+          "abbr": null,
+          "altId": "92263486-d635-4cd8-866d-ac0563c9250e",
+          "end": {
+            "gmtOffset": 4.0,
+            "label": "2026-11-29",
+            "millis": 1795910400000
+          },
+          "eventStatus": {
+            "eventStatusID": 1,
+            "eventStatusName": "Scheduled"
+          },
+          "id": "92263486-d635-4cd8-866d-ac0563c9250e",
+          "impactPlayers": null,
+          "label": "Men's Sevens Series 2027",
+          "metadata": {},
+          "rankingsWeight": 0.0,
+          "seriesAltId": null,
+          "seriesId": null,
+          "sport": "mrs",
+          "start": {
+            "gmtOffset": 4.0,
+            "label": "2026-11-28",
+            "millis": 1795824000000
+          },
+          "teamPerformances": null,
+          "winningTeam": null
+        }
+      ],
+      "kc": null,
+      "matchAltId": "856630e0-d4ac-49b9-a77b-6c4a812ac3f6",
+      "matchId": "856630e0-d4ac-49b9-a77b-6c4a812ac3f6",
+      "outcome": "B",
+      "rankingsWeight": null,
+      "scores": [
+        19,
+        26
+      ],
+      "sport": "MRS",
+      "status": "C",
+      "teams": [
+        {
+          "abbreviation": "RSA",
+          "altId": "677a0ddd-e324-4626-bda8-b093529638f7",
+          "annotations": null,
+          "countryCode": null,
+          "id": "2420",
+          "metadata": {},
+          "name": "South Africa 7s"
+        },
+        {
+          "abbreviation": "ARG",
+          "altId": "d31fb0f6-a435-4218-af36-df87298ffb98",
+          "annotations": null,
+          "countryCode": null,
+          "id": "2408",
+          "metadata": {},
+          "name": "Argentina 7s"
+        }
+      ],
+      "time": {
+        "gmtOffset": 4.0,
+        "label": "2026-11-28",
+        "millis": 1795852320000
+      },
+      "venue": {
+        "altId": "7615657a-9a1b-4904-a5f2-914db2453054",
+        "city": "Dubai",
+        "country": "United Arab Emirates",
+        "id": "892",
+        "name": "The Sevens Stadium"
+      },
+      "weather": null
+    },
+    {
+      "attendance": null,
+      "competition": "Men's Sevens Series 2027",
+      "description": "Match 3",
+      "eventPhase": "Pool B",
+      "eventPhaseId": {
+        "subType": "B",
+        "type": "Pool"
+      },
+      "events": [
+        {
+          "abbr": null,
+          "altId": "92263486-d635-4cd8-866d-ac0563c9250e",
+          "end": {
+            "gmtOffset": 4.0,
+            "label": "2026-11-29",
+            "millis": 1795910400000
+          },
+          "eventStatus": {
+            "eventStatusID": 1,
+            "eventStatusName": "Scheduled"
+          },
+          "id": "92263486-d635-4cd8-866d-ac0563c9250e",
+          "impactPlayers": null,
+          "label": "Men's Sevens Series 2027",
+          "metadata": {},
+          "rankingsWeight": 0.0,
+          "seriesAltId": null,
+          "seriesId": null,
+          "sport": "mrs",
+          "start": {
+            "gmtOffset": 4.0,
+            "label": "2026-11-28",
+            "millis": 1795824000000
+          },
+          "teamPerformances": null,
+          "winningTeam": null
+        }
+      ],
+      "kc": null,
+      "matchAltId": "85d9bb33-5ba4-4864-8d71-3e8106f1d131",
+      "matchId": "85d9bb33-5ba4-4864-8d71-3e8106f1d131",
+      "outcome": "B",
+      "rankingsWeight": null,
+      "scores": [
+        12,
+        19
+      ],
+      "sport": "MRS",
+      "status": "C",
+      "teams": [
+        {
+          "abbreviation": "ESP",
+          "altId": "03d2b025-6115-410e-b918-f09f901719d9",
+          "annotations": null,
+          "countryCode": null,
+          "id": "3913",
+          "metadata": {},
+          "name": "Spain 7s"
+        },
+        {
+          "abbreviation": "FRA",
+          "altId": "fc02bf33-8338-43ed-b133-ab9665ffbcc3",
+          "annotations": null,
+          "countryCode": null,
+          "id": "2414",
+          "metadata": {},
+          "name": "France 7s"
+        }
+      ],
+      "time": {
+        "gmtOffset": 4.0,
+        "label": "2026-11-28",
+        "millis": 1795853640000
+      },
+      "venue": {
+        "altId": "7615657a-9a1b-4904-a5f2-914db2453054",
+        "city": "Dubai",
+        "country": "United Arab Emirates",
+        "id": "892",
+        "name": "The Sevens Stadium"
+      },
+      "weather": null
+    },
+    {
+      "attendance": null,
+      "competition": "Men's Sevens Series 2027",
+      "description": "Match 4",
+      "eventPhase": "Pool B",
+      "eventPhaseId": {
+        "subType": "B",
+        "type": "Pool"
+      },
+      "events": [
+        {
+          "abbr": null,
+          "altId": "92263486-d635-4cd8-866d-ac0563c9250e",
+          "end": {
+            "gmtOffset": 4.0,
+            "label": "2026-11-29",
+            "millis": 1795910400000
+          },
+          "eventStatus": {
+            "eventStatusID": 1,
+            "eventStatusName": "Scheduled"
+          },
+          "id": "92263486-d635-4cd8-866d-ac0563c9250e",
+          "impactPlayers": null,
+          "label": "Men's Sevens Series 2027",
+          "metadata": {},
+          "rankingsWeight": 0.0,
+          "seriesAltId": null,
+          "seriesId": null,
+          "sport": "mrs",
+          "start": {
+            "gmtOffset": 4.0,
+            "label": "2026-11-28",
+            "millis": 1795824000000
+          },
+          "teamPerformances": null,
+          "winningTeam": null
+        }
+      ],
+      "kc": null,
+      "matchAltId": "65a04c93-aa7d-4116-9503-9273831259fb",
+      "matchId": "65a04c93-aa7d-4116-9503-9273831259fb",
+      "outcome": "B",
+      "rankingsWeight": null,
+      "scores": [
+        14,
+        31
+      ],
+      "sport": "MRS",
+      "status": "C",
+      "teams": [
+        {
+          "abbreviation": "NZL",
+          "altId": "f6ef636e-1798-44ca-af92-f9e1467c2b27",
+          "annotations": null,
+          "countryCode": null,
+          "id": "2416",
+          "metadata": {},
+          "name": "New Zealand 7s"
+        },
+        {
+          "abbreviation": "FIJ",
+          "altId": "5d67a9e9-ef86-4da9-a4b2-d9cd58734e3c",
+          "annotations": null,
+          "countryCode": null,
+          "id": "2413",
+          "metadata": {},
+          "name": "Fiji 7s"
+        }
+      ],
+      "time": {
+        "gmtOffset": 4.0,
+        "label": "2026-11-28",
+        "millis": 1795854960000
+      },
+      "venue": {
+        "altId": "7615657a-9a1b-4904-a5f2-914db2453054",
+        "city": "Dubai",
+        "country": "United Arab Emirates",
+        "id": "892",
+        "name": "The Sevens Stadium"
+      },
+      "weather": null
+    },
+    {
+      "attendance": null,
+      "competition": "Men's Sevens Series 2027",
+      "description": "Match 5",
+      "eventPhase": "Pool A",
+      "eventPhaseId": {
+        "subType": "A",
+        "type": "Pool"
+      },
+      "events": [
+        {
+          "abbr": null,
+          "altId": "92263486-d635-4cd8-866d-ac0563c9250e",
+          "end": {
+            "gmtOffset": 4.0,
+            "label": "2026-11-29",
+            "millis": 1795910400000
+          },
+          "eventStatus": {
+            "eventStatusID": 1,
+            "eventStatusName": "Scheduled"
+          },
+          "id": "92263486-d635-4cd8-866d-ac0563c9250e",
+          "impactPlayers": null,
+          "label": "Men's Sevens Series 2027",
+          "metadata": {},
+          "rankingsWeight": 0.0,
+          "seriesAltId": null,
+          "seriesId": null,
+          "sport": "mrs",
+          "start": {
+            "gmtOffset": 4.0,
+            "label": "2026-11-28",
+            "millis": 1795824000000
+          },
+          "teamPerformances": null,
+          "winningTeam": null
+        }
+      ],
+      "kc": null,
+      "matchAltId": "c220ca95-94ee-4311-ac19-578b4e39d007",
+      "matchId": "c220ca95-94ee-4311-ac19-578b4e39d007",
+      "outcome": "A",
+      "rankingsWeight": null,
+      "scores": [
+        35,
+        24
+      ],
+      "sport": "MRS",
+      "status": "C",
+      "teams": [
+        {
+          "abbreviation": "ARG",
+          "altId": "d31fb0f6-a435-4218-af36-df87298ffb98",
+          "annotations": null,
+          "countryCode": null,
+          "id": "2408",
+          "metadata": {},
+          "name": "Argentina 7s"
+        },
+        {
+          "abbreviation": "USA",
+          "altId": "2076af5f-6ef0-443a-a296-b88b5ef74174",
+          "annotations": null,
+          "countryCode": null,
+          "id": "2422",
+          "metadata": {},
+          "name": "USA 7s"
+        }
+      ],
+      "time": {
+        "gmtOffset": 4.0,
+        "label": "2026-11-28",
+        "millis": 1795861980000
+      },
+      "venue": {
+        "altId": "7615657a-9a1b-4904-a5f2-914db2453054",
+        "city": "Dubai",
+        "country": "United Arab Emirates",
+        "id": "892",
+        "name": "The Sevens Stadium"
+      },
+      "weather": null
+    },
+    {
+      "attendance": null,
+      "competition": "Men's Sevens Series 2027",
+      "description": "Match 6",
+      "eventPhase": "Pool A",
+      "eventPhaseId": {
+        "subType": "A",
+        "type": "Pool"
+      },
+      "events": [
+        {
+          "abbr": null,
+          "altId": "92263486-d635-4cd8-866d-ac0563c9250e",
+          "end": {
+            "gmtOffset": 4.0,
+            "label": "2026-11-29",
+            "millis": 1795910400000
+          },
+          "eventStatus": {
+            "eventStatusID": 1,
+            "eventStatusName": "Scheduled"
+          },
+          "id": "92263486-d635-4cd8-866d-ac0563c9250e",
+          "impactPlayers": null,
+          "label": "Men's Sevens Series 2027",
+          "metadata": {},
+          "rankingsWeight": 0.0,
+          "seriesAltId": null,
+          "seriesId": null,
+          "sport": "mrs",
+          "start": {
+            "gmtOffset": 4.0,
+            "label": "2026-11-28",
+            "millis": 1795824000000
+          },
+          "teamPerformances": null,
+          "winningTeam": null
+        }
+      ],
+      "kc": null,
+      "matchAltId": "9a79d406-3396-4a31-840f-7a3f50f9526a",
+      "matchId": "9a79d406-3396-4a31-840f-7a3f50f9526a",
+      "outcome": "A",
+      "rankingsWeight": null,
+      "scores": [
+        33,
+        0
+      ],
+      "sport": "MRS",
+      "status": "C",
+      "teams": [
+        {
+          "abbreviation": "RSA",
+          "altId": "677a0ddd-e324-4626-bda8-b093529638f7",
+          "annotations": null,
+          "countryCode": null,
+          "id": "2420",
+          "metadata": {},
+          "name": "South Africa 7s"
+        },
+        {
+          "abbreviation": "AUS",
+          "altId": "42354b65-c030-4845-bbf6-c423878149c7",
+          "annotations": null,
+          "countryCode": null,
+          "id": "2409",
+          "metadata": {},
+          "name": "Australia 7s"
+        }
+      ],
+      "time": {
+        "gmtOffset": 4.0,
+        "label": "2026-11-28",
+        "millis": 1795863300000
+      },
+      "venue": {
+        "altId": "7615657a-9a1b-4904-a5f2-914db2453054",
+        "city": "Dubai",
+        "country": "United Arab Emirates",
+        "id": "892",
+        "name": "The Sevens Stadium"
+      },
+      "weather": null
+    },
+    {
+      "attendance": null,
+      "competition": "Men's Sevens Series 2027",
+      "description": "Match 7",
+      "eventPhase": "Pool B",
+      "eventPhaseId": {
+        "subType": "B",
+        "type": "Pool"
+      },
+      "events": [
+        {
+          "abbr": null,
+          "altId": "92263486-d635-4cd8-866d-ac0563c9250e",
+          "end": {
+            "gmtOffset": 4.0,
+            "label": "2026-11-29",
+            "millis": 1795910400000
+          },
+          "eventStatus": {
+            "eventStatusID": 1,
+            "eventStatusName": "Scheduled"
+          },
+          "id": "92263486-d635-4cd8-866d-ac0563c9250e",
+          "impactPlayers": null,
+          "label": "Men's Sevens Series 2027",
+          "metadata": {},
+          "rankingsWeight": 0.0,
+          "seriesAltId": null,
+          "seriesId": null,
+          "sport": "mrs",
+          "start": {
+            "gmtOffset": 4.0,
+            "label": "2026-11-28",
+            "millis": 1795824000000
+          },
+          "teamPerformances": null,
+          "winningTeam": null
+        }
+      ],
+      "kc": null,
+      "matchAltId": "0636b2e4-bfa1-45b9-9ba1-3fc40bf74e5a",
+      "matchId": "0636b2e4-bfa1-45b9-9ba1-3fc40bf74e5a",
+      "outcome": "A",
+      "rankingsWeight": null,
+      "scores": [
+        29,
+        21
+      ],
+      "sport": "MRS",
+      "status": "C",
+      "teams": [
+        {
+          "abbreviation": "FIJ",
+          "altId": "5d67a9e9-ef86-4da9-a4b2-d9cd58734e3c",
+          "annotations": null,
+          "countryCode": null,
+          "id": "2413",
+          "metadata": {},
+          "name": "Fiji 7s"
+        },
+        {
+          "abbreviation": "FRA",
+          "altId": "fc02bf33-8338-43ed-b133-ab9665ffbcc3",
+          "annotations": null,
+          "countryCode": null,
+          "id": "2414",
+          "metadata": {},
+          "name": "France 7s"
+        }
+      ],
+      "time": {
+        "gmtOffset": 4.0,
+        "label": "2026-11-28",
+        "millis": 1795864620000
+      },
+      "venue": {
+        "altId": "7615657a-9a1b-4904-a5f2-914db2453054",
+        "city": "Dubai",
+        "country": "United Arab Emirates",
+        "id": "892",
+        "name": "The Sevens Stadium"
+      },
+      "weather": null
+    },
+    {
+      "attendance": null,
+      "competition": "Men's Sevens Series 2027",
+      "description": "Match 8",
+      "eventPhase": "Pool B",
+      "eventPhaseId": {
+        "subType": "B",
+        "type": "Pool"
+      },
+      "events": [
+        {
+          "abbr": null,
+          "altId": "92263486-d635-4cd8-866d-ac0563c9250e",
+          "end": {
+            "gmtOffset": 4.0,
+            "label": "2026-11-29",
+            "millis": 1795910400000
+          },
+          "eventStatus": {
+            "eventStatusID": 1,
+            "eventStatusName": "Scheduled"
+          },
+          "id": "92263486-d635-4cd8-866d-ac0563c9250e",
+          "impactPlayers": null,
+          "label": "Men's Sevens Series 2027",
+          "metadata": {},
+          "rankingsWeight": 0.0,
+          "seriesAltId": null,
+          "seriesId": null,
+          "sport": "mrs",
+          "start": {
+            "gmtOffset": 4.0,
+            "label": "2026-11-28",
+            "millis": 1795824000000
+          },
+          "teamPerformances": null,
+          "winningTeam": null
+        }
+      ],
+      "kc": null,
+      "matchAltId": "36e85bbb-e3fa-44cf-b6e2-fbfee5b01f8f",
+      "matchId": "36e85bbb-e3fa-44cf-b6e2-fbfee5b01f8f",
+      "outcome": "B",
+      "rankingsWeight": null,
+      "scores": [
+        12,
+        26
+      ],
+      "sport": "MRS",
+      "status": "C",
+      "teams": [
+        {
+          "abbreviation": "NZL",
+          "altId": "f6ef636e-1798-44ca-af92-f9e1467c2b27",
+          "annotations": null,
+          "countryCode": null,
+          "id": "2416",
+          "metadata": {},
+          "name": "New Zealand 7s"
+        },
+        {
+          "abbreviation": "ESP",
+          "altId": "03d2b025-6115-410e-b918-f09f901719d9",
+          "annotations": null,
+          "countryCode": null,
+          "id": "3913",
+          "metadata": {},
+          "name": "Spain 7s"
+        }
+      ],
+      "time": {
+        "gmtOffset": 4.0,
+        "label": "2026-11-28",
+        "millis": 1795865940000
+      },
+      "venue": {
+        "altId": "7615657a-9a1b-4904-a5f2-914db2453054",
+        "city": "Dubai",
+        "country": "United Arab Emirates",
+        "id": "892",
+        "name": "The Sevens Stadium"
+      },
+      "weather": null
+    },
+    {
+      "attendance": null,
+      "competition": "Men's Sevens Series 2027",
+      "description": "Match 9",
+      "eventPhase": "Pool A",
+      "eventPhaseId": {
+        "subType": "A",
+        "type": "Pool"
+      },
+      "events": [
+        {
+          "abbr": null,
+          "altId": "92263486-d635-4cd8-866d-ac0563c9250e",
+          "end": {
+            "gmtOffset": 4.0,
+            "label": "2026-11-29",
+            "millis": 1795910400000
+          },
+          "eventStatus": {
+            "eventStatusID": 1,
+            "eventStatusName": "Scheduled"
+          },
+          "id": "92263486-d635-4cd8-866d-ac0563c9250e",
+          "impactPlayers": null,
+          "label": "Men's Sevens Series 2027",
+          "metadata": {},
+          "rankingsWeight": 0.0,
+          "seriesAltId": null,
+          "seriesId": null,
+          "sport": "mrs",
+          "start": {
+            "gmtOffset": 4.0,
+            "label": "2026-11-28",
+            "millis": 1795824000000
+          },
+          "teamPerformances": null,
+          "winningTeam": null
+        }
+      ],
+      "kc": null,
+      "matchAltId": "af25b7db-6dfd-4fd6-a166-015298bcc35f",
+      "matchId": "af25b7db-6dfd-4fd6-a166-015298bcc35f",
+      "outcome": "B",
+      "rankingsWeight": null,
+      "scores": [
+        17,
+        26
+      ],
+      "sport": "MRS",
+      "status": "C",
+      "teams": [
+        {
+          "abbreviation": "AUS",
+          "altId": "42354b65-c030-4845-bbf6-c423878149c7",
+          "annotations": null,
+          "countryCode": null,
+          "id": "2409",
+          "metadata": {},
+          "name": "Australia 7s"
+        },
+        {
+          "abbreviation": "ARG",
+          "altId": "d31fb0f6-a435-4218-af36-df87298ffb98",
+          "annotations": null,
+          "countryCode": null,
+          "id": "2408",
+          "metadata": {},
+          "name": "Argentina 7s"
+        }
+      ],
+      "time": {
+        "gmtOffset": 4.0,
+        "label": "2026-11-28",
+        "millis": 1795878960000
+      },
+      "venue": {
+        "altId": "7615657a-9a1b-4904-a5f2-914db2453054",
+        "city": "Dubai",
+        "country": "United Arab Emirates",
+        "id": "892",
+        "name": "The Sevens Stadium"
+      },
+      "weather": null
+    },
+    {
+      "attendance": null,
+      "competition": "Men's Sevens Series 2027",
+      "description": "Match 10",
+      "eventPhase": "Pool A",
+      "eventPhaseId": {
+        "subType": "A",
+        "type": "Pool"
+      },
+      "events": [
+        {
+          "abbr": null,
+          "altId": "92263486-d635-4cd8-866d-ac0563c9250e",
+          "end": {
+            "gmtOffset": 4.0,
+            "label": "2026-11-29",
+            "millis": 1795910400000
+          },
+          "eventStatus": {
+            "eventStatusID": 1,
+            "eventStatusName": "Scheduled"
+          },
+          "id": "92263486-d635-4cd8-866d-ac0563c9250e",
+          "impactPlayers": null,
+          "label": "Men's Sevens Series 2027",
+          "metadata": {},
+          "rankingsWeight": 0.0,
+          "seriesAltId": null,
+          "seriesId": null,
+          "sport": "mrs",
+          "start": {
+            "gmtOffset": 4.0,
+            "label": "2026-11-28",
+            "millis": 1795824000000
+          },
+          "teamPerformances": null,
+          "winningTeam": null
+        }
+      ],
+      "kc": null,
+      "matchAltId": "7715c23f-fdf7-45ff-8619-98f040b58a5d",
+      "matchId": "7715c23f-fdf7-45ff-8619-98f040b58a5d",
+      "outcome": "B",
+      "rankingsWeight": null,
+      "scores": [
+        21,
+        24
+      ],
+      "sport": "MRS",
+      "status": "C",
+      "teams": [
+        {
+          "abbreviation": "RSA",
+          "altId": "677a0ddd-e324-4626-bda8-b093529638f7",
+          "annotations": null,
+          "countryCode": null,
+          "id": "2420",
+          "metadata": {},
+          "name": "South Africa 7s"
+        },
+        {
+          "abbreviation": "USA",
+          "altId": "2076af5f-6ef0-443a-a296-b88b5ef74174",
+          "annotations": null,
+          "countryCode": null,
+          "id": "2422",
+          "metadata": {},
+          "name": "USA 7s"
+        }
+      ],
+      "time": {
+        "gmtOffset": 4.0,
+        "label": "2026-11-28",
+        "millis": 1795880280000
+      },
+      "venue": {
+        "altId": "7615657a-9a1b-4904-a5f2-914db2453054",
+        "city": "Dubai",
+        "country": "United Arab Emirates",
+        "id": "892",
+        "name": "The Sevens Stadium"
+      },
+      "weather": null
+    },
+    {
+      "attendance": null,
+      "competition": "Men's Sevens Series 2027",
+      "description": "Match 11",
+      "eventPhase": "Pool B",
+      "eventPhaseId": {
+        "subType": "B",
+        "type": "Pool"
+      },
+      "events": [
+        {
+          "abbr": null,
+          "altId": "92263486-d635-4cd8-866d-ac0563c9250e",
+          "end": {
+            "gmtOffset": 4.0,
+            "label": "2026-11-29",
+            "millis": 1795910400000
+          },
+          "eventStatus": {
+            "eventStatusID": 1,
+            "eventStatusName": "Scheduled"
+          },
+          "id": "92263486-d635-4cd8-866d-ac0563c9250e",
+          "impactPlayers": null,
+          "label": "Men's Sevens Series 2027",
+          "metadata": {},
+          "rankingsWeight": 0.0,
+          "seriesAltId": null,
+          "seriesId": null,
+          "sport": "mrs",
+          "start": {
+            "gmtOffset": 4.0,
+            "label": "2026-11-28",
+            "millis": 1795824000000
+          },
+          "teamPerformances": null,
+          "winningTeam": null
+        }
+      ],
+      "kc": null,
+      "matchAltId": "de813d75-7b52-4d8b-b874-78c898145f20",
+      "matchId": "de813d75-7b52-4d8b-b874-78c898145f20",
+      "outcome": "B",
+      "rankingsWeight": null,
+      "scores": [
+        0,
+        34
+      ],
+      "sport": "MRS",
+      "status": "C",
+      "teams": [
+        {
+          "abbreviation": "ESP",
+          "altId": "03d2b025-6115-410e-b918-f09f901719d9",
+          "annotations": null,
+          "countryCode": null,
+          "id": "3913",
+          "metadata": {},
+          "name": "Spain 7s"
+        },
+        {
+          "abbreviation": "FIJ",
+          "altId": "5d67a9e9-ef86-4da9-a4b2-d9cd58734e3c",
+          "annotations": null,
+          "countryCode": null,
+          "id": "2413",
+          "metadata": {},
+          "name": "Fiji 7s"
+        }
+      ],
+      "time": {
+        "gmtOffset": 4.0,
+        "label": "2026-11-28",
+        "millis": 1795881600000
+      },
+      "venue": {
+        "altId": "7615657a-9a1b-4904-a5f2-914db2453054",
+        "city": "Dubai",
+        "country": "United Arab Emirates",
+        "id": "892",
+        "name": "The Sevens Stadium"
+      },
+      "weather": null
+    },
+    {
+      "attendance": null,
+      "competition": "Men's Sevens Series 2027",
+      "description": "Match 12",
+      "eventPhase": "Pool B",
+      "eventPhaseId": {
+        "subType": "B",
+        "type": "Pool"
+      },
+      "events": [
+        {
+          "abbr": null,
+          "altId": "92263486-d635-4cd8-866d-ac0563c9250e",
+          "end": {
+            "gmtOffset": 4.0,
+            "label": "2026-11-29",
+            "millis": 1795910400000
+          },
+          "eventStatus": {
+            "eventStatusID": 1,
+            "eventStatusName": "Scheduled"
+          },
+          "id": "92263486-d635-4cd8-866d-ac0563c9250e",
+          "impactPlayers": null,
+          "label": "Men's Sevens Series 2027",
+          "metadata": {},
+          "rankingsWeight": 0.0,
+          "seriesAltId": null,
+          "seriesId": null,
+          "sport": "mrs",
+          "start": {
+            "gmtOffset": 4.0,
+            "label": "2026-11-28",
+            "millis": 1795824000000
+          },
+          "teamPerformances": null,
+          "winningTeam": null
+        }
+      ],
+      "kc": null,
+      "matchAltId": "a2a7d158-5955-4f4d-b372-3a5219ae3ad1",
+      "matchId": "a2a7d158-5955-4f4d-b372-3a5219ae3ad1",
+      "outcome": "A",
+      "rankingsWeight": null,
+      "scores": [
+        12,
+        7
+      ],
+      "sport": "MRS",
+      "status": "C",
+      "teams": [
+        {
+          "abbreviation": "NZL",
+          "altId": "f6ef636e-1798-44ca-af92-f9e1467c2b27",
+          "annotations": null,
+          "countryCode": null,
+          "id": "2416",
+          "metadata": {},
+          "name": "New Zealand 7s"
+        },
+        {
+          "abbreviation": "FRA",
+          "altId": "fc02bf33-8338-43ed-b133-ab9665ffbcc3",
+          "annotations": null,
+          "countryCode": null,
+          "id": "2414",
+          "metadata": {},
+          "name": "France 7s"
+        }
+      ],
+      "time": {
+        "gmtOffset": 4.0,
+        "label": "2026-11-28",
+        "millis": 1795882920000
+      },
+      "venue": {
+        "altId": "7615657a-9a1b-4904-a5f2-914db2453054",
+        "city": "Dubai",
+        "country": "United Arab Emirates",
+        "id": "892",
+        "name": "The Sevens Stadium"
+      },
+      "weather": null
+    },
+    {
+      "attendance": null,
+      "competition": "Men's Sevens Series 2027",
+      "description": "Match 13",
+      "eventPhase": "5th Place Semi Final",
+      "eventPhaseId": {
+        "subType": "Final",
+        "type": "Semi"
+      },
+      "events": [
+        {
+          "abbr": null,
+          "altId": "92263486-d635-4cd8-866d-ac0563c9250e",
+          "end": {
+            "gmtOffset": 4.0,
+            "label": "2026-11-29",
+            "millis": 1795910400000
+          },
+          "eventStatus": {
+            "eventStatusID": 1,
+            "eventStatusName": "Scheduled"
+          },
+          "id": "92263486-d635-4cd8-866d-ac0563c9250e",
+          "impactPlayers": null,
+          "label": "Men's Sevens Series 2027",
+          "metadata": {},
+          "rankingsWeight": 0.0,
+          "seriesAltId": null,
+          "seriesId": null,
+          "sport": "mrs",
+          "start": {
+            "gmtOffset": 4.0,
+            "label": "2026-11-28",
+            "millis": 1795824000000
+          },
+          "teamPerformances": null,
+          "winningTeam": null
+        }
+      ],
+      "kc": null,
+      "matchAltId": "9515d8e5-9eb0-4cbd-aaf9-a3b075fa1c5b",
+      "matchId": "9515d8e5-9eb0-4cbd-aaf9-a3b075fa1c5b",
+      "outcome": "B",
+      "rankingsWeight": null,
+      "scores": [
+        0,
+        31
+      ],
+      "sport": "MRS",
+      "status": "C",
+      "teams": [
+        {
+          "abbreviation": "AUS",
+          "altId": "42354b65-c030-4845-bbf6-c423878149c7",
+          "annotations": null,
+          "countryCode": null,
+          "id": "2409",
+          "metadata": {},
+          "name": "Australia 7s"
+        },
+        {
+          "abbreviation": "NZL",
+          "altId": "f6ef636e-1798-44ca-af92-f9e1467c2b27",
+          "annotations": null,
+          "countryCode": null,
+          "id": "2416",
+          "metadata": {},
+          "name": "New Zealand 7s"
+        }
+      ],
+      "time": {
+        "gmtOffset": 4.0,
+        "label": "2026-11-29",
+        "millis": 1795937520000
+      },
+      "venue": {
+        "altId": "7615657a-9a1b-4904-a5f2-914db2453054",
+        "city": "Dubai",
+        "country": "United Arab Emirates",
+        "id": "892",
+        "name": "The Sevens Stadium"
+      },
+      "weather": null
+    },
+    {
+      "attendance": null,
+      "competition": "Men's Sevens Series 2027",
+      "description": "Match 14",
+      "eventPhase": "5th Place Semi Final",
+      "eventPhaseId": {
+        "subType": "Final",
+        "type": "Semi"
+      },
+      "events": [
+        {
+          "abbr": null,
+          "altId": "92263486-d635-4cd8-866d-ac0563c9250e",
+          "end": {
+            "gmtOffset": 4.0,
+            "label": "2026-11-29",
+            "millis": 1795910400000
+          },
+          "eventStatus": {
+            "eventStatusID": 1,
+            "eventStatusName": "Scheduled"
+          },
+          "id": "92263486-d635-4cd8-866d-ac0563c9250e",
+          "impactPlayers": null,
+          "label": "Men's Sevens Series 2027",
+          "metadata": {},
+          "rankingsWeight": 0.0,
+          "seriesAltId": null,
+          "seriesId": null,
+          "sport": "mrs",
+          "start": {
+            "gmtOffset": 4.0,
+            "label": "2026-11-28",
+            "millis": 1795824000000
+          },
+          "teamPerformances": null,
+          "winningTeam": null
+        }
+      ],
+      "kc": null,
+      "matchAltId": "faa7129a-a8a0-461e-a164-ced47f4171f6",
+      "matchId": "faa7129a-a8a0-461e-a164-ced47f4171f6",
+      "outcome": "A",
+      "rankingsWeight": null,
+      "scores": [
+        22,
+        15
+      ],
+      "sport": "MRS",
+      "status": "C",
+      "teams": [
+        {
+          "abbreviation": "ESP",
+          "altId": "03d2b025-6115-410e-b918-f09f901719d9",
+          "annotations": null,
+          "countryCode": null,
+          "id": "3913",
+          "metadata": {},
+          "name": "Spain 7s"
+        },
+        {
+          "abbreviation": "USA",
+          "altId": "2076af5f-6ef0-443a-a296-b88b5ef74174",
+          "annotations": null,
+          "countryCode": null,
+          "id": "2422",
+          "metadata": {},
+          "name": "USA 7s"
+        }
+      ],
+      "time": {
+        "gmtOffset": 4.0,
+        "label": "2026-11-29",
+        "millis": 1795938840000
+      },
+      "venue": {
+        "altId": "7615657a-9a1b-4904-a5f2-914db2453054",
+        "city": "Dubai",
+        "country": "United Arab Emirates",
+        "id": "892",
+        "name": "The Sevens Stadium"
+      },
+      "weather": null
+    },
+    {
+      "attendance": null,
+      "competition": "Men's Sevens Series 2027",
+      "description": "Match 15",
+      "eventPhase": "Cup Semi Finals",
+      "eventPhaseId": {
+        "subType": "Final",
+        "type": "Semi"
+      },
+      "events": [
+        {
+          "abbr": null,
+          "altId": "92263486-d635-4cd8-866d-ac0563c9250e",
+          "end": {
+            "gmtOffset": 4.0,
+            "label": "2026-11-29",
+            "millis": 1795910400000
+          },
+          "eventStatus": {
+            "eventStatusID": 1,
+            "eventStatusName": "Scheduled"
+          },
+          "id": "92263486-d635-4cd8-866d-ac0563c9250e",
+          "impactPlayers": null,
+          "label": "Men's Sevens Series 2027",
+          "metadata": {},
+          "rankingsWeight": 0.0,
+          "seriesAltId": null,
+          "seriesId": null,
+          "sport": "mrs",
+          "start": {
+            "gmtOffset": 4.0,
+            "label": "2026-11-28",
+            "millis": 1795824000000
+          },
+          "teamPerformances": null,
+          "winningTeam": null
+        }
+      ],
+      "kc": null,
+      "matchAltId": "81925363-0daa-4d5c-a8bb-ae069408f2ab",
+      "matchId": "81925363-0daa-4d5c-a8bb-ae069408f2ab",
+      "outcome": "A",
+      "rankingsWeight": null,
+      "scores": [
+        15,
+        12
+      ],
+      "sport": "MRS",
+      "status": "C",
+      "teams": [
+        {
+          "abbreviation": "ARG",
+          "altId": "d31fb0f6-a435-4218-af36-df87298ffb98",
+          "annotations": null,
+          "countryCode": null,
+          "id": "2408",
+          "metadata": {},
+          "name": "Argentina 7s"
+        },
+        {
+          "abbreviation": "FRA",
+          "altId": "fc02bf33-8338-43ed-b133-ab9665ffbcc3",
+          "annotations": null,
+          "countryCode": null,
+          "id": "2414",
+          "metadata": {},
+          "name": "France 7s"
+        }
+      ],
+      "time": {
+        "gmtOffset": 4.0,
+        "label": "2026-11-29",
+        "millis": 1795946760000
+      },
+      "venue": {
+        "altId": "7615657a-9a1b-4904-a5f2-914db2453054",
+        "city": "Dubai",
+        "country": "United Arab Emirates",
+        "id": "892",
+        "name": "The Sevens Stadium"
+      },
+      "weather": null
+    },
+    {
+      "attendance": null,
+      "competition": "Men's Sevens Series 2027",
+      "description": "Match 16",
+      "eventPhase": "Cup Semi Finals",
+      "eventPhaseId": {
+        "subType": "Final",
+        "type": "Semi"
+      },
+      "events": [
+        {
+          "abbr": null,
+          "altId": "92263486-d635-4cd8-866d-ac0563c9250e",
+          "end": {
+            "gmtOffset": 4.0,
+            "label": "2026-11-29",
+            "millis": 1795910400000
+          },
+          "eventStatus": {
+            "eventStatusID": 1,
+            "eventStatusName": "Scheduled"
+          },
+          "id": "92263486-d635-4cd8-866d-ac0563c9250e",
+          "impactPlayers": null,
+          "label": "Men's Sevens Series 2027",
+          "metadata": {},
+          "rankingsWeight": 0.0,
+          "seriesAltId": null,
+          "seriesId": null,
+          "sport": "mrs",
+          "start": {
+            "gmtOffset": 4.0,
+            "label": "2026-11-28",
+            "millis": 1795824000000
+          },
+          "teamPerformances": null,
+          "winningTeam": null
+        }
+      ],
+      "kc": null,
+      "matchAltId": "75e868d6-7b76-4988-8c3a-86f2da7c45d3",
+      "matchId": "75e868d6-7b76-4988-8c3a-86f2da7c45d3",
+      "outcome": "A",
+      "rankingsWeight": null,
+      "scores": [
+        19,
+        17
+      ],
+      "sport": "MRS",
+      "status": "C",
+      "teams": [
+        {
+          "abbreviation": "FIJ",
+          "altId": "5d67a9e9-ef86-4da9-a4b2-d9cd58734e3c",
+          "annotations": null,
+          "countryCode": null,
+          "id": "2413",
+          "metadata": {},
+          "name": "Fiji 7s"
+        },
+        {
+          "abbreviation": "RSA",
+          "altId": "677a0ddd-e324-4626-bda8-b093529638f7",
+          "annotations": null,
+          "countryCode": null,
+          "id": "2420",
+          "metadata": {},
+          "name": "South Africa 7s"
+        }
+      ],
+      "time": {
+        "gmtOffset": 4.0,
+        "label": "2026-11-29",
+        "millis": 1795948080000
+      },
+      "venue": {
+        "altId": "7615657a-9a1b-4904-a5f2-914db2453054",
+        "city": "Dubai",
+        "country": "United Arab Emirates",
+        "id": "892",
+        "name": "The Sevens Stadium"
+      },
+      "weather": null
+    },
+    {
+      "attendance": null,
+      "competition": "Men's Sevens Series 2027",
+      "description": "Match 17",
+      "eventPhase": "7th Place Play-Off",
+      "eventPhaseId": {
+        "subType": "7th",
+        "type": "Play-Off"
+      },
+      "events": [
+        {
+          "abbr": null,
+          "altId": "92263486-d635-4cd8-866d-ac0563c9250e",
+          "end": {
+            "gmtOffset": 4.0,
+            "label": "2026-11-29",
+            "millis": 1795910400000
+          },
+          "eventStatus": {
+            "eventStatusID": 1,
+            "eventStatusName": "Scheduled"
+          },
+          "id": "92263486-d635-4cd8-866d-ac0563c9250e",
+          "impactPlayers": null,
+          "label": "Men's Sevens Series 2027",
+          "metadata": {},
+          "rankingsWeight": 0.0,
+          "seriesAltId": null,
+          "seriesId": null,
+          "sport": "mrs",
+          "start": {
+            "gmtOffset": 4.0,
+            "label": "2026-11-28",
+            "millis": 1795824000000
+          },
+          "teamPerformances": null,
+          "winningTeam": null
+        }
+      ],
+      "kc": null,
+      "matchAltId": "f1351438-dc5c-408b-bb1a-7aa5afaa7d85",
+      "matchId": "f1351438-dc5c-408b-bb1a-7aa5afaa7d85",
+      "outcome": "A",
+      "rankingsWeight": null,
+      "scores": [
+        17,
+        7
+      ],
+      "sport": "MRS",
+      "status": "C",
+      "teams": [
+        {
+          "abbreviation": "AUS",
+          "altId": "42354b65-c030-4845-bbf6-c423878149c7",
+          "annotations": null,
+          "countryCode": null,
+          "id": "2409",
+          "metadata": {},
+          "name": "Australia 7s"
+        },
+        {
+          "abbreviation": "USA",
+          "altId": "2076af5f-6ef0-443a-a296-b88b5ef74174",
+          "annotations": null,
+          "countryCode": null,
+          "id": "2422",
+          "metadata": {},
+          "name": "USA 7s"
+        }
+      ],
+      "time": {
+        "gmtOffset": 4.0,
+        "label": "2026-11-29",
+        "millis": 1795949880000
+      },
+      "venue": {
+        "altId": "7615657a-9a1b-4904-a5f2-914db2453054",
+        "city": "Dubai",
+        "country": "United Arab Emirates",
+        "id": "892",
+        "name": "The Sevens Stadium"
+      },
+      "weather": null
+    },
+    {
+      "attendance": null,
+      "competition": "Men's Sevens Series 2027",
+      "description": "Match 18",
+      "eventPhase": "5th Place Play-Off",
+      "eventPhaseId": {
+        "subType": "5th",
+        "type": "Play-Off"
+      },
+      "events": [
+        {
+          "abbr": null,
+          "altId": "92263486-d635-4cd8-866d-ac0563c9250e",
+          "end": {
+            "gmtOffset": 4.0,
+            "label": "2026-11-29",
+            "millis": 1795910400000
+          },
+          "eventStatus": {
+            "eventStatusID": 1,
+            "eventStatusName": "Scheduled"
+          },
+          "id": "92263486-d635-4cd8-866d-ac0563c9250e",
+          "impactPlayers": null,
+          "label": "Men's Sevens Series 2027",
+          "metadata": {},
+          "rankingsWeight": 0.0,
+          "seriesAltId": null,
+          "seriesId": null,
+          "sport": "mrs",
+          "start": {
+            "gmtOffset": 4.0,
+            "label": "2026-11-28",
+            "millis": 1795824000000
+          },
+          "teamPerformances": null,
+          "winningTeam": null
+        }
+      ],
+      "kc": null,
+      "matchAltId": "a4325139-15dd-42d8-a8e6-d7902350e8ae",
+      "matchId": "a4325139-15dd-42d8-a8e6-d7902350e8ae",
+      "outcome": "A",
+      "rankingsWeight": null,
+      "scores": [
+        21,
+        14
+      ],
+      "sport": "MRS",
+      "status": "C",
+      "teams": [
+        {
+          "abbreviation": "NZL",
+          "altId": "f6ef636e-1798-44ca-af92-f9e1467c2b27",
+          "annotations": null,
+          "countryCode": null,
+          "id": "2416",
+          "metadata": {},
+          "name": "New Zealand 7s"
+        },
+        {
+          "abbreviation": "ESP",
+          "altId": "03d2b025-6115-410e-b918-f09f901719d9",
+          "annotations": null,
+          "countryCode": null,
+          "id": "3913",
+          "metadata": {},
+          "name": "Spain 7s"
+        }
+      ],
+      "time": {
+        "gmtOffset": 4.0,
+        "label": "2026-11-29",
+        "millis": 1795957560000
+      },
+      "venue": {
+        "altId": "7615657a-9a1b-4904-a5f2-914db2453054",
+        "city": "Dubai",
+        "country": "United Arab Emirates",
+        "id": "892",
+        "name": "The Sevens Stadium"
+      },
+      "weather": null
+    },
+    {
+      "attendance": null,
+      "competition": "Men's Sevens Series 2027",
+      "description": "Match 19",
+      "eventPhase": "3rd Place Play-Off",
+      "eventPhaseId": {
+        "subType": "3rd",
+        "type": "Play-Off"
+      },
+      "events": [
+        {
+          "abbr": null,
+          "altId": "92263486-d635-4cd8-866d-ac0563c9250e",
+          "end": {
+            "gmtOffset": 4.0,
+            "label": "2026-11-29",
+            "millis": 1795910400000
+          },
+          "eventStatus": {
+            "eventStatusID": 1,
+            "eventStatusName": "Scheduled"
+          },
+          "id": "92263486-d635-4cd8-866d-ac0563c9250e",
+          "impactPlayers": null,
+          "label": "Men's Sevens Series 2027",
+          "metadata": {},
+          "rankingsWeight": 0.0,
+          "seriesAltId": null,
+          "seriesId": null,
+          "sport": "mrs",
+          "start": {
+            "gmtOffset": 4.0,
+            "label": "2026-11-28",
+            "millis": 1795824000000
+          },
+          "teamPerformances": null,
+          "winningTeam": null
+        }
+      ],
+      "kc": null,
+      "matchAltId": "42df44de-567a-4aef-a693-63a77e4d55a6",
+      "matchId": "42df44de-567a-4aef-a693-63a77e4d55a6",
+      "outcome": "B",
+      "rankingsWeight": null,
+      "scores": [
+        14,
+        19
+      ],
+      "sport": "MRS",
+      "status": "C",
+      "teams": [
+        {
+          "abbreviation": "FRA",
+          "altId": "fc02bf33-8338-43ed-b133-ab9665ffbcc3",
+          "annotations": null,
+          "countryCode": null,
+          "id": "2414",
+          "metadata": {},
+          "name": "France 7s"
+        },
+        {
+          "abbreviation": "RSA",
+          "altId": "677a0ddd-e324-4626-bda8-b093529638f7",
+          "annotations": null,
+          "countryCode": null,
+          "id": "2420",
+          "metadata": {},
+          "name": "South Africa 7s"
+        }
+      ],
+      "time": {
+        "gmtOffset": 4.0,
+        "label": "2026-11-29",
+        "millis": 1795964580000
+      },
+      "venue": {
+        "altId": "7615657a-9a1b-4904-a5f2-914db2453054",
+        "city": "Dubai",
+        "country": "United Arab Emirates",
+        "id": "892",
+        "name": "The Sevens Stadium"
+      },
+      "weather": null
+    },
+    {
+      "attendance": null,
+      "competition": "Men's Sevens Series 2027",
+      "description": "Match 20",
+      "eventPhase": "Cup Final",
+      "eventPhaseId": {
+        "subType": "Final",
+        "type": "Final"
+      },
+      "events": [
+        {
+          "abbr": null,
+          "altId": "92263486-d635-4cd8-866d-ac0563c9250e",
+          "end": {
+            "gmtOffset": 4.0,
+            "label": "2026-11-29",
+            "millis": 1795910400000
+          },
+          "eventStatus": {
+            "eventStatusID": 1,
+            "eventStatusName": "Scheduled"
+          },
+          "id": "92263486-d635-4cd8-866d-ac0563c9250e",
+          "impactPlayers": null,
+          "label": "Men's Sevens Series 2027",
+          "metadata": {},
+          "rankingsWeight": 0.0,
+          "seriesAltId": null,
+          "seriesId": null,
+          "sport": "mrs",
+          "start": {
+            "gmtOffset": 4.0,
+            "label": "2026-11-28",
+            "millis": 1795824000000
+          },
+          "teamPerformances": null,
+          "winningTeam": null
+        }
+      ],
+      "kc": null,
+      "matchAltId": "18a06388-99b9-461b-b8fa-d013deaad5b4",
+      "matchId": "18a06388-99b9-461b-b8fa-d013deaad5b4",
+      "outcome": "B",
+      "rankingsWeight": null,
+      "scores": [
+        14,
+        21
+      ],
+      "sport": "MRS",
+      "status": "C",
+      "teams": [
+        {
+          "abbreviation": "ARG",
+          "altId": "d31fb0f6-a435-4218-af36-df87298ffb98",
+          "annotations": null,
+          "countryCode": null,
+          "id": "2408",
+          "metadata": {},
+          "name": "Argentina 7s"
+        },
+        {
+          "abbreviation": "FIJ",
+          "altId": "5d67a9e9-ef86-4da9-a4b2-d9cd58734e3c",
+          "annotations": null,
+          "countryCode": null,
+          "id": "2413",
+          "metadata": {},
+          "name": "Fiji 7s"
+        }
+      ],
+      "time": {
+        "gmtOffset": 4.0,
+        "label": "2026-11-29",
+        "millis": 1795968660000
+      },
+      "venue": {
+        "altId": "7615657a-9a1b-4904-a5f2-914db2453054",
+        "city": "Dubai",
+        "country": "United Arab Emirates",
+        "id": "892",
+        "name": "The Sevens Stadium"
+      },
+      "weather": null
+    }
+  ]
+}

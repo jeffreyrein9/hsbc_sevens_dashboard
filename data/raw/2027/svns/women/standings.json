@@ -1,0 +1,409 @@
+{
+  "altId": "f4b5df47-7c89-467a-8e96-53d3f9c54847",
+  "entries": [
+    {
+      "eventPoints": [
+        "20",
+        "20",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "position": "1",
+      "team": {
+        "abbreviation": "NZL",
+        "altId": "a2cb068c-e7d6-47c4-9cda-dcb8e997e02c",
+        "annotations": null,
+        "countryCode": null,
+        "id": "3954",
+        "metadata": {},
+        "name": "New Zealand 7s"
+      },
+      "totalPoints": "40"
+    },
+    {
+      "eventPoints": [
+        "16",
+        "18",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "position": "2",
+      "team": {
+        "abbreviation": "AUS",
+        "altId": "3e94512e-7098-44b4-b998-0964abcfb4c1",
+        "annotations": null,
+        "countryCode": null,
+        "id": "3927",
+        "metadata": {},
+        "name": "Australia 7s"
+      },
+      "totalPoints": "34"
+    },
+    {
+      "eventPoints": [
+        "14",
+        "16",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "position": "3",
+      "team": {
+        "abbreviation": "USA",
+        "altId": "cc8bb81f-30ab-4536-be0f-d57b2532d83f",
+        "annotations": null,
+        "countryCode": null,
+        "id": "3974",
+        "metadata": {},
+        "name": "USA 7s"
+      },
+      "totalPoints": "30"
+    },
+    {
+      "eventPoints": [
+        "18",
+        "10",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "position": "4",
+      "team": {
+        "abbreviation": "JPN",
+        "altId": "6b4f0f9a-95fa-49a3-8513-002c3e85c286",
+        "annotations": null,
+        "countryCode": null,
+        "id": "3944",
+        "metadata": {},
+        "name": "Japan 7s"
+      },
+      "totalPoints": "28"
+    },
+    {
+      "eventPoints": [
+        "12",
+        "14",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "position": "5",
+      "team": {
+        "abbreviation": "FRA",
+        "altId": "a0ca71b9-4aa3-471a-9686-641b568d9233",
+        "annotations": null,
+        "countryCode": null,
+        "id": "3937",
+        "metadata": {},
+        "name": "France 7s"
+      },
+      "totalPoints": "26"
+    },
+    {
+      "eventPoints": [
+        "6",
+        "12",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "position": "6",
+      "team": {
+        "abbreviation": "FIJ",
+        "altId": "4087c912-73d2-4214-942c-442e2d2bbe65",
+        "annotations": null,
+        "countryCode": null,
+        "id": "3936",
+        "metadata": {},
+        "name": "Fiji 7s"
+      },
+      "totalPoints": "18"
+    },
+    {
+      "eventPoints": [
+        "8",
+        "8",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "position": "7",
+      "team": {
+        "abbreviation": "CAN",
+        "altId": "41455e60-9f24-4c05-ae3b-99d65e12837a",
+        "annotations": null,
+        "countryCode": null,
+        "id": "3929",
+        "metadata": {},
+        "name": "Canada 7s"
+      },
+      "totalPoints": "16"
+    },
+    {
+      "eventPoints": [
+        "10",
+        "6",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "position": "8",
+      "team": {
+        "abbreviation": "ESP",
+        "altId": "7bb9c3f9-e0d2-4cf0-ac51-400b4610cec7",
+        "annotations": null,
+        "countryCode": null,
+        "id": "3967",
+        "metadata": {},
+        "name": "Spain 7s"
+      },
+      "totalPoints": "16"
+    }
+  ],
+  "events": [
+    {
+      "abbr": "Dubai",
+      "altId": "399c1cb8-594b-4899-907a-05a390367251",
+      "end": {
+        "gmtOffset": 4.0,
+        "label": "2026-11-29",
+        "millis": 1795896000000
+      },
+      "eventStatus": {
+        "eventStatusID": 1,
+        "eventStatusName": "Scheduled"
+      },
+      "id": "399c1cb8-594b-4899-907a-05a390367251",
+      "impactPlayers": [],
+      "label": "HSBC SVNS 2027 Womens - Dubai",
+      "metadata": {},
+      "rankingsWeight": 0.0,
+      "seriesAltId": null,
+      "seriesId": null,
+      "sport": "wrs",
+      "start": {
+        "gmtOffset": 4.0,
+        "label": "2026-11-28",
+        "millis": 1795809600000
+      },
+      "teamPerformances": [],
+      "winningTeam": {
+        "abbreviation": "NZL",
+        "altId": "a2cb068c-e7d6-47c4-9cda-dcb8e997e02c",
+        "annotations": null,
+        "countryCode": null,
+        "id": "3954",
+        "metadata": {},
+        "name": "New Zealand 7s"
+      }
+    },
+    {
+      "abbr": "Cape Town",
+      "altId": "26a10704-1b2c-4ae5-84ea-313302343337",
+      "end": {
+        "gmtOffset": 2.0,
+        "label": "2026-12-06",
+        "millis": 1796508000000
+      },
+      "eventStatus": {
+        "eventStatusID": 1,
+        "eventStatusName": "Scheduled"
+      },
+      "id": "26a10704-1b2c-4ae5-84ea-313302343337",
+      "impactPlayers": [],
+      "label": "HSBC SVNS 2027 Womens - Cape Town",
+      "metadata": {},
+      "rankingsWeight": 0.0,
+      "seriesAltId": null,
+      "seriesId": null,
+      "sport": "wrs",
+      "start": {
+        "gmtOffset": 2.0,
+        "label": "2026-12-05",
+        "millis": 1796421600000
+      },
+      "teamPerformances": [],
+      "winningTeam": {
+        "abbreviation": "NZL",
+        "altId": "a2cb068c-e7d6-47c4-9cda-dcb8e997e02c",
+        "annotations": null,
+        "countryCode": null,
+        "id": "3954",
+        "metadata": {},
+        "name": "New Zealand 7s"
+      }
+    },
+    {
+      "abbr": "Singapore",
+      "altId": "463dd4fe-521c-4b34-8379-fea9d39285b5",
+      "end": {
+        "gmtOffset": 8.0,
+        "label": "2027-01-31",
+        "millis": 1801324800000
+      },
+      "eventStatus": {
+        "eventStatusID": 1,
+        "eventStatusName": "Scheduled"
+      },
+      "id": "463dd4fe-521c-4b34-8379-fea9d39285b5",
+      "impactPlayers": [],
+      "label": "HSBC SVNS 2027 Womens - Singapore",
+      "metadata": {},
+      "rankingsWeight": 0.0,
+      "seriesAltId": null,
+      "seriesId": null,
+      "sport": "wrs",
+      "start": {
+        "gmtOffset": 8.0,
+        "label": "2027-01-30",
+        "millis": 1801238400000
+      },
+      "teamPerformances": [],
+      "winningTeam": null
+    },
+    {
+      "abbr": "Perth",
+      "altId": "000329f8-5d05-49ed-b280-105767de2e85",
+      "end": {
+        "gmtOffset": 8.0,
+        "label": "2027-02-07",
+        "millis": 1801929600000
+      },
+      "eventStatus": {
+        "eventStatusID": 1,
+        "eventStatusName": "Scheduled"
+      },
+      "id": "000329f8-5d05-49ed-b280-105767de2e85",
+      "impactPlayers": [],
+      "label": "HSBC SVNS 2027 Womens - Perth",
+      "metadata": {},
+      "rankingsWeight": 0.0,
+      "seriesAltId": null,
+      "seriesId": null,
+      "sport": "wrs",
+      "start": {
+        "gmtOffset": 8.0,
+        "label": "2027-02-06",
+        "millis": 1801843200000
+      },
+      "teamPerformances": [],
+      "winningTeam": null
+    },
+    {
+      "abbr": "Vancouver",
+      "altId": "ea0dd958-e26d-47f1-b8e4-bd7a89d0fcf7",
+      "end": {
+        "gmtOffset": -8.0,
+        "label": "2027-03-07",
+        "millis": 1804406400000
+      },
+      "eventStatus": {
+        "eventStatusID": 1,
+        "eventStatusName": "Scheduled"
+      },
+      "id": "ea0dd958-e26d-47f1-b8e4-bd7a89d0fcf7",
+      "impactPlayers": [],
+      "label": "HSBC SVNS 2027 Womens - Vancouver",
+      "metadata": {},
+      "rankingsWeight": 0.0,
+      "seriesAltId": null,
+      "seriesId": null,
+      "sport": "wrs",
+      "start": {
+        "gmtOffset": -8.0,
+        "label": "2027-03-06",
+        "millis": 1804320000000
+      },
+      "teamPerformances": [],
+      "winningTeam": null
+    },
+    {
+      "abbr": "New York",
+      "altId": "4be4f537-1195-4d83-b5ea-1084a7885803",
+      "end": {
+        "gmtOffset": -5.0,
+        "label": "2027-03-14",
+        "millis": 1805000400000
+      },
+      "eventStatus": {
+        "eventStatusID": 1,
+        "eventStatusName": "Scheduled"
+      },
+      "id": "4be4f537-1195-4d83-b5ea-1084a7885803",
+      "impactPlayers": [],
+      "label": "HSBC SVNS 2027 Womens - New York",
+      "metadata": {},
+      "rankingsWeight": 0.0,
+      "seriesAltId": null,
+      "seriesId": null,
+      "sport": "wrs",
+      "start": {
+        "gmtOffset": -5.0,
+        "label": "2027-03-13",
+        "millis": 1804914000000
+      },
+      "teamPerformances": [],
+      "winningTeam": null
+    }
+  ],
+  "id": "f4b5df47-7c89-467a-8e96-53d3f9c54847",
+  "series": {
+    "altId": "f4b5df47-7c89-467a-8e96-53d3f9c54847",
+    "id": "f4b5df47-7c89-467a-8e96-53d3f9c54847",
+    "impactPlayers": null,
+    "mainSeason": 2027,
+    "name": "HSBC SVNS Series 2027 - WRS",
+    "seriesTeamEvolution": {
+      "rankingBreakdownHeadings": [
+        {
+          "abbr": "Dubai",
+          "altId": "399c1cb8-594b-4899-907a-05a390367251",
+          "id": "399c1cb8-594b-4899-907a-05a390367251",
+          "label": "HSBC SVNS 2027 Womens - Dubai"
+        },
+        {
+          "abbr": "Cape Town",
+          "altId": "26a10704-1b2c-4ae5-84ea-313302343337",
+          "id": "26a10704-1b2c-4ae5-84ea-313302343337",
+          "label": "HSBC SVNS 2027 Womens - Cape Town"
+        },
+        {
+          "abbr": "Singapore",
+          "altId": "463dd4fe-521c-4b34-8379-fea9d39285b5",
+          "id": "463dd4fe-521c-4b34-8379-fea9d39285b5",
+          "label": "HSBC SVNS 2027 Womens - Singapore"
+        },
+        {
+          "abbr": "Perth",
+          "altId": "000329f8-5d05-49ed-b280-105767de2e85",
+          "id": "000329f8-5d05-49ed-b280-105767de2e85",
+          "label": "HSBC SVNS 2027 Womens - Perth"
+        },
+        {
+          "abbr": "Vancouver",
+          "altId": "ea0dd958-e26d-47f1-b8e4-bd7a89d0fcf7",
+          "id": "ea0dd958-e26d-47f1-b8e4-bd7a89d0fcf7",
+          "label": "HSBC SVNS 2027 Womens - Vancouver"
+        },
+        {
+          "abbr": "New York",
+          "altId": "4be4f537-1195-4d83-b5ea-1084a7885803",
+          "id": "4be4f537-1195-4d83-b5ea-1084a7885803",
+          "label": "HSBC SVNS 2027 Womens - New York"
+        }
+      ],
+      "seriesStandings": []
+    },
+    "sport": "wrs"
+  }
+}

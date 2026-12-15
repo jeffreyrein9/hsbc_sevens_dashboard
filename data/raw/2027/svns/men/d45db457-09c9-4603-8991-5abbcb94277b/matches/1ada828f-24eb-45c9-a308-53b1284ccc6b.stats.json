@@ -1,0 +1,1574 @@
+{
+  "match": {
+    "attendance": null,
+    "competition": "Men's Sevens Series 2027",
+    "description": "Match 6",
+    "eventPhase": "Pool A",
+    "eventPhaseId": {
+      "subType": "A",
+      "type": "Pool"
+    },
+    "events": [
+      {
+        "abbr": "Cape Town",
+        "altId": "d45db457-09c9-4603-8991-5abbcb94277b",
+        "end": {
+          "gmtOffset": 2.0,
+          "label": "2026-12-06",
+          "millis": 1796515200000
+        },
+        "eventStatus": {
+          "eventStatusID": 1,
+          "eventStatusName": "Scheduled"
+        },
+        "id": "d45db457-09c9-4603-8991-5abbcb94277b",
+        "impactPlayers": null,
+        "label": "Men's Sevens Series 2027",
+        "metadata": {},
+        "rankingsWeight": 0.0,
+        "seriesAltId": null,
+        "seriesId": null,
+        "sport": "mrs",
+        "start": {
+          "gmtOffset": 2.0,
+          "label": "2026-12-05",
+          "millis": 1796428800000
+        },
+        "teamPerformances": null,
+        "winningTeam": null
+      }
+    ],
+    "kc": null,
+    "matchAltId": "1ada828f-24eb-45c9-a308-53b1284ccc6b",
+    "matchId": "1ada828f-24eb-45c9-a308-53b1284ccc6b",
+    "outcome": "B",
+    "rankingsWeight": null,
+    "scores": [
+      19,
+      26
+    ],
+    "sport": "mrs",
+    "status": "C",
+    "teams": [
+      {
+        "abbreviation": "FIJ",
+        "altId": "5d67a9e9-ef86-4da9-a4b2-d9cd58734e3c",
+        "annotations": null,
+        "countryCode": null,
+        "id": "2413",
+        "metadata": {},
+        "name": "Fiji 7s"
+      },
+      {
+        "abbreviation": "FRA",
+        "altId": "fc02bf33-8338-43ed-b133-ab9665ffbcc3",
+        "annotations": null,
+        "countryCode": null,
+        "id": "2414",
+        "metadata": {},
+        "name": "France 7s"
+      }
+    ],
+    "time": {
+      "gmtOffset": 2.0,
+      "label": "2026-12-05",
+      "millis": 1796478660000
+    },
+    "venue": {
+      "altId": "15911ec1-b442-4ed3-842d-a8d92b2653a5",
+      "city": "Cape Town",
+      "country": "South Africa",
+      "id": "1144",
+      "name": "DHL Stadium"
+    },
+    "weather": {
+      "matchMaxTemperature": null,
+      "matchMinTemperature": null,
+      "matchPitchConditions": null,
+      "matchWeather": null,
+      "matchWindConditions": null
+    }
+  },
+  "teamStats": [
+    {
+      "playerStats": [
+        {
+          "number": "2",
+          "player": {
+            "altId": "a5e3adac-1a1f-4099-a685-dadf000ab74f",
+            "caps": 0,
+            "country": "Fiji",
+            "dob": {
+              "gmtOffset": 0.0,
+              "label": "1997-04-01",
+              "millis": 859852800000
+            },
+            "dod": null,
+            "firstMatch": {
+              "gmtOffset": 4.0,
+              "label": "2021-11-26",
+              "millis": 1637911320000
+            },
+            "gender": "M",
+            "hallOfFameInducted": null,
+            "hasBeenImpactPlayer": true,
+            "hasBeenPlayerOfFinal": true,
+            "hasLeftSquad": false,
+            "height": 192,
+            "id": "72722",
+            "isForward": true,
+            "isPlayerOfTheMatch": false,
+            "isPlayerOfTheMatchNominee": false,
+            "isReplacement": false,
+            "lastMatch": {
+              "gmtOffset": 2.0,
+              "label": "2026-12-06",
+              "millis": 1796566320000
+            },
+            "maiden": null,
+            "name": {
+              "display": "Joseva Talacolo",
+              "first": {
+                "known": "Joseva",
+                "official": "Joseva"
+              },
+              "initials": "J",
+              "last": {
+                "known": "Talacolo",
+                "official": "Talacolo"
+              }
+            },
+            "nickname": null,
+            "pob": null,
+            "role": "Player",
+            "weight": 99
+          },
+          "position": "For",
+          "positionLabel": "Forward",
+          "stats": {}
+        },
+        {
+          "number": "66",
+          "player": {
+            "altId": "0632fb25-fabd-4edb-a3e7-6cd5c0681ab2",
+            "caps": 0,
+            "country": "Fiji",
+            "dob": {
+              "gmtOffset": 0.0,
+              "label": "2001-10-12",
+              "millis": 1002844800000
+            },
+            "dod": null,
+            "firstMatch": {
+              "gmtOffset": 4.0,
+              "label": "2026-11-28",
+              "millis": 1795854960000
+            },
+            "gender": "M",
+            "hallOfFameInducted": null,
+            "hasBeenImpactPlayer": false,
+            "hasBeenPlayerOfFinal": true,
+            "hasLeftSquad": false,
+            "height": 0,
+            "id": "0632fb25-fabd-4edb-a3e7-6cd5c0681ab2",
+            "isForward": false,
+            "isPlayerOfTheMatch": false,
+            "isPlayerOfTheMatchNominee": false,
+            "isReplacement": true,
+            "lastMatch": {
+              "gmtOffset": 2.0,
+              "label": "2026-12-06",
+              "millis": 1796566320000
+            },
+            "maiden": null,
+            "name": {
+              "display": "Aquino Savenaca",
+              "first": {
+                "known": "Aquino",
+                "official": "Aquino Toma Baleibuva"
+              },
+              "initials": "ATB",
+              "last": {
+                "known": "Savenaca",
+                "official": "Savenaca"
+              }
+            },
+            "nickname": null,
+            "pob": null,
+            "role": "Player",
+            "weight": 0
+          },
+          "position": "Rep",
+          "positionLabel": "Replacement",
+          "stats": {}
+        },
+        {
+          "number": "13",
+          "player": {
+            "altId": "f16d47a5-6527-4430-bde2-12d3e33ac113",
+            "caps": 0,
+            "country": "Fiji",
+            "dob": {
+              "gmtOffset": 0.0,
+              "label": "2000-12-27",
+              "millis": 977875200000
+            },
+            "dod": null,
+            "firstMatch": {
+              "gmtOffset": -8.0,
+              "label": "2026-03-07",
+              "millis": 1772911140000
+            },
+            "gender": "M",
+            "hallOfFameInducted": null,
+            "hasBeenImpactPlayer": false,
+            "hasBeenPlayerOfFinal": true,
+            "hasLeftSquad": false,
+            "height": 0,
+            "id": "f16d47a5-6527-4430-bde2-12d3e33ac113",
+            "isForward": false,
+            "isPlayerOfTheMatch": false,
+            "isPlayerOfTheMatchNominee": false,
+            "isReplacement": true,
+            "lastMatch": {
+              "gmtOffset": 2.0,
+              "label": "2026-12-06",
+              "millis": 1796555640000
+            },
+            "maiden": null,
+            "name": {
+              "display": "Akuila Dranivotua",
+              "first": {
+                "known": "Akuila",
+                "official": "Akuila"
+              },
+              "initials": "A",
+              "last": {
+                "known": "Dranivotua",
+                "official": "Dranivotua"
+              }
+            },
+            "nickname": null,
+            "pob": null,
+            "role": "Player",
+            "weight": 0
+          },
+          "position": "Rep",
+          "positionLabel": "Replacement",
+          "stats": {
+            "Points": 5.0,
+            "Tries": 1.0
+          }
+        },
+        {
+          "number": "15",
+          "player": {
+            "altId": "f6d5c861-80a3-41de-ba39-669fdf5345d4",
+            "caps": 0,
+            "country": "Fiji",
+            "dob": {
+              "gmtOffset": 0.0,
+              "label": "1999-02-19",
+              "millis": 919382400000
+            },
+            "dod": null,
+            "firstMatch": {
+              "gmtOffset": 8.0,
+              "label": "2026-01-31",
+              "millis": 1769846280000
+            },
+            "gender": "M",
+            "hallOfFameInducted": null,
+            "hasBeenImpactPlayer": false,
+            "hasBeenPlayerOfFinal": true,
+            "hasLeftSquad": false,
+            "height": 0,
+            "id": "f6d5c861-80a3-41de-ba39-669fdf5345d4",
+            "isForward": false,
+            "isPlayerOfTheMatch": false,
+            "isPlayerOfTheMatchNominee": false,
+            "isReplacement": true,
+            "lastMatch": {
+              "gmtOffset": 2.0,
+              "label": "2026-12-06",
+              "millis": 1796555640000
+            },
+            "maiden": null,
+            "name": {
+              "display": "Douglas Daveta",
+              "first": {
+                "known": "Douglas",
+                "official": "Douglas John"
+              },
+              "initials": "DJ",
+              "last": {
+                "known": "Daveta",
+                "official": "Daveta"
+              }
+            },
+            "nickname": null,
+            "pob": null,
+            "role": "Player",
+            "weight": 0
+          },
+          "position": "Rep",
+          "positionLabel": "Replacement",
+          "stats": {
+            "Conversions": 1.0,
+            "Points": 7.0,
+            "Tries": 1.0
+          }
+        },
+        {
+          "number": "1",
+          "player": {
+            "altId": "1bfa63f2-7a92-4ad4-a1bc-633833a0da83",
+            "caps": 0,
+            "country": "Fiji",
+            "dob": {
+              "gmtOffset": 0.0,
+              "label": "1997-08-09",
+              "millis": 871084800000
+            },
+            "dod": null,
+            "firstMatch": {
+              "gmtOffset": 4.0,
+              "label": "2024-11-30",
+              "millis": 1732946760000
+            },
+            "gender": "M",
+            "hallOfFameInducted": null,
+            "hasBeenImpactPlayer": false,
+            "hasBeenPlayerOfFinal": true,
+            "hasLeftSquad": false,
+            "height": 0,
+            "id": "1bfa63f2-7a92-4ad4-a1bc-633833a0da83",
+            "isForward": true,
+            "isPlayerOfTheMatch": false,
+            "isPlayerOfTheMatchNominee": false,
+            "isReplacement": false,
+            "lastMatch": {
+              "gmtOffset": 2.0,
+              "label": "2026-12-06",
+              "millis": 1796566320000
+            },
+            "maiden": null,
+            "name": {
+              "display": "Kavekini Tanivanuakula",
+              "first": {
+                "known": "Kavekini",
+                "official": "Kavekini"
+              },
+              "initials": "K",
+              "last": {
+                "known": "Tanivanuakula",
+                "official": "Tanivanuakula"
+              }
+            },
+            "nickname": null,
+            "pob": null,
+            "role": "Player",
+            "weight": 0
+          },
+          "position": "For",
+          "positionLabel": "Forward",
+          "stats": {}
+        },
+        {
+          "number": "24",
+          "player": {
+            "altId": "eaa87e9b-eab1-46b8-bbb9-b61ee5a0bceb",
+            "caps": 0,
+            "country": "Fiji",
+            "dob": {
+              "gmtOffset": 0.0,
+              "label": "1998-03-07",
+              "millis": 889228800000
+            },
+            "dod": null,
+            "firstMatch": {
+              "gmtOffset": 4.0,
+              "label": "2026-11-28",
+              "millis": 1795854960000
+            },
+            "gender": "M",
+            "hallOfFameInducted": null,
+            "hasBeenImpactPlayer": false,
+            "hasBeenPlayerOfFinal": true,
+            "hasLeftSquad": false,
+            "height": 0,
+            "id": "eaa87e9b-eab1-46b8-bbb9-b61ee5a0bceb",
+            "isForward": false,
+            "isPlayerOfTheMatch": false,
+            "isPlayerOfTheMatchNominee": false,
+            "isReplacement": true,
+            "lastMatch": {
+              "gmtOffset": 2.0,
+              "label": "2026-12-06",
+              "millis": 1796566320000
+            },
+            "maiden": null,
+            "name": {
+              "display": "Saimone Qeleca",
+              "first": {
+                "known": "Saimone",
+                "official": "Saimone"
+              },
+              "initials": "S",
+              "last": {
+                "known": "Qeleca",
+                "official": "Qeleca"
+              }
+            },
+            "nickname": null,
+            "pob": null,
+            "role": "Player",
+            "weight": 0
+          },
+          "position": "Rep",
+          "positionLabel": "Replacement",
+          "stats": {}
+        },
+        {
+          "number": "10",
+          "player": {
+            "altId": "b1ce26cb-73a8-4997-9ab9-853c043ad81d",
+            "caps": 0,
+            "country": "Fiji",
+            "dob": {
+              "gmtOffset": 0.0,
+              "label": "1993-02-23",
+              "millis": 730425600000
+            },
+            "dod": null,
+            "firstMatch": {
+              "gmtOffset": 4.0,
+              "label": "2021-11-26",
+              "millis": 1637911320000
+            },
+            "gender": "M",
+            "hallOfFameInducted": null,
+            "hasBeenImpactPlayer": false,
+            "hasBeenPlayerOfFinal": true,
+            "hasLeftSquad": false,
+            "height": 192,
+            "id": "72727",
+            "isForward": false,
+            "isPlayerOfTheMatch": false,
+            "isPlayerOfTheMatchNominee": false,
+            "isReplacement": false,
+            "lastMatch": {
+              "gmtOffset": 2.0,
+              "label": "2026-12-06",
+              "millis": 1796566320000
+            },
+            "maiden": null,
+            "name": {
+              "display": "Iowane Teba",
+              "first": {
+                "known": "Iowane",
+                "official": "Iowane"
+              },
+              "initials": "I",
+              "last": {
+                "known": "Teba",
+                "official": "Teba"
+              }
+            },
+            "nickname": null,
+            "pob": "Labasa, Fiji",
+            "role": "Player",
+            "weight": 79
+          },
+          "position": "Bck",
+          "positionLabel": "Back",
+          "stats": {
+            "MissedConversions": 1.0
+          }
+        },
+        {
+          "number": "22",
+          "player": {
+            "altId": "e3442723-7f9e-4b01-b7e9-10fd7177e301",
+            "caps": 0,
+            "country": "Fiji",
+            "dob": {
+              "gmtOffset": 0.0,
+              "label": "2001-07-01",
+              "millis": 993945600000
+            },
+            "dod": null,
+            "firstMatch": {
+              "gmtOffset": 4.0,
+              "label": "2026-11-28",
+              "millis": 1795864620000
+            },
+            "gender": "M",
+            "hallOfFameInducted": null,
+            "hasBeenImpactPlayer": false,
+            "hasBeenPlayerOfFinal": true,
+            "hasLeftSquad": false,
+            "height": 0,
+            "id": "e3442723-7f9e-4b01-b7e9-10fd7177e301",
+            "isForward": false,
+            "isPlayerOfTheMatch": false,
+            "isPlayerOfTheMatchNominee": false,
+            "isReplacement": true,
+            "lastMatch": {
+              "gmtOffset": 2.0,
+              "label": "2026-12-06",
+              "millis": 1796566320000
+            },
+            "maiden": null,
+            "name": {
+              "display": "Sanaila Daliga",
+              "first": {
+                "known": "Sanaila",
+                "official": "Sanaila"
+              },
+              "initials": "S",
+              "last": {
+                "known": "Daliga",
+                "official": "Daliga"
+              }
+            },
+            "nickname": null,
+            "pob": null,
+            "role": "Player",
+            "weight": 0
+          },
+          "position": "Rep",
+          "positionLabel": "Replacement",
+          "stats": {
+            "Conversions": 1.0,
+            "Points": 2.0
+          }
+        },
+        {
+          "number": "12",
+          "player": {
+            "altId": "408fb22d-6133-484e-9562-42ca72655425",
+            "caps": 0,
+            "country": "Fiji",
+            "dob": {
+              "gmtOffset": 0.0,
+              "label": "1996-05-23",
+              "millis": 832809600000
+            },
+            "dod": null,
+            "firstMatch": {
+              "gmtOffset": 8.0,
+              "label": "2022-04-09",
+              "millis": 1649470920000
+            },
+            "gender": "M",
+            "hallOfFameInducted": null,
+            "hasBeenImpactPlayer": true,
+            "hasBeenPlayerOfFinal": true,
+            "hasLeftSquad": false,
+            "height": 185,
+            "id": "73411",
+            "isForward": false,
+            "isPlayerOfTheMatch": false,
+            "isPlayerOfTheMatchNominee": false,
+            "isReplacement": false,
+            "lastMatch": {
+              "gmtOffset": 2.0,
+              "label": "2026-12-06",
+              "millis": 1796555640000
+            },
+            "maiden": null,
+            "name": {
+              "display": "Viwa Naduvalo",
+              "first": {
+                "known": "Viwa",
+                "official": "Vuiviawa"
+              },
+              "initials": "V",
+              "last": {
+                "known": "Naduvalo",
+                "official": "Naduvalo"
+              }
+            },
+            "nickname": null,
+            "pob": null,
+            "role": "Player",
+            "weight": 80
+          },
+          "position": "Bck",
+          "positionLabel": "Back",
+          "stats": {}
+        },
+        {
+          "number": "55",
+          "player": {
+            "altId": "d1db8888-fae8-4781-9d71-e98a0b0fdb23",
+            "caps": 0,
+            "country": "Fiji",
+            "dob": {
+              "gmtOffset": 0.0,
+              "label": "1999-07-05",
+              "millis": 931132800000
+            },
+            "dod": null,
+            "firstMatch": {
+              "gmtOffset": 4.0,
+              "label": "2024-11-30",
+              "millis": 1732946760000
+            },
+            "gender": "M",
+            "hallOfFameInducted": null,
+            "hasBeenImpactPlayer": true,
+            "hasBeenPlayerOfFinal": true,
+            "hasLeftSquad": false,
+            "height": 0,
+            "id": "d1db8888-fae8-4781-9d71-e98a0b0fdb23",
+            "isForward": false,
+            "isPlayerOfTheMatch": false,
+            "isPlayerOfTheMatchNominee": false,
+            "isReplacement": false,
+            "lastMatch": {
+              "gmtOffset": 2.0,
+              "label": "2026-12-06",
+              "millis": 1796555640000
+            },
+            "maiden": null,
+            "name": {
+              "display": "George Bose",
+              "first": {
+                "known": "George",
+                "official": "George"
+              },
+              "initials": "G",
+              "last": {
+                "known": "Bose",
+                "official": "Bose"
+              }
+            },
+            "nickname": null,
+            "pob": null,
+            "role": "Player",
+            "weight": 0
+          },
+          "position": "Bck",
+          "positionLabel": "Back",
+          "stats": {
+            "Points": 5.0,
+            "Tries": 1.0
+          }
+        },
+        {
+          "number": "7",
+          "player": {
+            "altId": "68c5b8b4-f5e0-40a7-b8ee-f072e7f0c12e",
+            "caps": 0,
+            "country": "Fiji",
+            "dob": {
+              "gmtOffset": 0.0,
+              "label": "1994-06-19",
+              "millis": 771984000000
+            },
+            "dod": null,
+            "firstMatch": {
+              "gmtOffset": 4.0,
+              "label": "2021-11-26",
+              "millis": 1637911320000
+            },
+            "gender": "M",
+            "hallOfFameInducted": null,
+            "hasBeenImpactPlayer": false,
+            "hasBeenPlayerOfFinal": true,
+            "hasLeftSquad": false,
+            "height": 170,
+            "id": "72728",
+            "isForward": false,
+            "isPlayerOfTheMatch": false,
+            "isPlayerOfTheMatchNominee": false,
+            "isReplacement": false,
+            "lastMatch": {
+              "gmtOffset": 2.0,
+              "label": "2026-12-06",
+              "millis": 1796555640000
+            },
+            "maiden": null,
+            "name": {
+              "display": "Filipe Sauturaga",
+              "first": {
+                "known": "Filipe",
+                "official": "Ratu Filipe"
+              },
+              "initials": "RF",
+              "last": {
+                "known": "Sauturaga",
+                "official": "Sauturaga"
+              }
+            },
+            "nickname": null,
+            "pob": null,
+            "role": "Player",
+            "weight": 80
+          },
+          "position": "Bck",
+          "positionLabel": "Back",
+          "stats": {}
+        },
+        {
+          "number": "98",
+          "player": {
+            "altId": "c7b8eac7-13cc-4f0a-9608-5d18b2a4f6e2",
+            "caps": 0,
+            "country": "Fiji",
+            "dob": {
+              "gmtOffset": 0.0,
+              "label": "2006-03-29",
+              "millis": 1143590400000
+            },
+            "dod": null,
+            "firstMatch": {
+              "gmtOffset": 4.0,
+              "label": "2026-11-28",
+              "millis": 1795864620000
+            },
+            "gender": "M",
+            "hallOfFameInducted": null,
+            "hasBeenImpactPlayer": false,
+            "hasBeenPlayerOfFinal": true,
+            "hasLeftSquad": false,
+            "height": 0,
+            "id": "c7b8eac7-13cc-4f0a-9608-5d18b2a4f6e2",
+            "isForward": false,
+            "isPlayerOfTheMatch": false,
+            "isPlayerOfTheMatchNominee": false,
+            "isReplacement": true,
+            "lastMatch": {
+              "gmtOffset": 2.0,
+              "label": "2026-12-06",
+              "millis": 1796566320000
+            },
+            "maiden": null,
+            "name": {
+              "display": "Vilimone Raiqiso",
+              "first": {
+                "known": "Vilimone",
+                "official": "Vilimone Ilikimi Steve"
+              },
+              "initials": "VIS",
+              "last": {
+                "known": "Raiqiso",
+                "official": "Raiqiso"
+              }
+            },
+            "nickname": null,
+            "pob": null,
+            "role": "Player",
+            "weight": 0
+          },
+          "position": "NPR",
+          "positionLabel": "Non-Playing Reserve",
+          "stats": {}
+        },
+        {
+          "number": "5",
+          "player": {
+            "altId": "b4f19123-9271-4587-b1d3-7202e0600848",
+            "caps": 0,
+            "country": "Fiji",
+            "dob": {
+              "gmtOffset": 0.0,
+              "label": "1998-05-29",
+              "millis": 896400000000
+            },
+            "dod": null,
+            "firstMatch": {
+              "gmtOffset": 3.0,
+              "label": "2018-08-28",
+              "millis": 1535457600000
+            },
+            "gender": "M",
+            "hallOfFameInducted": null,
+            "hasBeenImpactPlayer": false,
+            "hasBeenPlayerOfFinal": true,
+            "hasLeftSquad": false,
+            "height": 180,
+            "id": "60639",
+            "isForward": true,
+            "isPlayerOfTheMatch": false,
+            "isPlayerOfTheMatchNominee": false,
+            "isReplacement": false,
+            "lastMatch": {
+              "gmtOffset": 2.0,
+              "label": "2026-12-06",
+              "millis": 1796555640000
+            },
+            "maiden": null,
+            "name": {
+              "display": "Tira Wilagi",
+              "first": {
+                "known": "Tira",
+                "official": "Tira Wilagi Ratu Sakiusa"
+              },
+              "initials": "TWRS",
+              "last": {
+                "known": "Wilagi",
+                "official": "Patterson"
+              }
+            },
+            "nickname": null,
+            "pob": null,
+            "role": "Player",
+            "weight": 84
+          },
+          "position": "For",
+          "positionLabel": "Forward",
+          "stats": {}
+        }
+      ],
+      "stats": {
+        "Conversions": 2.0,
+        "MissedConversions": 1.0,
+        "Points": 19.0,
+        "Tries": 3.0
+      }
+    },
+    {
+      "playerStats": [
+        {
+          "number": "76",
+          "player": {
+            "altId": "756802fa-cb80-4c49-8fbe-1cfeaf8d3b7c",
+            "caps": 0,
+            "country": "France",
+            "dob": {
+              "gmtOffset": 0.0,
+              "label": "2003-03-10",
+              "millis": 1047254400000
+            },
+            "dod": null,
+            "firstMatch": {
+              "gmtOffset": 4.0,
+              "label": "2024-11-30",
+              "millis": 1732949400000
+            },
+            "gender": "M",
+            "hallOfFameInducted": null,
+            "hasBeenImpactPlayer": false,
+            "hasBeenPlayerOfFinal": true,
+            "hasLeftSquad": false,
+            "height": 0,
+            "id": "756802fa-cb80-4c49-8fbe-1cfeaf8d3b7c",
+            "isForward": true,
+            "isPlayerOfTheMatch": false,
+            "isPlayerOfTheMatchNominee": false,
+            "isReplacement": false,
+            "lastMatch": {
+              "gmtOffset": 2.0,
+              "label": "2026-12-06",
+              "millis": 1796566320000
+            },
+            "maiden": null,
+            "name": {
+              "display": "Liam Delamare",
+              "first": {
+                "known": "Liam",
+                "official": "Liam Serge Mathieu"
+              },
+              "initials": "LSM",
+              "last": {
+                "known": "Delamare",
+                "official": "Delamare"
+              }
+            },
+            "nickname": null,
+            "pob": null,
+            "role": "Player",
+            "weight": 0
+          },
+          "position": "For",
+          "positionLabel": "Forward",
+          "stats": {
+            "Points": 5.0,
+            "Tries": 1.0
+          }
+        },
+        {
+          "number": "32",
+          "player": {
+            "altId": "98a01bda-fadd-47a1-9e05-e246c890120a",
+            "caps": 0,
+            "country": "France",
+            "dob": {
+              "gmtOffset": 0.0,
+              "label": "2006-02-12",
+              "millis": 1139702400000
+            },
+            "dod": null,
+            "firstMatch": {
+              "gmtOffset": 2.0,
+              "label": "2026-01-10",
+              "millis": 1768058100000
+            },
+            "gender": "M",
+            "hallOfFameInducted": null,
+            "hasBeenImpactPlayer": false,
+            "hasBeenPlayerOfFinal": false,
+            "hasLeftSquad": false,
+            "height": 0,
+            "id": "98a01bda-fadd-47a1-9e05-e246c890120a",
+            "isForward": false,
+            "isPlayerOfTheMatch": false,
+            "isPlayerOfTheMatchNominee": false,
+            "isReplacement": true,
+            "lastMatch": {
+              "gmtOffset": 2.0,
+              "label": "2026-12-06",
+              "millis": 1796566320000
+            },
+            "maiden": null,
+            "name": {
+              "display": "Charly Mignot",
+              "first": {
+                "known": "Charly",
+                "official": "Charly"
+              },
+              "initials": "C",
+              "last": {
+                "known": "Mignot",
+                "official": "Mignot"
+              }
+            },
+            "nickname": null,
+            "pob": null,
+            "role": "Player",
+            "weight": 0
+          },
+          "position": "NPR",
+          "positionLabel": "Non-Playing Reserve",
+          "stats": {}
+        },
+        {
+          "number": "8",
+          "player": {
+            "altId": "37e65cce-f373-4047-8a14-afb2fa0fd6c3",
+            "caps": 0,
+            "country": "France",
+            "dob": {
+              "gmtOffset": 0.0,
+              "label": "1999-05-22",
+              "millis": 927331200000
+            },
+            "dod": null,
+            "firstMatch": {
+              "gmtOffset": -8.0,
+              "label": "2019-03-01",
+              "millis": 1551497340000
+            },
+            "gender": "M",
+            "hallOfFameInducted": null,
+            "hasBeenImpactPlayer": false,
+            "hasBeenPlayerOfFinal": true,
+            "hasLeftSquad": false,
+            "height": 198,
+            "id": "65951",
+            "isForward": true,
+            "isPlayerOfTheMatch": false,
+            "isPlayerOfTheMatchNominee": false,
+            "isReplacement": false,
+            "lastMatch": {
+              "gmtOffset": 2.0,
+              "label": "2026-12-05",
+              "millis": 1796491920000
+            },
+            "maiden": null,
+            "name": {
+              "display": "Antoine Zeghdar",
+              "first": {
+                "known": "Antoine",
+                "official": "Antoine"
+              },
+              "initials": "A",
+              "last": {
+                "known": "Zeghdar",
+                "official": "Zeghdar"
+              }
+            },
+            "nickname": null,
+            "pob": "Monaco, Monaco",
+            "role": "Player",
+            "weight": 100
+          },
+          "position": "For",
+          "positionLabel": "Forward",
+          "stats": {}
+        },
+        {
+          "number": "6",
+          "player": {
+            "altId": "1269e860-a4e9-419d-8f09-eb2ac87c57a6",
+            "caps": 0,
+            "country": "France",
+            "dob": {
+              "gmtOffset": 0.0,
+              "label": "1994-04-20",
+              "millis": 766800000000
+            },
+            "dod": null,
+            "firstMatch": {
+              "gmtOffset": 4.0,
+              "label": "2017-12-01",
+              "millis": 1512112440000
+            },
+            "gender": "M",
+            "hallOfFameInducted": null,
+            "hasBeenImpactPlayer": false,
+            "hasBeenPlayerOfFinal": true,
+            "hasLeftSquad": false,
+            "height": 186,
+            "id": "50369",
+            "isForward": false,
+            "isPlayerOfTheMatch": false,
+            "isPlayerOfTheMatchNominee": false,
+            "isReplacement": false,
+            "lastMatch": {
+              "gmtOffset": 2.0,
+              "label": "2026-12-06",
+              "millis": 1796566320000
+            },
+            "maiden": null,
+            "name": {
+              "display": "Paulin Riva",
+              "first": {
+                "known": "Paulin",
+                "official": "Paulin"
+              },
+              "initials": "P",
+              "last": {
+                "known": "Riva",
+                "official": "Riva"
+              }
+            },
+            "nickname": null,
+            "pob": null,
+            "role": "Player",
+            "weight": 92
+          },
+          "position": "Bck",
+          "positionLabel": "Back",
+          "stats": {
+            "MissedConversions": 1.0
+          }
+        },
+        {
+          "number": "93",
+          "player": {
+            "altId": "a3c7b624-9837-4119-bbde-e98d0d0c62ca",
+            "caps": 0,
+            "country": "France",
+            "dob": {
+              "gmtOffset": 0.0,
+              "label": "2003-09-30",
+              "millis": 1064880000000
+            },
+            "dod": null,
+            "firstMatch": {
+              "gmtOffset": 2.0,
+              "label": "2025-06-07",
+              "millis": 1749323100000
+            },
+            "gender": "M",
+            "hallOfFameInducted": null,
+            "hasBeenImpactPlayer": false,
+            "hasBeenPlayerOfFinal": false,
+            "hasLeftSquad": false,
+            "height": 0,
+            "id": "a3c7b624-9837-4119-bbde-e98d0d0c62ca",
+            "isForward": false,
+            "isPlayerOfTheMatch": false,
+            "isPlayerOfTheMatchNominee": false,
+            "isReplacement": true,
+            "lastMatch": {
+              "gmtOffset": 2.0,
+              "label": "2026-12-06",
+              "millis": 1796566320000
+            },
+            "maiden": null,
+            "name": {
+              "display": "Soumaila Camara",
+              "first": {
+                "known": "Soumaila",
+                "official": "Soumaila"
+              },
+              "initials": "S",
+              "last": {
+                "known": "Camara",
+                "official": "Camara"
+              }
+            },
+            "nickname": null,
+            "pob": null,
+            "role": "Player",
+            "weight": 0
+          },
+          "position": "Rep",
+          "positionLabel": "Replacement",
+          "stats": {}
+        },
+        {
+          "number": "17",
+          "player": {
+            "altId": "83c0e804-6c24-44e4-aded-067a594ef663",
+            "caps": 0,
+            "country": "France",
+            "dob": {
+              "gmtOffset": 0.0,
+              "label": "2004-12-27",
+              "millis": 1104105600000
+            },
+            "dod": null,
+            "firstMatch": {
+              "gmtOffset": 1.0,
+              "label": "2024-02-03",
+              "millis": 1706991000000
+            },
+            "gender": "M",
+            "hallOfFameInducted": null,
+            "hasBeenImpactPlayer": false,
+            "hasBeenPlayerOfFinal": true,
+            "hasLeftSquad": false,
+            "height": 0,
+            "id": "83c0e804-6c24-44e4-aded-067a594ef663",
+            "isForward": false,
+            "isPlayerOfTheMatch": false,
+            "isPlayerOfTheMatchNominee": false,
+            "isReplacement": false,
+            "lastMatch": {
+              "gmtOffset": 2.0,
+              "label": "2026-12-06",
+              "millis": 1796566320000
+            },
+            "maiden": null,
+            "name": {
+              "display": "Hoani Bosmorin",
+              "first": {
+                "known": "Hoani",
+                "official": "Hoani"
+              },
+              "initials": "H",
+              "last": {
+                "known": "Bosmorin",
+                "official": "Bosmorin"
+              }
+            },
+            "nickname": null,
+            "pob": "La Rochelle, France",
+            "role": "Player",
+            "weight": 0
+          },
+          "position": "Bck",
+          "positionLabel": "Back",
+          "stats": {
+            "Points": 10.0,
+            "Tries": 2.0
+          }
+        },
+        {
+          "number": "75",
+          "player": {
+            "altId": "d1c6c8bb-caaa-430d-87df-c97364c5cd68",
+            "caps": 0,
+            "country": "France",
+            "dob": {
+              "gmtOffset": 0.0,
+              "label": "2001-05-04",
+              "millis": 988934400000
+            },
+            "dod": null,
+            "firstMatch": {
+              "gmtOffset": 4.0,
+              "label": "2024-11-30",
+              "millis": 1732949400000
+            },
+            "gender": "M",
+            "hallOfFameInducted": null,
+            "hasBeenImpactPlayer": false,
+            "hasBeenPlayerOfFinal": true,
+            "hasLeftSquad": false,
+            "height": 0,
+            "id": "d1c6c8bb-caaa-430d-87df-c97364c5cd68",
+            "isForward": false,
+            "isPlayerOfTheMatch": false,
+            "isPlayerOfTheMatchNominee": false,
+            "isReplacement": true,
+            "lastMatch": {
+              "gmtOffset": 2.0,
+              "label": "2026-12-06",
+              "millis": 1796554320000
+            },
+            "maiden": null,
+            "name": {
+              "display": "Ali Dabo",
+              "first": {
+                "known": "Ali",
+                "official": "Ali"
+              },
+              "initials": "A",
+              "last": {
+                "known": "Dabo",
+                "official": "Dabo"
+              }
+            },
+            "nickname": null,
+            "pob": null,
+            "role": "Player",
+            "weight": 0
+          },
+          "position": "Rep",
+          "positionLabel": "Replacement",
+          "stats": {}
+        },
+        {
+          "number": "5",
+          "player": {
+            "altId": "204c6c56-76b1-4170-8b2b-38cbba1abcb9",
+            "caps": 0,
+            "country": "France",
+            "dob": {
+              "gmtOffset": 0.0,
+              "label": "1994-08-01",
+              "millis": 775699200000
+            },
+            "dod": null,
+            "firstMatch": {
+              "gmtOffset": 0.0,
+              "label": "2013-02-02",
+              "millis": 1359825360000
+            },
+            "gender": "M",
+            "hallOfFameInducted": null,
+            "hasBeenImpactPlayer": false,
+            "hasBeenPlayerOfFinal": true,
+            "hasLeftSquad": false,
+            "height": 174,
+            "id": "48789",
+            "isForward": false,
+            "isPlayerOfTheMatch": false,
+            "isPlayerOfTheMatchNominee": false,
+            "isReplacement": false,
+            "lastMatch": {
+              "gmtOffset": 2.0,
+              "label": "2026-12-06",
+              "millis": 1796566320000
+            },
+            "maiden": null,
+            "name": {
+              "display": "Stephen Parez Edo Martin ",
+              "first": {
+                "known": "Stephen",
+                "official": "Stephen"
+              },
+              "initials": "S",
+              "last": {
+                "known": "Parez Edo Martin",
+                "official": "Parez Edo Martin"
+              }
+            },
+            "nickname": null,
+            "pob": null,
+            "role": "Player",
+            "weight": 79
+          },
+          "position": "Bck",
+          "positionLabel": "Back",
+          "stats": {
+            "Conversions": 3.0,
+            "Points": 11.0,
+            "Tries": 1.0
+          }
+        },
+        {
+          "number": "48",
+          "player": {
+            "altId": "a085ec49-a160-4716-abab-1dbfd73e472c",
+            "caps": 0,
+            "country": "France",
+            "dob": {
+              "gmtOffset": 0.0,
+              "label": "2003-10-25",
+              "millis": 1067040000000
+            },
+            "dod": null,
+            "firstMatch": {
+              "gmtOffset": 4.0,
+              "label": "2024-11-30",
+              "millis": 1732949400000
+            },
+            "gender": "M",
+            "hallOfFameInducted": null,
+            "hasBeenImpactPlayer": false,
+            "hasBeenPlayerOfFinal": true,
+            "hasLeftSquad": false,
+            "height": 0,
+            "id": "a085ec49-a160-4716-abab-1dbfd73e472c",
+            "isForward": false,
+            "isPlayerOfTheMatch": false,
+            "isPlayerOfTheMatchNominee": false,
+            "isReplacement": true,
+            "lastMatch": {
+              "gmtOffset": 2.0,
+              "label": "2026-12-06",
+              "millis": 1796566320000
+            },
+            "maiden": null,
+            "name": {
+              "display": "Enahemo Artaud",
+              "first": {
+                "known": "Enahemo",
+                "official": "Enahemo Yannick"
+              },
+              "initials": "EY",
+              "last": {
+                "known": "Artaud",
+                "official": "Artaud"
+              }
+            },
+            "nickname": null,
+            "pob": null,
+            "role": "Player",
+            "weight": 0
+          },
+          "position": "Rep",
+          "positionLabel": "Replacement",
+          "stats": {}
+        },
+        {
+          "number": "58",
+          "player": {
+            "altId": "75c9e54a-1b92-4ed2-ba57-4953e8e13373",
+            "caps": 0,
+            "country": "France",
+            "dob": {
+              "gmtOffset": 0.0,
+              "label": "2004-03-18",
+              "millis": 1079568000000
+            },
+            "dod": null,
+            "firstMatch": {
+              "gmtOffset": 1.0,
+              "label": "2024-09-06",
+              "millis": 1725647400000
+            },
+            "gender": "M",
+            "hallOfFameInducted": null,
+            "hasBeenImpactPlayer": false,
+            "hasBeenPlayerOfFinal": false,
+            "hasLeftSquad": false,
+            "height": 0,
+            "id": "75c9e54a-1b92-4ed2-ba57-4953e8e13373",
+            "isForward": false,
+            "isPlayerOfTheMatch": false,
+            "isPlayerOfTheMatchNominee": false,
+            "isReplacement": true,
+            "lastMatch": {
+              "gmtOffset": 2.0,
+              "label": "2026-12-05",
+              "millis": 1796491920000
+            },
+            "maiden": null,
+            "name": {
+              "display": "Diego Miranda",
+              "first": {
+                "known": "Diego",
+                "official": "Diego Alejandro"
+              },
+              "initials": "DA",
+              "last": {
+                "known": "Miranda",
+                "official": "Miranda"
+              }
+            },
+            "nickname": null,
+            "pob": null,
+            "role": "Player",
+            "weight": 0
+          },
+          "position": "Rep",
+          "positionLabel": "Replacement",
+          "stats": {}
+        },
+        {
+          "number": "21",
+          "player": {
+            "altId": "32e509f0-2d12-4c1c-9412-71f3d7c0d04f",
+            "caps": 0,
+            "country": "France",
+            "dob": {
+              "gmtOffset": 0.0,
+              "label": "2003-05-19",
+              "millis": 1053302400000
+            },
+            "dod": null,
+            "firstMatch": {
+              "gmtOffset": 1.0,
+              "label": "2023-02-03",
+              "millis": 1675452600000
+            },
+            "gender": "M",
+            "hallOfFameInducted": null,
+            "hasBeenImpactPlayer": false,
+            "hasBeenPlayerOfFinal": false,
+            "hasLeftSquad": false,
+            "height": 0,
+            "id": "75934",
+            "isForward": false,
+            "isPlayerOfTheMatch": false,
+            "isPlayerOfTheMatchNominee": false,
+            "isReplacement": false,
+            "lastMatch": {
+              "gmtOffset": 2.0,
+              "label": "2026-12-06",
+              "millis": 1796566320000
+            },
+            "maiden": null,
+            "name": {
+              "display": "Arthur Mathiron",
+              "first": {
+                "known": "Arthur",
+                "official": "Arthur"
+              },
+              "initials": "A",
+              "last": {
+                "known": "Mathiron",
+                "official": "Mathiron"
+              }
+            },
+            "nickname": null,
+            "pob": null,
+            "role": "Player",
+            "weight": 0
+          },
+          "position": "Bck",
+          "positionLabel": "Back",
+          "stats": {}
+        },
+        {
+          "number": "99",
+          "player": {
+            "altId": "d20409e5-d0eb-4a1e-bdba-230818547ce2",
+            "caps": 0,
+            "country": "France",
+            "dob": {
+              "gmtOffset": 0.0,
+              "label": "2000-05-22",
+              "millis": 958953600000
+            },
+            "dod": null,
+            "firstMatch": {
+              "gmtOffset": 4.0,
+              "label": "2025-11-29",
+              "millis": 1764408720000
+            },
+            "gender": "M",
+            "hallOfFameInducted": null,
+            "hasBeenImpactPlayer": false,
+            "hasBeenPlayerOfFinal": true,
+            "hasLeftSquad": false,
+            "height": 0,
+            "id": "d20409e5-d0eb-4a1e-bdba-230818547ce2",
+            "isForward": false,
+            "isPlayerOfTheMatch": false,
+            "isPlayerOfTheMatchNominee": false,
+            "isReplacement": true,
+            "lastMatch": {
+              "gmtOffset": 2.0,
+              "label": "2026-12-06",
+              "millis": 1796566320000
+            },
+            "maiden": null,
+            "name": {
+              "display": "Luca Mignot",
+              "first": {
+                "known": "Luca",
+                "official": "Luca Alexandre"
+              },
+              "initials": "L",
+              "last": {
+                "known": "Mignot",
+                "official": "Mignot"
+              }
+            },
+            "nickname": null,
+            "pob": "Munich, Germany",
+            "role": "Player",
+            "weight": 0
+          },
+          "position": "Rep",
+          "positionLabel": "Replacement",
+          "stats": {
+            "YellowCards": 1.0
+          }
+        },
+        {
+          "number": "12",
+          "player": {
+            "altId": "b5ff99c8-077e-463e-913a-0e4ed5cedef4",
+            "caps": 0,
+            "country": "France",
+            "dob": {
+              "gmtOffset": 0.0,
+              "label": "1998-12-08",
+              "millis": 913075200000
+            },
+            "dod": null,
+            "firstMatch": {
+              "gmtOffset": -7.0,
+              "label": "2020-03-08",
+              "millis": 1583699880000
+            },
+            "gender": "M",
+            "hallOfFameInducted": null,
+            "hasBeenImpactPlayer": false,
+            "hasBeenPlayerOfFinal": true,
+            "hasLeftSquad": false,
+            "height": 194,
+            "id": "69411",
+            "isForward": true,
+            "isPlayerOfTheMatch": false,
+            "isPlayerOfTheMatchNominee": false,
+            "isReplacement": false,
+            "lastMatch": {
+              "gmtOffset": 2.0,
+              "label": "2026-12-06",
+              "millis": 1796566320000
+            },
+            "maiden": null,
+            "name": {
+              "display": "Jordan Sepho",
+              "first": {
+                "known": "Jordan",
+                "official": "Jordan Dom"
+              },
+              "initials": "JD",
+              "last": {
+                "known": "Sepho",
+                "official": "Sepho"
+              }
+            },
+            "nickname": null,
+            "pob": null,
+            "role": "Player",
+            "weight": 105
+          },
+          "position": "For",
+          "positionLabel": "Forward",
+          "stats": {}
+        }
+      ],
+      "stats": {
+        "Conversions": 3.0,
+        "MissedConversions": 1.0,
+        "Points": 26.0,
+        "Tries": 4.0,
+        "YellowCards": 1.0
+      }
+    }
+  ]
+}

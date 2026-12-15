@@ -1,0 +1,1755 @@
+{
+  "mascots": null,
+  "match": {
+    "attendance": null,
+    "competition": "Men's Sevens Series 2027",
+    "description": "Match 6",
+    "eventPhase": "Pool A",
+    "eventPhaseId": {
+      "subType": "A",
+      "type": "Pool"
+    },
+    "events": [
+      {
+        "abbr": "Dubai",
+        "altId": "92263486-d635-4cd8-866d-ac0563c9250e",
+        "end": {
+          "gmtOffset": 4.0,
+          "label": "2026-11-29",
+          "millis": 1795910400000
+        },
+        "eventStatus": {
+          "eventStatusID": 1,
+          "eventStatusName": "Scheduled"
+        },
+        "id": "92263486-d635-4cd8-866d-ac0563c9250e",
+        "impactPlayers": null,
+        "label": "Men's Sevens Series 2027",
+        "metadata": {},
+        "rankingsWeight": 0.0,
+        "seriesAltId": null,
+        "seriesId": null,
+        "sport": "mrs",
+        "start": {
+          "gmtOffset": 4.0,
+          "label": "2026-11-28",
+          "millis": 1795824000000
+        },
+        "teamPerformances": null,
+        "winningTeam": null
+      }
+    ],
+    "kc": null,
+    "matchAltId": "9a79d406-3396-4a31-840f-7a3f50f9526a",
+    "matchId": "9a79d406-3396-4a31-840f-7a3f50f9526a",
+    "outcome": "A",
+    "rankingsWeight": null,
+    "scores": [
+      33,
+      0
+    ],
+    "sport": "mrs",
+    "status": "C",
+    "teams": [
+      {
+        "abbreviation": "RSA",
+        "altId": "677a0ddd-e324-4626-bda8-b093529638f7",
+        "annotations": null,
+        "countryCode": null,
+        "id": "2420",
+        "metadata": {},
+        "name": "South Africa 7s"
+      },
+      {
+        "abbreviation": "AUS",
+        "altId": "42354b65-c030-4845-bbf6-c423878149c7",
+        "annotations": null,
+        "countryCode": null,
+        "id": "2409",
+        "metadata": {},
+        "name": "Australia 7s"
+      }
+    ],
+    "time": {
+      "gmtOffset": 4.0,
+      "label": "2026-11-28",
+      "millis": 1795863300000
+    },
+    "venue": {
+      "altId": "7615657a-9a1b-4904-a5f2-914db2453054",
+      "city": "Dubai",
+      "country": "United Arab Emirates",
+      "id": "892",
+      "name": "The Sevens Stadium"
+    },
+    "weather": {
+      "matchMaxTemperature": null,
+      "matchMinTemperature": null,
+      "matchPitchConditions": null,
+      "matchWeather": null,
+      "matchWindConditions": null
+    }
+  },
+  "motm": {
+    "motm": null,
+    "nominees": []
+  },
+  "officials": [
+    {
+      "official": {
+        "altId": "f7d99b86-7750-4717-a17c-94e97adb1394",
+        "caps": null,
+        "country": null,
+        "dob": null,
+        "dod": null,
+        "firstMatch": null,
+        "gender": "M",
+        "hallOfFameInducted": null,
+        "hasBeenImpactPlayer": false,
+        "hasBeenPlayerOfFinal": false,
+        "hasLeftSquad": null,
+        "height": 0,
+        "id": "71779",
+        "isForward": null,
+        "isPlayerOfTheMatch": null,
+        "isPlayerOfTheMatchNominee": null,
+        "isReplacement": null,
+        "lastMatch": null,
+        "maiden": null,
+        "name": {
+          "display": "Gonzalo de Achaval",
+          "first": {
+            "known": null,
+            "official": "Gonzalo"
+          },
+          "initials": "G",
+          "last": {
+            "known": null,
+            "official": "de Achaval"
+          }
+        },
+        "nickname": null,
+        "pob": null,
+        "role": null,
+        "weight": 0
+      },
+      "position": "Referee"
+    },
+    {
+      "official": {
+        "altId": "781d1f9f-ec0d-4592-be87-7f4c3a6ae445",
+        "caps": null,
+        "country": "Wales",
+        "dob": null,
+        "dod": null,
+        "firstMatch": null,
+        "gender": "M",
+        "hallOfFameInducted": null,
+        "hasBeenImpactPlayer": false,
+        "hasBeenPlayerOfFinal": false,
+        "hasLeftSquad": null,
+        "height": 0,
+        "id": "781d1f9f-ec0d-4592-be87-7f4c3a6ae445",
+        "isForward": null,
+        "isPlayerOfTheMatch": null,
+        "isPlayerOfTheMatchNominee": null,
+        "isReplacement": null,
+        "lastMatch": null,
+        "maiden": null,
+        "name": {
+          "display": "Ben Connor",
+          "first": {
+            "known": null,
+            "official": "Ben"
+          },
+          "initials": "B",
+          "last": {
+            "known": null,
+            "official": "Connor"
+          }
+        },
+        "nickname": null,
+        "pob": null,
+        "role": null,
+        "weight": 0
+      },
+      "position": "Assistant Referee 1"
+    },
+    {
+      "official": {
+        "altId": "644e908c-6dcb-4270-bc96-458c13808054",
+        "caps": null,
+        "country": null,
+        "dob": null,
+        "dod": null,
+        "firstMatch": null,
+        "gender": "M",
+        "hallOfFameInducted": null,
+        "hasBeenImpactPlayer": false,
+        "hasBeenPlayerOfFinal": false,
+        "hasLeftSquad": null,
+        "height": 0,
+        "id": "74929",
+        "isForward": null,
+        "isPlayerOfTheMatch": null,
+        "isPlayerOfTheMatchNominee": null,
+        "isReplacement": null,
+        "lastMatch": null,
+        "maiden": null,
+        "name": {
+          "display": "Morgan White",
+          "first": {
+            "known": null,
+            "official": "Morgan"
+          },
+          "initials": "M",
+          "last": {
+            "known": null,
+            "official": "White"
+          }
+        },
+        "nickname": null,
+        "pob": null,
+        "role": null,
+        "weight": 0
+      },
+      "position": "Assistant Referee 2"
+    }
+  ],
+  "teams": [
+    {
+      "disciplinary": {
+        "YC": [
+          {
+            "group": null,
+            "info": [],
+            "link": null,
+            "phase": "L1",
+            "playerAltId": "6ab456d1-a792-4de0-afd2-0434ae1581cb",
+            "playerId": "66741",
+            "points": null,
+            "position": {
+              "ex": null,
+              "ey": null,
+              "m": null,
+              "x": null,
+              "y": null
+            },
+            "teamIndex": 1,
+            "time": {
+              "label": "03:40",
+              "secs": 220
+            },
+            "timestamp": {
+              "gmtOffset": 0.0,
+              "label": "2026-11-28",
+              "millis": 1795863666546
+            },
+            "type": "Yellow",
+            "typeLabel": "Yellow Card"
+          }
+        ]
+      },
+      "scoring": {
+        "Con": [
+          {
+            "group": null,
+            "info": [],
+            "link": null,
+            "phase": "L1",
+            "playerAltId": "f3f91f8d-ea1c-49b1-9232-7cdc4c238073",
+            "playerId": "56625",
+            "points": null,
+            "position": {
+              "ex": null,
+              "ey": null,
+              "m": null,
+              "x": null,
+              "y": null
+            },
+            "teamIndex": 1,
+            "time": {
+              "label": "02:30",
+              "secs": 150
+            },
+            "timestamp": {
+              "gmtOffset": 0.0,
+              "label": "2026-11-28",
+              "millis": 1795863573766
+            },
+            "type": "C2",
+            "typeLabel": "Conversion"
+          },
+          {
+            "group": null,
+            "info": [],
+            "link": null,
+            "phase": "L1",
+            "playerAltId": "f3f91f8d-ea1c-49b1-9232-7cdc4c238073",
+            "playerId": "56625",
+            "points": null,
+            "position": {
+              "ex": null,
+              "ey": null,
+              "m": null,
+              "x": null,
+              "y": null
+            },
+            "teamIndex": 1,
+            "time": {
+              "label": "05:40",
+              "secs": 340
+            },
+            "timestamp": {
+              "gmtOffset": 0.0,
+              "label": "2026-11-28",
+              "millis": 1795863784200
+            },
+            "type": "C2",
+            "typeLabel": "Conversion"
+          },
+          {
+            "group": null,
+            "info": [],
+            "link": null,
+            "phase": "L1",
+            "playerAltId": "f3f91f8d-ea1c-49b1-9232-7cdc4c238073",
+            "playerId": "56625",
+            "points": null,
+            "position": {
+              "ex": null,
+              "ey": null,
+              "m": null,
+              "x": null,
+              "y": null
+            },
+            "teamIndex": 1,
+            "time": {
+              "label": "09:30",
+              "secs": 570
+            },
+            "timestamp": {
+              "gmtOffset": 0.0,
+              "label": "2026-11-28",
+              "millis": 1795863999163
+            },
+            "type": "C2",
+            "typeLabel": "Conversion"
+          },
+          {
+            "group": null,
+            "info": [],
+            "link": null,
+            "phase": "L2",
+            "playerAltId": "f3f91f8d-ea1c-49b1-9232-7cdc4c238073",
+            "playerId": "56625",
+            "points": null,
+            "position": {
+              "ex": null,
+              "ey": null,
+              "m": null,
+              "x": null,
+              "y": null
+            },
+            "teamIndex": 1,
+            "time": {
+              "label": "08:35",
+              "secs": 515
+            },
+            "timestamp": {
+              "gmtOffset": 0.0,
+              "label": "2026-11-28",
+              "millis": 1795864224093
+            },
+            "type": "C2",
+            "typeLabel": "Conversion"
+          }
+        ],
+        "Try": [
+          {
+            "group": null,
+            "info": [],
+            "link": null,
+            "phase": "L1",
+            "playerAltId": "e1143437-1241-4b52-8fbc-e0d7f265eca7",
+            "playerId": "60230",
+            "points": null,
+            "position": {
+              "ex": null,
+              "ey": null,
+              "m": null,
+              "x": null,
+              "y": null
+            },
+            "teamIndex": 1,
+            "time": {
+              "label": "00:50",
+              "secs": 50
+            },
+            "timestamp": {
+              "gmtOffset": 0.0,
+              "label": "2026-11-28",
+              "millis": 1795863471270
+            },
+            "type": "T5",
+            "typeLabel": "Try"
+          },
+          {
+            "group": null,
+            "info": [],
+            "link": null,
+            "phase": "L1",
+            "playerAltId": "7f22e9ab-0b42-4691-97cf-a9b9bdb7b98c",
+            "playerId": "7f22e9ab-0b42-4691-97cf-a9b9bdb7b98c",
+            "points": null,
+            "position": {
+              "ex": null,
+              "ey": null,
+              "m": null,
+              "x": null,
+              "y": null
+            },
+            "teamIndex": 1,
+            "time": {
+              "label": "02:05",
+              "secs": 125
+            },
+            "timestamp": {
+              "gmtOffset": 0.0,
+              "label": "2026-11-28",
+              "millis": 1795863547553
+            },
+            "type": "T5",
+            "typeLabel": "Try"
+          },
+          {
+            "group": null,
+            "info": [],
+            "link": null,
+            "phase": "L1",
+            "playerAltId": "9ac647ed-03af-44fb-91be-75c5b8b4c795",
+            "playerId": "68843",
+            "points": null,
+            "position": {
+              "ex": null,
+              "ey": null,
+              "m": null,
+              "x": null,
+              "y": null
+            },
+            "teamIndex": 1,
+            "time": {
+              "label": "05:10",
+              "secs": 310
+            },
+            "timestamp": {
+              "gmtOffset": 0.0,
+              "label": "2026-11-28",
+              "millis": 1795863743366
+            },
+            "type": "T5",
+            "typeLabel": "Try"
+          },
+          {
+            "group": null,
+            "info": [],
+            "link": null,
+            "phase": "L1",
+            "playerAltId": "6ab456d1-a792-4de0-afd2-0434ae1581cb",
+            "playerId": "66741",
+            "points": null,
+            "position": {
+              "ex": null,
+              "ey": null,
+              "m": null,
+              "x": null,
+              "y": null
+            },
+            "teamIndex": 1,
+            "time": {
+              "label": "08:40",
+              "secs": 520
+            },
+            "timestamp": {
+              "gmtOffset": 0.0,
+              "label": "2026-11-28",
+              "millis": 1795863953163
+            },
+            "type": "T5",
+            "typeLabel": "Try"
+          },
+          {
+            "group": null,
+            "info": [],
+            "link": null,
+            "phase": "L2",
+            "playerAltId": "9ac647ed-03af-44fb-91be-75c5b8b4c795",
+            "playerId": "68843",
+            "points": null,
+            "position": {
+              "ex": null,
+              "ey": null,
+              "m": null,
+              "x": null,
+              "y": null
+            },
+            "teamIndex": 1,
+            "time": {
+              "label": "08:20",
+              "secs": 500
+            },
+            "timestamp": {
+              "gmtOffset": 0.0,
+              "label": "2026-11-28",
+              "millis": 1795864193996
+            },
+            "type": "T5",
+            "typeLabel": "Try"
+          }
+        ]
+      },
+      "teamList": {
+        "captainAltIds": null,
+        "captainIds": [
+          "9e129e53-1183-4236-85ff-f662077b1ed1"
+        ],
+        "list": [
+          {
+            "number": "23",
+            "order": 30,
+            "player": {
+              "altId": "48ab799f-0b41-4db0-a679-80b02e16a910",
+              "caps": 0,
+              "country": "South Africa",
+              "dob": {
+                "gmtOffset": 0.0,
+                "label": "2005-06-23",
+                "millis": 1119484800000
+              },
+              "dod": null,
+              "firstMatch": null,
+              "gender": "M",
+              "hallOfFameInducted": null,
+              "hasBeenImpactPlayer": false,
+              "hasBeenPlayerOfFinal": true,
+              "hasLeftSquad": false,
+              "height": null,
+              "id": "48ab799f-0b41-4db0-a679-80b02e16a910",
+              "isForward": false,
+              "isPlayerOfTheMatch": false,
+              "isPlayerOfTheMatchNominee": false,
+              "isReplacement": true,
+              "lastMatch": null,
+              "maiden": null,
+              "name": {
+                "display": "JC Mars",
+                "first": {
+                  "known": "JC",
+                  "official": "Jean-Claude Gerhard"
+                },
+                "initials": "JM",
+                "last": {
+                  "known": "Mars",
+                  "official": "Mars"
+                }
+              },
+              "nickname": null,
+              "pob": null,
+              "role": "Player",
+              "weight": null
+            },
+            "position": "Rep",
+            "positionLabel": "Replacement"
+          },
+          {
+            "number": "16",
+            "order": 4,
+            "player": {
+              "altId": "6ab456d1-a792-4de0-afd2-0434ae1581cb",
+              "caps": 0,
+              "country": "South Africa",
+              "dob": {
+                "gmtOffset": 0.0,
+                "label": "1999-05-20",
+                "millis": 927158400000
+              },
+              "dod": null,
+              "firstMatch": null,
+              "gender": "M",
+              "hallOfFameInducted": null,
+              "hasBeenImpactPlayer": false,
+              "hasBeenPlayerOfFinal": true,
+              "hasLeftSquad": false,
+              "height": null,
+              "id": "66741",
+              "isForward": false,
+              "isPlayerOfTheMatch": false,
+              "isPlayerOfTheMatchNominee": false,
+              "isReplacement": false,
+              "lastMatch": null,
+              "maiden": null,
+              "name": {
+                "display": "Sebastiaan Jobb",
+                "first": {
+                  "known": "Sebastiaan",
+                  "official": "Sebastiaan Franco"
+                },
+                "initials": "S",
+                "last": {
+                  "known": "Jobb",
+                  "official": "Jobb"
+                }
+              },
+              "nickname": null,
+              "pob": null,
+              "role": "Player",
+              "weight": null
+            },
+            "position": "Bck",
+            "positionLabel": "Back"
+          },
+          {
+            "number": "6",
+            "order": 4,
+            "player": {
+              "altId": "7f22e9ab-0b42-4691-97cf-a9b9bdb7b98c",
+              "caps": 0,
+              "country": "South Africa",
+              "dob": {
+                "gmtOffset": 0.0,
+                "label": "2003-01-14",
+                "millis": 1042502400000
+              },
+              "dod": null,
+              "firstMatch": null,
+              "gender": "M",
+              "hallOfFameInducted": null,
+              "hasBeenImpactPlayer": false,
+              "hasBeenPlayerOfFinal": true,
+              "hasLeftSquad": false,
+              "height": 182,
+              "id": "7f22e9ab-0b42-4691-97cf-a9b9bdb7b98c",
+              "isForward": false,
+              "isPlayerOfTheMatch": false,
+              "isPlayerOfTheMatchNominee": false,
+              "isReplacement": false,
+              "lastMatch": null,
+              "maiden": null,
+              "name": {
+                "display": "Quewin Nortje",
+                "first": {
+                  "known": "Quewin",
+                  "official": "Quewin"
+                },
+                "initials": "Q",
+                "last": {
+                  "known": "Nortje",
+                  "official": "Nortje"
+                }
+              },
+              "nickname": null,
+              "pob": null,
+              "role": "Player",
+              "weight": 84
+            },
+            "position": "Bck",
+            "positionLabel": "Back"
+          },
+          {
+            "number": "2",
+            "order": 1,
+            "player": {
+              "altId": "df392905-ed56-41cc-88e8-4bb8caa38753",
+              "caps": 0,
+              "country": "South Africa",
+              "dob": {
+                "gmtOffset": 0.0,
+                "label": "1995-05-22",
+                "millis": 801100800000
+              },
+              "dod": null,
+              "firstMatch": null,
+              "gender": "M",
+              "hallOfFameInducted": null,
+              "hasBeenImpactPlayer": false,
+              "hasBeenPlayerOfFinal": true,
+              "hasLeftSquad": false,
+              "height": 189,
+              "id": "59395",
+              "isForward": true,
+              "isPlayerOfTheMatch": false,
+              "isPlayerOfTheMatchNominee": false,
+              "isReplacement": false,
+              "lastMatch": null,
+              "maiden": null,
+              "name": {
+                "display": "Ryan Oosthuizen",
+                "first": {
+                  "known": "Ryan",
+                  "official": "Ryan"
+                },
+                "initials": "R",
+                "last": {
+                  "known": "Oosthuizen",
+                  "official": "Oosthuizen"
+                }
+              },
+              "nickname": null,
+              "pob": null,
+              "role": "Player",
+              "weight": 92
+            },
+            "position": "For",
+            "positionLabel": "Forward"
+          },
+          {
+            "number": "10",
+            "order": 4,
+            "player": {
+              "altId": "f3f91f8d-ea1c-49b1-9232-7cdc4c238073",
+              "caps": 0,
+              "country": "South Africa",
+              "dob": {
+                "gmtOffset": 0.0,
+                "label": "1995-05-19",
+                "millis": 800841600000
+              },
+              "dod": null,
+              "firstMatch": null,
+              "gender": "M",
+              "hallOfFameInducted": null,
+              "hasBeenImpactPlayer": false,
+              "hasBeenPlayerOfFinal": true,
+              "hasLeftSquad": false,
+              "height": 168,
+              "id": "56625",
+              "isForward": false,
+              "isPlayerOfTheMatch": false,
+              "isPlayerOfTheMatchNominee": false,
+              "isReplacement": false,
+              "lastMatch": null,
+              "maiden": null,
+              "name": {
+                "display": "Dewald Human",
+                "first": {
+                  "known": "Dewald",
+                  "official": "Dewald Dawid"
+                },
+                "initials": "DD",
+                "last": {
+                  "known": "Human",
+                  "official": "Human"
+                }
+              },
+              "nickname": null,
+              "pob": null,
+              "role": "Player",
+              "weight": 70
+            },
+            "position": "Bck",
+            "positionLabel": "Back"
+          },
+          {
+            "number": "24",
+            "order": 31,
+            "player": {
+              "altId": "821e876f-e1a8-4e5b-a45d-ed19b716eaca",
+              "caps": 0,
+              "country": "South Africa",
+              "dob": {
+                "gmtOffset": 0.0,
+                "label": "1997-05-24",
+                "millis": 864432000000
+              },
+              "dod": null,
+              "firstMatch": null,
+              "gender": "M",
+              "hallOfFameInducted": null,
+              "hasBeenImpactPlayer": true,
+              "hasBeenPlayerOfFinal": true,
+              "hasLeftSquad": false,
+              "height": 182,
+              "id": "74165",
+              "isForward": false,
+              "isPlayerOfTheMatch": false,
+              "isPlayerOfTheMatchNominee": false,
+              "isReplacement": true,
+              "lastMatch": null,
+              "maiden": null,
+              "name": {
+                "display": "Tristan Leyds",
+                "first": {
+                  "known": "Tristan",
+                  "official": "Tristan"
+                },
+                "initials": "T",
+                "last": {
+                  "known": "Leyds",
+                  "official": "Leyds"
+                }
+              },
+              "nickname": null,
+              "pob": null,
+              "role": "Player",
+              "weight": 72
+            },
+            "position": "Inj",
+            "positionLabel": "Injured"
+          },
+          {
+            "number": "11",
+            "order": 30,
+            "player": {
+              "altId": "9e129e53-1183-4236-85ff-f662077b1ed1",
+              "caps": 0,
+              "country": "South Africa",
+              "dob": {
+                "gmtOffset": 0.0,
+                "label": "1992-12-07",
+                "millis": 723686400000
+              },
+              "dod": null,
+              "firstMatch": null,
+              "gender": "M",
+              "hallOfFameInducted": null,
+              "hasBeenImpactPlayer": false,
+              "hasBeenPlayerOfFinal": true,
+              "hasLeftSquad": false,
+              "height": 178,
+              "id": "57295",
+              "isForward": false,
+              "isPlayerOfTheMatch": false,
+              "isPlayerOfTheMatchNominee": false,
+              "isReplacement": true,
+              "lastMatch": null,
+              "maiden": null,
+              "name": {
+                "display": "Siviwe Soyizwapi",
+                "first": {
+                  "known": "Siviwe",
+                  "official": "Siviwe Sonwabile"
+                },
+                "initials": "SS",
+                "last": {
+                  "known": "Soyizwapi",
+                  "official": "Soyizwapi"
+                }
+              },
+              "nickname": null,
+              "pob": null,
+              "role": "Player",
+              "weight": 88
+            },
+            "position": "Rep",
+            "positionLabel": "Replacement"
+          },
+          {
+            "number": "8",
+            "order": 4,
+            "player": {
+              "altId": "e1143437-1241-4b52-8fbc-e0d7f265eca7",
+              "caps": 0,
+              "country": "South Africa",
+              "dob": {
+                "gmtOffset": 0.0,
+                "label": "1994-03-26",
+                "millis": 764640000000
+              },
+              "dod": null,
+              "firstMatch": null,
+              "gender": "M",
+              "hallOfFameInducted": null,
+              "hasBeenImpactPlayer": false,
+              "hasBeenPlayerOfFinal": true,
+              "hasLeftSquad": false,
+              "height": 172,
+              "id": "60230",
+              "isForward": false,
+              "isPlayerOfTheMatch": false,
+              "isPlayerOfTheMatchNominee": false,
+              "isReplacement": false,
+              "lastMatch": null,
+              "maiden": null,
+              "name": {
+                "display": "Selvyn Davids",
+                "first": {
+                  "known": "Selvyn",
+                  "official": "Selvyn"
+                },
+                "initials": "S",
+                "last": {
+                  "known": "Davids",
+                  "official": "Davids"
+                }
+              },
+              "nickname": null,
+              "pob": null,
+              "role": "Player",
+              "weight": 75
+            },
+            "position": "Bck",
+            "positionLabel": "Back"
+          },
+          {
+            "number": "4",
+            "order": 1,
+            "player": {
+              "altId": "55748748-ba1e-4fb2-a870-98bb2c567ccc",
+              "caps": 0,
+              "country": "South Africa",
+              "dob": {
+                "gmtOffset": 0.0,
+                "label": "1997-05-04",
+                "millis": 862704000000
+              },
+              "dod": null,
+              "firstMatch": null,
+              "gender": "M",
+              "hallOfFameInducted": null,
+              "hasBeenImpactPlayer": false,
+              "hasBeenPlayerOfFinal": true,
+              "hasLeftSquad": false,
+              "height": 182,
+              "id": "57843",
+              "isForward": true,
+              "isPlayerOfTheMatch": false,
+              "isPlayerOfTheMatchNominee": false,
+              "isReplacement": false,
+              "lastMatch": null,
+              "maiden": null,
+              "name": {
+                "display": "Zain Davids",
+                "first": {
+                  "known": "Zain",
+                  "official": "Mogamat Zain"
+                },
+                "initials": "MZ",
+                "last": {
+                  "known": "Davids",
+                  "official": "Davids"
+                }
+              },
+              "nickname": null,
+              "pob": null,
+              "role": "Player",
+              "weight": 100
+            },
+            "position": "For",
+            "positionLabel": "Forward"
+          },
+          {
+            "number": "5",
+            "order": 30,
+            "player": {
+              "altId": "87ea9950-d7a7-4c85-8bb4-66be8a143fdd",
+              "caps": 0,
+              "country": "South Africa",
+              "dob": {
+                "gmtOffset": 0.0,
+                "label": "1998-03-15",
+                "millis": 889920000000
+              },
+              "dod": null,
+              "firstMatch": null,
+              "gender": "M",
+              "hallOfFameInducted": null,
+              "hasBeenImpactPlayer": false,
+              "hasBeenPlayerOfFinal": true,
+              "hasLeftSquad": false,
+              "height": 172,
+              "id": "75435",
+              "isForward": false,
+              "isPlayerOfTheMatch": false,
+              "isPlayerOfTheMatchNominee": false,
+              "isReplacement": true,
+              "lastMatch": null,
+              "maiden": null,
+              "name": {
+                "display": "Ricardo Duarttee",
+                "first": {
+                  "known": "Ricardo",
+                  "official": "Ricardo James"
+                },
+                "initials": "RJ",
+                "last": {
+                  "known": "Duarttee",
+                  "official": "Duarttee"
+                }
+              },
+              "nickname": null,
+              "pob": null,
+              "role": "Player",
+              "weight": 88
+            },
+            "position": "Rep",
+            "positionLabel": "Replacement"
+          },
+          {
+            "number": "1",
+            "order": 1,
+            "player": {
+              "altId": "9ac647ed-03af-44fb-91be-75c5b8b4c795",
+              "caps": 0,
+              "country": "South Africa",
+              "dob": {
+                "gmtOffset": 0.0,
+                "label": "2000-05-25",
+                "millis": 959212800000
+              },
+              "dod": null,
+              "firstMatch": null,
+              "gender": "M",
+              "hallOfFameInducted": null,
+              "hasBeenImpactPlayer": false,
+              "hasBeenPlayerOfFinal": true,
+              "hasLeftSquad": false,
+              "height": 192,
+              "id": "68843",
+              "isForward": true,
+              "isPlayerOfTheMatch": false,
+              "isPlayerOfTheMatchNominee": false,
+              "isReplacement": false,
+              "lastMatch": null,
+              "maiden": null,
+              "name": {
+                "display": "Christie Grobbelaar",
+                "first": {
+                  "known": "Christie",
+                  "official": "Christoffel"
+                },
+                "initials": "C",
+                "last": {
+                  "known": "Grobbelaar",
+                  "official": "Grobbelaar"
+                }
+              },
+              "nickname": null,
+              "pob": null,
+              "role": "Player",
+              "weight": 95
+            },
+            "position": "For",
+            "positionLabel": "Forward"
+          },
+          {
+            "number": "14",
+            "order": 30,
+            "player": {
+              "altId": "157b74ed-79d4-471c-b05a-4efbfafc3e26",
+              "caps": 0,
+              "country": "South Africa",
+              "dob": {
+                "gmtOffset": 0.0,
+                "label": "2004-09-07",
+                "millis": 1094515200000
+              },
+              "dod": null,
+              "firstMatch": null,
+              "gender": "M",
+              "hallOfFameInducted": null,
+              "hasBeenImpactPlayer": false,
+              "hasBeenPlayerOfFinal": true,
+              "hasLeftSquad": false,
+              "height": null,
+              "id": "157b74ed-79d4-471c-b05a-4efbfafc3e26",
+              "isForward": false,
+              "isPlayerOfTheMatch": false,
+              "isPlayerOfTheMatchNominee": false,
+              "isReplacement": true,
+              "lastMatch": null,
+              "maiden": null,
+              "name": {
+                "display": "Grant de Jager",
+                "first": {
+                  "known": "Grant",
+                  "official": "Grant"
+                },
+                "initials": "G",
+                "last": {
+                  "known": "de Jager",
+                  "official": "de Jager"
+                }
+              },
+              "nickname": null,
+              "pob": "South Africa, South Africa",
+              "role": "Player",
+              "weight": null
+            },
+            "position": "Rep",
+            "positionLabel": "Replacement"
+          },
+          {
+            "number": "34",
+            "order": 30,
+            "player": {
+              "altId": "a8e95298-b2e2-4ea2-89e7-4ede8a342d14",
+              "caps": 0,
+              "country": "South Africa",
+              "dob": {
+                "gmtOffset": 0.0,
+                "label": "2003-03-20",
+                "millis": 1048118400000
+              },
+              "dod": null,
+              "firstMatch": null,
+              "gender": "M",
+              "hallOfFameInducted": null,
+              "hasBeenImpactPlayer": false,
+              "hasBeenPlayerOfFinal": true,
+              "hasLeftSquad": false,
+              "height": null,
+              "id": "a8e95298-b2e2-4ea2-89e7-4ede8a342d14",
+              "isForward": false,
+              "isPlayerOfTheMatch": false,
+              "isPlayerOfTheMatchNominee": false,
+              "isReplacement": true,
+              "lastMatch": null,
+              "maiden": null,
+              "name": {
+                "display": "Van Reenen Kruger",
+                "first": {
+                  "known": "Van Reenen",
+                  "official": "Van Reenen"
+                },
+                "initials": "VR",
+                "last": {
+                  "known": "Kruger",
+                  "official": "Kruger"
+                }
+              },
+              "nickname": null,
+              "pob": null,
+              "role": "Player",
+              "weight": null
+            },
+            "position": "Rep",
+            "positionLabel": "Replacement"
+          }
+        ]
+      }
+    },
+    {
+      "disciplinary": {},
+      "scoring": {},
+      "teamList": {
+        "captainAltIds": null,
+        "captainIds": [
+          "0ca49467-5a77-43e2-957e-91ca58e44cf3"
+        ],
+        "list": [
+          {
+            "number": "1",
+            "order": 1,
+            "player": {
+              "altId": "0ca49467-5a77-43e2-957e-91ca58e44cf3",
+              "caps": 0,
+              "country": "Australia",
+              "dob": {
+                "gmtOffset": 0.0,
+                "label": "1997-02-12",
+                "millis": 855705600000
+              },
+              "dod": null,
+              "firstMatch": null,
+              "gender": "M",
+              "hallOfFameInducted": null,
+              "hasBeenImpactPlayer": true,
+              "hasBeenPlayerOfFinal": true,
+              "hasLeftSquad": false,
+              "height": 180,
+              "id": "56552",
+              "isForward": true,
+              "isPlayerOfTheMatch": false,
+              "isPlayerOfTheMatchNominee": false,
+              "isReplacement": false,
+              "lastMatch": null,
+              "maiden": null,
+              "name": {
+                "display": "Henry Hutchison",
+                "first": {
+                  "known": "Henry",
+                  "official": "Henry James"
+                },
+                "initials": "HJ",
+                "last": {
+                  "known": "Hutchison",
+                  "official": "Hutchison"
+                }
+              },
+              "nickname": null,
+              "pob": "Crows Nest, Australia",
+              "role": "Player",
+              "weight": 85
+            },
+            "position": "For",
+            "positionLabel": "Forward"
+          },
+          {
+            "number": "88",
+            "order": 4,
+            "player": {
+              "altId": "deca0069-2b9a-4189-b2d3-532b4ab389f6",
+              "caps": 0,
+              "country": "Australia",
+              "dob": {
+                "gmtOffset": 0.0,
+                "label": "2007-08-19",
+                "millis": 1187481600000
+              },
+              "dod": null,
+              "firstMatch": null,
+              "gender": "M",
+              "hallOfFameInducted": null,
+              "hasBeenImpactPlayer": false,
+              "hasBeenPlayerOfFinal": false,
+              "hasLeftSquad": false,
+              "height": null,
+              "id": "deca0069-2b9a-4189-b2d3-532b4ab389f6",
+              "isForward": false,
+              "isPlayerOfTheMatch": false,
+              "isPlayerOfTheMatchNominee": false,
+              "isReplacement": false,
+              "lastMatch": null,
+              "maiden": null,
+              "name": {
+                "display": "Chayse Geros",
+                "first": {
+                  "known": "Chayse",
+                  "official": "Chayse Harmen"
+                },
+                "initials": "CH",
+                "last": {
+                  "known": "Geros",
+                  "official": "Geros"
+                }
+              },
+              "nickname": null,
+              "pob": null,
+              "role": "Player",
+              "weight": null
+            },
+            "position": "Bck",
+            "positionLabel": "Back"
+          },
+          {
+            "number": "23",
+            "order": 4,
+            "player": {
+              "altId": "d96c7bb0-e2dd-4910-af59-6a6a52f00821",
+              "caps": 0,
+              "country": "Australia",
+              "dob": {
+                "gmtOffset": 0.0,
+                "label": "2002-11-13",
+                "millis": 1037145600000
+              },
+              "dod": null,
+              "firstMatch": null,
+              "gender": "M",
+              "hallOfFameInducted": null,
+              "hasBeenImpactPlayer": false,
+              "hasBeenPlayerOfFinal": true,
+              "hasLeftSquad": false,
+              "height": null,
+              "id": "d96c7bb0-e2dd-4910-af59-6a6a52f00821",
+              "isForward": false,
+              "isPlayerOfTheMatch": false,
+              "isPlayerOfTheMatchNominee": false,
+              "isReplacement": false,
+              "lastMatch": null,
+              "maiden": null,
+              "name": {
+                "display": "Ethan Mcfarland",
+                "first": {
+                  "known": "Ethan",
+                  "official": "Ethan Paul"
+                },
+                "initials": "E",
+                "last": {
+                  "known": "Mcfarland",
+                  "official": "Mcfarland"
+                }
+              },
+              "nickname": null,
+              "pob": "Herston, Australia",
+              "role": "Player",
+              "weight": null
+            },
+            "position": "Bck",
+            "positionLabel": "Back"
+          },
+          {
+            "number": "4",
+            "order": 33,
+            "player": {
+              "altId": "4efe8df1-600b-4e83-b984-95c9a8e36af6",
+              "caps": 0,
+              "country": "Australia",
+              "dob": {
+                "gmtOffset": 0.0,
+                "label": "2007-07-11",
+                "millis": 1184112000000
+              },
+              "dod": null,
+              "firstMatch": null,
+              "gender": "M",
+              "hallOfFameInducted": null,
+              "hasBeenImpactPlayer": false,
+              "hasBeenPlayerOfFinal": false,
+              "hasLeftSquad": false,
+              "height": null,
+              "id": "4efe8df1-600b-4e83-b984-95c9a8e36af6",
+              "isForward": false,
+              "isPlayerOfTheMatch": false,
+              "isPlayerOfTheMatchNominee": false,
+              "isReplacement": true,
+              "lastMatch": null,
+              "maiden": null,
+              "name": {
+                "display": "Bailey Roberts-Lintmeijer",
+                "first": {
+                  "known": "Bailey",
+                  "official": "Bailey Duane"
+                },
+                "initials": "BD",
+                "last": {
+                  "known": "Roberts-Lintmeijer",
+                  "official": "Roberts-Lintmeijer"
+                }
+              },
+              "nickname": null,
+              "pob": null,
+              "role": "Player",
+              "weight": null
+            },
+            "position": "NPR",
+            "positionLabel": "Non-Playing Reserve"
+          },
+          {
+            "number": "15",
+            "order": 30,
+            "player": {
+              "altId": "2d25f2ee-604f-4f46-8861-0beff5f71b1c",
+              "caps": 0,
+              "country": "Australia",
+              "dob": {
+                "gmtOffset": 0.0,
+                "label": "2006-03-24",
+                "millis": 1143158400000
+              },
+              "dod": null,
+              "firstMatch": null,
+              "gender": "M",
+              "hallOfFameInducted": null,
+              "hasBeenImpactPlayer": false,
+              "hasBeenPlayerOfFinal": false,
+              "hasLeftSquad": false,
+              "height": null,
+              "id": "2d25f2ee-604f-4f46-8861-0beff5f71b1c",
+              "isForward": false,
+              "isPlayerOfTheMatch": false,
+              "isPlayerOfTheMatchNominee": false,
+              "isReplacement": true,
+              "lastMatch": null,
+              "maiden": null,
+              "name": {
+                "display": "Dane Mitchell",
+                "first": {
+                  "known": "Dane",
+                  "official": "Dane John"
+                },
+                "initials": "DJ",
+                "last": {
+                  "known": "Mitchell",
+                  "official": "Mitchell"
+                }
+              },
+              "nickname": null,
+              "pob": null,
+              "role": "Player",
+              "weight": null
+            },
+            "position": "Rep",
+            "positionLabel": "Replacement"
+          },
+          {
+            "number": "3",
+            "order": 4,
+            "player": {
+              "altId": "5d4540d7-8f28-489e-bd0f-44b443716293",
+              "caps": 0,
+              "country": "Australia",
+              "dob": {
+                "gmtOffset": 0.0,
+                "label": "2004-09-27",
+                "millis": 1096243200000
+              },
+              "dod": null,
+              "firstMatch": null,
+              "gender": "M",
+              "hallOfFameInducted": null,
+              "hasBeenImpactPlayer": false,
+              "hasBeenPlayerOfFinal": true,
+              "hasLeftSquad": false,
+              "height": null,
+              "id": "5d4540d7-8f28-489e-bd0f-44b443716293",
+              "isForward": false,
+              "isPlayerOfTheMatch": false,
+              "isPlayerOfTheMatchNominee": false,
+              "isReplacement": false,
+              "lastMatch": null,
+              "maiden": null,
+              "name": {
+                "display": "James McGregor",
+                "first": {
+                  "known": "James",
+                  "official": "James Stewart"
+                },
+                "initials": "JS",
+                "last": {
+                  "known": "McGregor",
+                  "official": "McGregor"
+                }
+              },
+              "nickname": null,
+              "pob": "Randwick, Australia",
+              "role": "Player",
+              "weight": null
+            },
+            "position": "Bck",
+            "positionLabel": "Back"
+          },
+          {
+            "number": "22",
+            "order": 30,
+            "player": {
+              "altId": "d908a7cc-90d4-409f-afaa-317d7fa6c044",
+              "caps": 0,
+              "country": "Australia",
+              "dob": {
+                "gmtOffset": 0.0,
+                "label": "2005-06-22",
+                "millis": 1119398400000
+              },
+              "dod": null,
+              "firstMatch": null,
+              "gender": "M",
+              "hallOfFameInducted": null,
+              "hasBeenImpactPlayer": false,
+              "hasBeenPlayerOfFinal": false,
+              "hasLeftSquad": false,
+              "height": null,
+              "id": "d908a7cc-90d4-409f-afaa-317d7fa6c044",
+              "isForward": false,
+              "isPlayerOfTheMatch": false,
+              "isPlayerOfTheMatchNominee": false,
+              "isReplacement": true,
+              "lastMatch": null,
+              "maiden": null,
+              "name": {
+                "display": "Beau Morrison",
+                "first": {
+                  "known": "Beau",
+                  "official": "Beau William"
+                },
+                "initials": "BW",
+                "last": {
+                  "known": "Morrison",
+                  "official": "Morrison"
+                }
+              },
+              "nickname": null,
+              "pob": null,
+              "role": "Player",
+              "weight": null
+            },
+            "position": "Rep",
+            "positionLabel": "Replacement"
+          },
+          {
+            "number": "11",
+            "order": 30,
+            "player": {
+              "altId": "aa15d30f-a6df-4e18-801f-9cb82ff95b40",
+              "caps": 0,
+              "country": "Australia",
+              "dob": {
+                "gmtOffset": 0.0,
+                "label": "1995-01-30",
+                "millis": 791424000000
+              },
+              "dod": null,
+              "firstMatch": null,
+              "gender": "M",
+              "hallOfFameInducted": null,
+              "hasBeenImpactPlayer": false,
+              "hasBeenPlayerOfFinal": true,
+              "hasLeftSquad": false,
+              "height": 168,
+              "id": "62099",
+              "isForward": false,
+              "isPlayerOfTheMatch": false,
+              "isPlayerOfTheMatchNominee": false,
+              "isReplacement": true,
+              "lastMatch": null,
+              "maiden": null,
+              "name": {
+                "display": "Maurice Longbottom",
+                "first": {
+                  "known": "Maurice",
+                  "official": "Maurice Tye"
+                },
+                "initials": "MT",
+                "last": {
+                  "known": "Longbottom",
+                  "official": "Longbottom"
+                }
+              },
+              "nickname": null,
+              "pob": null,
+              "role": "Player",
+              "weight": 85
+            },
+            "position": "Rep",
+            "positionLabel": "Replacement"
+          },
+          {
+            "number": "10",
+            "order": 1,
+            "player": {
+              "altId": "b50085ea-945c-4672-9136-5cc3261696e4",
+              "caps": 0,
+              "country": "Australia",
+              "dob": {
+                "gmtOffset": 0.0,
+                "label": "2002-06-13",
+                "millis": 1023926400000
+              },
+              "dod": null,
+              "firstMatch": null,
+              "gender": "M",
+              "hallOfFameInducted": null,
+              "hasBeenImpactPlayer": false,
+              "hasBeenPlayerOfFinal": true,
+              "hasLeftSquad": false,
+              "height": null,
+              "id": "b50085ea-945c-4672-9136-5cc3261696e4",
+              "isForward": true,
+              "isPlayerOfTheMatch": false,
+              "isPlayerOfTheMatchNominee": false,
+              "isReplacement": false,
+              "lastMatch": null,
+              "maiden": null,
+              "name": {
+                "display": "Ben Dalton",
+                "first": {
+                  "known": "Ben ",
+                  "official": "Ben William "
+                },
+                "initials": "B",
+                "last": {
+                  "known": "Dalton",
+                  "official": "Dalton"
+                }
+              },
+              "nickname": null,
+              "pob": "North Sydney, Australia",
+              "role": "Player",
+              "weight": null
+            },
+            "position": "For",
+            "positionLabel": "Forward"
+          },
+          {
+            "number": "12",
+            "order": 1,
+            "player": {
+              "altId": "21c96a50-cf5d-4869-a001-2bfd5110fead",
+              "caps": 0,
+              "country": "Australia",
+              "dob": {
+                "gmtOffset": 0.0,
+                "label": "1999-01-23",
+                "millis": 917049600000
+              },
+              "dod": null,
+              "firstMatch": null,
+              "gender": "M",
+              "hallOfFameInducted": null,
+              "hasBeenImpactPlayer": false,
+              "hasBeenPlayerOfFinal": true,
+              "hasLeftSquad": false,
+              "height": 188,
+              "id": "66915",
+              "isForward": true,
+              "isPlayerOfTheMatch": false,
+              "isPlayerOfTheMatchNominee": false,
+              "isReplacement": false,
+              "lastMatch": null,
+              "maiden": null,
+              "name": {
+                "display": "Nathan Lawson",
+                "first": {
+                  "known": "Nathan",
+                  "official": "Nathan William"
+                },
+                "initials": "NW",
+                "last": {
+                  "known": "Lawson",
+                  "official": "Lawson"
+                }
+              },
+              "nickname": null,
+              "pob": null,
+              "role": "Player",
+              "weight": 94
+            },
+            "position": "For",
+            "positionLabel": "Forward"
+          },
+          {
+            "number": "14",
+            "order": 4,
+            "player": {
+              "altId": "c81c8b4c-d8c5-4bb9-abd6-c0689a656808",
+              "caps": 0,
+              "country": "Australia",
+              "dob": {
+                "gmtOffset": 0.0,
+                "label": "1998-08-29",
+                "millis": 904348800000
+              },
+              "dod": null,
+              "firstMatch": null,
+              "gender": "M",
+              "hallOfFameInducted": null,
+              "hasBeenImpactPlayer": false,
+              "hasBeenPlayerOfFinal": true,
+              "hasLeftSquad": false,
+              "height": 187,
+              "id": "75002",
+              "isForward": false,
+              "isPlayerOfTheMatch": false,
+              "isPlayerOfTheMatchNominee": false,
+              "isReplacement": false,
+              "lastMatch": null,
+              "maiden": null,
+              "name": {
+                "display": "James Turner",
+                "first": {
+                  "known": "James",
+                  "official": "James Cameron"
+                },
+                "initials": "JC",
+                "last": {
+                  "known": "Turner",
+                  "official": "Turner"
+                }
+              },
+              "nickname": null,
+              "pob": null,
+              "role": "Player",
+              "weight": 95
+            },
+            "position": "Bck",
+            "positionLabel": "Back"
+          },
+          {
+            "number": "33",
+            "order": 30,
+            "player": {
+              "altId": "16a27282-8582-43e9-bba2-c26a68ec8907",
+              "caps": 0,
+              "country": "Australia",
+              "dob": {
+                "gmtOffset": 0.0,
+                "label": "2000-08-17",
+                "millis": 966470400000
+              },
+              "dod": null,
+              "firstMatch": null,
+              "gender": "M",
+              "hallOfFameInducted": null,
+              "hasBeenImpactPlayer": false,
+              "hasBeenPlayerOfFinal": true,
+              "hasLeftSquad": false,
+              "height": null,
+              "id": "16a27282-8582-43e9-bba2-c26a68ec8907",
+              "isForward": false,
+              "isPlayerOfTheMatch": false,
+              "isPlayerOfTheMatchNominee": false,
+              "isReplacement": true,
+              "lastMatch": null,
+              "maiden": null,
+              "name": {
+                "display": "Harry Wilson",
+                "first": {
+                  "known": "Harry",
+                  "official": "Harry David"
+                },
+                "initials": "H",
+                "last": {
+                  "known": "Wilson",
+                  "official": "Wilson"
+                }
+              },
+              "nickname": null,
+              "pob": "Auchenflower, Australia",
+              "role": "Player",
+              "weight": null
+            },
+            "position": "Rep",
+            "positionLabel": "Replacement"
+          },
+          {
+            "number": "19",
+            "order": 30,
+            "player": {
+              "altId": "c1c3ea9a-0c13-439a-a9f8-26f000e49543",
+              "caps": 0,
+              "country": "New Zealand",
+              "dob": {
+                "gmtOffset": 0.0,
+                "label": "2003-12-14",
+                "millis": 1071360000000
+              },
+              "dod": null,
+              "firstMatch": null,
+              "gender": "M",
+              "hallOfFameInducted": null,
+              "hasBeenImpactPlayer": false,
+              "hasBeenPlayerOfFinal": false,
+              "hasLeftSquad": false,
+              "height": null,
+              "id": "c1c3ea9a-0c13-439a-a9f8-26f000e49543",
+              "isForward": false,
+              "isPlayerOfTheMatch": false,
+              "isPlayerOfTheMatchNominee": false,
+              "isReplacement": true,
+              "lastMatch": null,
+              "maiden": null,
+              "name": {
+                "display": "Denzel Samoa",
+                "first": {
+                  "known": "Denzel",
+                  "official": "Denzel Niusila"
+                },
+                "initials": "DN",
+                "last": {
+                  "known": "Samoa",
+                  "official": "Samoa"
+                }
+              },
+              "nickname": null,
+              "pob": null,
+              "role": "Player",
+              "weight": null
+            },
+            "position": "Rep",
+            "positionLabel": "Replacement"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,1720 @@
+{
+  "event": {
+    "abbr": "Dubai",
+    "altId": "399c1cb8-594b-4899-907a-05a390367251",
+    "end": {
+      "gmtOffset": 4.0,
+      "label": "2026-11-29",
+      "millis": 1795896000000
+    },
+    "eventStatus": {
+      "eventStatusID": 1,
+      "eventStatusName": "Scheduled"
+    },
+    "id": "399c1cb8-594b-4899-907a-05a390367251",
+    "impactPlayers": null,
+    "label": "HSBC SVNS 2027 Womens - Dubai",
+    "metadata": {},
+    "rankingsWeight": 0.0,
+    "seriesAltId": "f4b5df47-7c89-467a-8e96-53d3f9c54847",
+    "seriesId": "f4b5df47-7c89-467a-8e96-53d3f9c54847",
+    "sport": "wrs",
+    "start": {
+      "gmtOffset": 4.0,
+      "label": "2026-11-28",
+      "millis": 1795809600000
+    },
+    "teamPerformances": [],
+    "winningTeam": {
+      "abbreviation": "NZL",
+      "altId": "a2cb068c-e7d6-47c4-9cda-dcb8e997e02c",
+      "annotations": null,
+      "countryCode": null,
+      "id": "3954",
+      "metadata": {},
+      "name": "New Zealand 7s"
+    }
+  },
+  "matches": [
+    {
+      "attendance": null,
+      "competition": "Women's Sevens Series 2027",
+      "description": "Match 1",
+      "eventPhase": "Pool A",
+      "eventPhaseId": {
+        "subType": "A",
+        "type": "Pool"
+      },
+      "events": [
+        {
+          "abbr": null,
+          "altId": "399c1cb8-594b-4899-907a-05a390367251",
+          "end": {
+            "gmtOffset": 4.0,
+            "label": "2026-11-29",
+            "millis": 1795910400000
+          },
+          "eventStatus": {
+            "eventStatusID": 1,
+            "eventStatusName": "Scheduled"
+          },
+          "id": "399c1cb8-594b-4899-907a-05a390367251",
+          "impactPlayers": null,
+          "label": "Women's Sevens Series 2027",
+          "metadata": {},
+          "rankingsWeight": 0.0,
+          "seriesAltId": null,
+          "seriesId": null,
+          "sport": "wrs",
+          "start": {
+            "gmtOffset": 4.0,
+            "label": "2026-11-28",
+            "millis": 1795824000000
+          },
+          "teamPerformances": null,
+          "winningTeam": null
+        }
+      ],
+      "kc": null,
+      "matchAltId": "d4da5655-1d03-4f28-ba4f-b1ff37ba4190",
+      "matchId": "d4da5655-1d03-4f28-ba4f-b1ff37ba4190",
+      "outcome": "A",
+      "rankingsWeight": null,
+      "scores": [
+        31,
+        0
+      ],
+      "sport": "WRS",
+      "status": "C",
+      "teams": [
+        {
+          "abbreviation": "USA",
+          "altId": "cc8bb81f-30ab-4536-be0f-d57b2532d83f",
+          "annotations": null,
+          "countryCode": null,
+          "id": "3974",
+          "metadata": {},
+          "name": "USA 7s"
+        },
+        {
+          "abbreviation": "ESP",
+          "altId": "7bb9c3f9-e0d2-4cf0-ac51-400b4610cec7",
+          "annotations": null,
+          "countryCode": null,
+          "id": "3967",
+          "metadata": {},
+          "name": "Spain 7s"
+        }
+      ],
+      "time": {
+        "gmtOffset": 4.0,
+        "label": "2026-11-28",
+        "millis": 1795845600000
+      },
+      "venue": {
+        "altId": "7615657a-9a1b-4904-a5f2-914db2453054",
+        "city": "Dubai",
+        "country": "United Arab Emirates",
+        "id": "892",
+        "name": "The Sevens Stadium"
+      },
+      "weather": null
+    },
+    {
+      "attendance": null,
+      "competition": "Women's Sevens Series 2027",
+      "description": "Match 2",
+      "eventPhase": "Pool A",
+      "eventPhaseId": {
+        "subType": "A",
+        "type": "Pool"
+      },
+      "events": [
+        {
+          "abbr": null,
+          "altId": "399c1cb8-594b-4899-907a-05a390367251",
+          "end": {
+            "gmtOffset": 4.0,
+            "label": "2026-11-29",
+            "millis": 1795910400000
+          },
+          "eventStatus": {
+            "eventStatusID": 1,
+            "eventStatusName": "Scheduled"
+          },
+          "id": "399c1cb8-594b-4899-907a-05a390367251",
+          "impactPlayers": null,
+          "label": "Women's Sevens Series 2027",
+          "metadata": {},
+          "rankingsWeight": 0.0,
+          "seriesAltId": null,
+          "seriesId": null,
+          "sport": "wrs",
+          "start": {
+            "gmtOffset": 4.0,
+            "label": "2026-11-28",
+            "millis": 1795824000000
+          },
+          "teamPerformances": null,
+          "winningTeam": null
+        }
+      ],
+      "kc": null,
+      "matchAltId": "4fa61a3b-ee65-43f9-a421-daed3ed0b97f",
+      "matchId": "4fa61a3b-ee65-43f9-a421-daed3ed0b97f",
+      "outcome": "A",
+      "rankingsWeight": null,
+      "scores": [
+        31,
+        12
+      ],
+      "sport": "WRS",
+      "status": "C",
+      "teams": [
+        {
+          "abbreviation": "AUS",
+          "altId": "3e94512e-7098-44b4-b998-0964abcfb4c1",
+          "annotations": null,
+          "countryCode": null,
+          "id": "3927",
+          "metadata": {},
+          "name": "Australia 7s"
+        },
+        {
+          "abbreviation": "FRA",
+          "altId": "a0ca71b9-4aa3-471a-9686-641b568d9233",
+          "annotations": null,
+          "countryCode": null,
+          "id": "3937",
+          "metadata": {},
+          "name": "France 7s"
+        }
+      ],
+      "time": {
+        "gmtOffset": 4.0,
+        "label": "2026-11-28",
+        "millis": 1795846920000
+      },
+      "venue": {
+        "altId": "7615657a-9a1b-4904-a5f2-914db2453054",
+        "city": "Dubai",
+        "country": "United Arab Emirates",
+        "id": "892",
+        "name": "The Sevens Stadium"
+      },
+      "weather": null
+    },
+    {
+      "attendance": null,
+      "competition": "Women's Sevens Series 2027",
+      "description": "Match 3",
+      "eventPhase": "Pool B",
+      "eventPhaseId": {
+        "subType": "B",
+        "type": "Pool"
+      },
+      "events": [
+        {
+          "abbr": null,
+          "altId": "399c1cb8-594b-4899-907a-05a390367251",
+          "end": {
+            "gmtOffset": 4.0,
+            "label": "2026-11-29",
+            "millis": 1795910400000
+          },
+          "eventStatus": {
+            "eventStatusID": 1,
+            "eventStatusName": "Scheduled"
+          },
+          "id": "399c1cb8-594b-4899-907a-05a390367251",
+          "impactPlayers": null,
+          "label": "Women's Sevens Series 2027",
+          "metadata": {},
+          "rankingsWeight": 0.0,
+          "seriesAltId": null,
+          "seriesId": null,
+          "sport": "wrs",
+          "start": {
+            "gmtOffset": 4.0,
+            "label": "2026-11-28",
+            "millis": 1795824000000
+          },
+          "teamPerformances": null,
+          "winningTeam": null
+        }
+      ],
+      "kc": null,
+      "matchAltId": "1b6b93ce-bd32-489b-b5d5-2b7a530f27dc",
+      "matchId": "1b6b93ce-bd32-489b-b5d5-2b7a530f27dc",
+      "outcome": "B",
+      "rankingsWeight": null,
+      "scores": [
+        19,
+        24
+      ],
+      "sport": "WRS",
+      "status": "C",
+      "teams": [
+        {
+          "abbreviation": "CAN",
+          "altId": "41455e60-9f24-4c05-ae3b-99d65e12837a",
+          "annotations": null,
+          "countryCode": null,
+          "id": "3929",
+          "metadata": {},
+          "name": "Canada 7s"
+        },
+        {
+          "abbreviation": "FIJ",
+          "altId": "4087c912-73d2-4214-942c-442e2d2bbe65",
+          "annotations": null,
+          "countryCode": null,
+          "id": "3936",
+          "metadata": {},
+          "name": "Fiji 7s"
+        }
+      ],
+      "time": {
+        "gmtOffset": 4.0,
+        "label": "2026-11-28",
+        "millis": 1795848240000
+      },
+      "venue": {
+        "altId": "7615657a-9a1b-4904-a5f2-914db2453054",
+        "city": "Dubai",
+        "country": "United Arab Emirates",
+        "id": "892",
+        "name": "The Sevens Stadium"
+      },
+      "weather": null
+    },
+    {
+      "attendance": null,
+      "competition": "Women's Sevens Series 2027",
+      "description": "Match 4",
+      "eventPhase": "Pool B",
+      "eventPhaseId": {
+        "subType": "B",
+        "type": "Pool"
+      },
+      "events": [
+        {
+          "abbr": null,
+          "altId": "399c1cb8-594b-4899-907a-05a390367251",
+          "end": {
+            "gmtOffset": 4.0,
+            "label": "2026-11-29",
+            "millis": 1795910400000
+          },
+          "eventStatus": {
+            "eventStatusID": 1,
+            "eventStatusName": "Scheduled"
+          },
+          "id": "399c1cb8-594b-4899-907a-05a390367251",
+          "impactPlayers": null,
+          "label": "Women's Sevens Series 2027",
+          "metadata": {},
+          "rankingsWeight": 0.0,
+          "seriesAltId": null,
+          "seriesId": null,
+          "sport": "wrs",
+          "start": {
+            "gmtOffset": 4.0,
+            "label": "2026-11-28",
+            "millis": 1795824000000
+          },
+          "teamPerformances": null,
+          "winningTeam": null
+        }
+      ],
+      "kc": null,
+      "matchAltId": "4d51b2e0-451b-4243-8d42-da0f18ce9c31",
+      "matchId": "4d51b2e0-451b-4243-8d42-da0f18ce9c31",
+      "outcome": "A",
+      "rankingsWeight": null,
+      "scores": [
+        33,
+        0
+      ],
+      "sport": "WRS",
+      "status": "C",
+      "teams": [
+        {
+          "abbreviation": "NZL",
+          "altId": "a2cb068c-e7d6-47c4-9cda-dcb8e997e02c",
+          "annotations": null,
+          "countryCode": null,
+          "id": "3954",
+          "metadata": {},
+          "name": "New Zealand 7s"
+        },
+        {
+          "abbreviation": "JPN",
+          "altId": "6b4f0f9a-95fa-49a3-8513-002c3e85c286",
+          "annotations": null,
+          "countryCode": null,
+          "id": "3944",
+          "metadata": {},
+          "name": "Japan 7s"
+        }
+      ],
+      "time": {
+        "gmtOffset": 4.0,
+        "label": "2026-11-28",
+        "millis": 1795849560000
+      },
+      "venue": {
+        "altId": "7615657a-9a1b-4904-a5f2-914db2453054",
+        "city": "Dubai",
+        "country": "United Arab Emirates",
+        "id": "892",
+        "name": "The Sevens Stadium"
+      },
+      "weather": null
+    },
+    {
+      "attendance": null,
+      "competition": "Women's Sevens Series 2027",
+      "description": "Match 5",
+      "eventPhase": "Pool A",
+      "eventPhaseId": {
+        "subType": "A",
+        "type": "Pool"
+      },
+      "events": [
+        {
+          "abbr": null,
+          "altId": "399c1cb8-594b-4899-907a-05a390367251",
+          "end": {
+            "gmtOffset": 4.0,
+            "label": "2026-11-29",
+            "millis": 1795910400000
+          },
+          "eventStatus": {
+            "eventStatusID": 1,
+            "eventStatusName": "Scheduled"
+          },
+          "id": "399c1cb8-594b-4899-907a-05a390367251",
+          "impactPlayers": null,
+          "label": "Women's Sevens Series 2027",
+          "metadata": {},
+          "rankingsWeight": 0.0,
+          "seriesAltId": null,
+          "seriesId": null,
+          "sport": "wrs",
+          "start": {
+            "gmtOffset": 4.0,
+            "label": "2026-11-28",
+            "millis": 1795824000000
+          },
+          "teamPerformances": null,
+          "winningTeam": null
+        }
+      ],
+      "kc": null,
+      "matchAltId": "72e91e20-6676-4278-b76d-41be9115f606",
+      "matchId": "72e91e20-6676-4278-b76d-41be9115f606",
+      "outcome": "A",
+      "rankingsWeight": null,
+      "scores": [
+        26,
+        5
+      ],
+      "sport": "WRS",
+      "status": "C",
+      "teams": [
+        {
+          "abbreviation": "FRA",
+          "altId": "a0ca71b9-4aa3-471a-9686-641b568d9233",
+          "annotations": null,
+          "countryCode": null,
+          "id": "3937",
+          "metadata": {},
+          "name": "France 7s"
+        },
+        {
+          "abbreviation": "ESP",
+          "altId": "7bb9c3f9-e0d2-4cf0-ac51-400b4610cec7",
+          "annotations": null,
+          "countryCode": null,
+          "id": "3967",
+          "metadata": {},
+          "name": "Spain 7s"
+        }
+      ],
+      "time": {
+        "gmtOffset": 4.0,
+        "label": "2026-11-28",
+        "millis": 1795856400000
+      },
+      "venue": {
+        "altId": "7615657a-9a1b-4904-a5f2-914db2453054",
+        "city": "Dubai",
+        "country": "United Arab Emirates",
+        "id": "892",
+        "name": "The Sevens Stadium"
+      },
+      "weather": null
+    },
+    {
+      "attendance": null,
+      "competition": "Women's Sevens Series 2027",
+      "description": "Match 6",
+      "eventPhase": "Pool A",
+      "eventPhaseId": {
+        "subType": "A",
+        "type": "Pool"
+      },
+      "events": [
+        {
+          "abbr": null,
+          "altId": "399c1cb8-594b-4899-907a-05a390367251",
+          "end": {
+            "gmtOffset": 4.0,
+            "label": "2026-11-29",
+            "millis": 1795910400000
+          },
+          "eventStatus": {
+            "eventStatusID": 1,
+            "eventStatusName": "Scheduled"
+          },
+          "id": "399c1cb8-594b-4899-907a-05a390367251",
+          "impactPlayers": null,
+          "label": "Women's Sevens Series 2027",
+          "metadata": {},
+          "rankingsWeight": 0.0,
+          "seriesAltId": null,
+          "seriesId": null,
+          "sport": "wrs",
+          "start": {
+            "gmtOffset": 4.0,
+            "label": "2026-11-28",
+            "millis": 1795824000000
+          },
+          "teamPerformances": null,
+          "winningTeam": null
+        }
+      ],
+      "kc": null,
+      "matchAltId": "28a115f0-3fd1-43ca-a103-c8ba7b8a24f1",
+      "matchId": "28a115f0-3fd1-43ca-a103-c8ba7b8a24f1",
+      "outcome": "A",
+      "rankingsWeight": null,
+      "scores": [
+        24,
+        17
+      ],
+      "sport": "WRS",
+      "status": "C",
+      "teams": [
+        {
+          "abbreviation": "AUS",
+          "altId": "3e94512e-7098-44b4-b998-0964abcfb4c1",
+          "annotations": null,
+          "countryCode": null,
+          "id": "3927",
+          "metadata": {},
+          "name": "Australia 7s"
+        },
+        {
+          "abbreviation": "USA",
+          "altId": "cc8bb81f-30ab-4536-be0f-d57b2532d83f",
+          "annotations": null,
+          "countryCode": null,
+          "id": "3974",
+          "metadata": {},
+          "name": "USA 7s"
+        }
+      ],
+      "time": {
+        "gmtOffset": 4.0,
+        "label": "2026-11-28",
+        "millis": 1795857720000
+      },
+      "venue": {
+        "altId": "7615657a-9a1b-4904-a5f2-914db2453054",
+        "city": "Dubai",
+        "country": "United Arab Emirates",
+        "id": "892",
+        "name": "The Sevens Stadium"
+      },
+      "weather": null
+    },
+    {
+      "attendance": null,
+      "competition": "Women's Sevens Series 2027",
+      "description": "Match 7",
+      "eventPhase": "Pool B",
+      "eventPhaseId": {
+        "subType": "B",
+        "type": "Pool"
+      },
+      "events": [
+        {
+          "abbr": null,
+          "altId": "399c1cb8-594b-4899-907a-05a390367251",
+          "end": {
+            "gmtOffset": 4.0,
+            "label": "2026-11-29",
+            "millis": 1795910400000
+          },
+          "eventStatus": {
+            "eventStatusID": 1,
+            "eventStatusName": "Scheduled"
+          },
+          "id": "399c1cb8-594b-4899-907a-05a390367251",
+          "impactPlayers": null,
+          "label": "Women's Sevens Series 2027",
+          "metadata": {},
+          "rankingsWeight": 0.0,
+          "seriesAltId": null,
+          "seriesId": null,
+          "sport": "wrs",
+          "start": {
+            "gmtOffset": 4.0,
+            "label": "2026-11-28",
+            "millis": 1795824000000
+          },
+          "teamPerformances": null,
+          "winningTeam": null
+        }
+      ],
+      "kc": null,
+      "matchAltId": "b9dfb29d-c94c-4530-b073-af4bfccfbab7",
+      "matchId": "b9dfb29d-c94c-4530-b073-af4bfccfbab7",
+      "outcome": "A",
+      "rankingsWeight": null,
+      "scores": [
+        28,
+        19
+      ],
+      "sport": "WRS",
+      "status": "C",
+      "teams": [
+        {
+          "abbreviation": "JPN",
+          "altId": "6b4f0f9a-95fa-49a3-8513-002c3e85c286",
+          "annotations": null,
+          "countryCode": null,
+          "id": "3944",
+          "metadata": {},
+          "name": "Japan 7s"
+        },
+        {
+          "abbreviation": "FIJ",
+          "altId": "4087c912-73d2-4214-942c-442e2d2bbe65",
+          "annotations": null,
+          "countryCode": null,
+          "id": "3936",
+          "metadata": {},
+          "name": "Fiji 7s"
+        }
+      ],
+      "time": {
+        "gmtOffset": 4.0,
+        "label": "2026-11-28",
+        "millis": 1795859040000
+      },
+      "venue": {
+        "altId": "7615657a-9a1b-4904-a5f2-914db2453054",
+        "city": "Dubai",
+        "country": "United Arab Emirates",
+        "id": "892",
+        "name": "The Sevens Stadium"
+      },
+      "weather": null
+    },
+    {
+      "attendance": null,
+      "competition": "Women's Sevens Series 2027",
+      "description": "Match 8",
+      "eventPhase": "Pool B",
+      "eventPhaseId": {
+        "subType": "B",
+        "type": "Pool"
+      },
+      "events": [
+        {
+          "abbr": null,
+          "altId": "399c1cb8-594b-4899-907a-05a390367251",
+          "end": {
+            "gmtOffset": 4.0,
+            "label": "2026-11-29",
+            "millis": 1795910400000
+          },
+          "eventStatus": {
+            "eventStatusID": 1,
+            "eventStatusName": "Scheduled"
+          },
+          "id": "399c1cb8-594b-4899-907a-05a390367251",
+          "impactPlayers": null,
+          "label": "Women's Sevens Series 2027",
+          "metadata": {},
+          "rankingsWeight": 0.0,
+          "seriesAltId": null,
+          "seriesId": null,
+          "sport": "wrs",
+          "start": {
+            "gmtOffset": 4.0,
+            "label": "2026-11-28",
+            "millis": 1795824000000
+          },
+          "teamPerformances": null,
+          "winningTeam": null
+        }
+      ],
+      "kc": null,
+      "matchAltId": "a7451534-6e40-4926-ad83-e48dd3b16ed5",
+      "matchId": "a7451534-6e40-4926-ad83-e48dd3b16ed5",
+      "outcome": "A",
+      "rankingsWeight": null,
+      "scores": [
+        26,
+        24
+      ],
+      "sport": "WRS",
+      "status": "C",
+      "teams": [
+        {
+          "abbreviation": "NZL",
+          "altId": "a2cb068c-e7d6-47c4-9cda-dcb8e997e02c",
+          "annotations": null,
+          "countryCode": null,
+          "id": "3954",
+          "metadata": {},
+          "name": "New Zealand 7s"
+        },
+        {
+          "abbreviation": "CAN",
+          "altId": "41455e60-9f24-4c05-ae3b-99d65e12837a",
+          "annotations": null,
+          "countryCode": null,
+          "id": "3929",
+          "metadata": {},
+          "name": "Canada 7s"
+        }
+      ],
+      "time": {
+        "gmtOffset": 4.0,
+        "label": "2026-11-28",
+        "millis": 1795860360000
+      },
+      "venue": {
+        "altId": "7615657a-9a1b-4904-a5f2-914db2453054",
+        "city": "Dubai",
+        "country": "United Arab Emirates",
+        "id": "892",
+        "name": "The Sevens Stadium"
+      },
+      "weather": null
+    },
+    {
+      "attendance": null,
+      "competition": "Women's Sevens Series 2027",
+      "description": "Match 9",
+      "eventPhase": "Pool A",
+      "eventPhaseId": {
+        "subType": "A",
+        "type": "Pool"
+      },
+      "events": [
+        {
+          "abbr": null,
+          "altId": "399c1cb8-594b-4899-907a-05a390367251",
+          "end": {
+            "gmtOffset": 4.0,
+            "label": "2026-11-29",
+            "millis": 1795910400000
+          },
+          "eventStatus": {
+            "eventStatusID": 1,
+            "eventStatusName": "Scheduled"
+          },
+          "id": "399c1cb8-594b-4899-907a-05a390367251",
+          "impactPlayers": null,
+          "label": "Women's Sevens Series 2027",
+          "metadata": {},
+          "rankingsWeight": 0.0,
+          "seriesAltId": null,
+          "seriesId": null,
+          "sport": "wrs",
+          "start": {
+            "gmtOffset": 4.0,
+            "label": "2026-11-28",
+            "millis": 1795824000000
+          },
+          "teamPerformances": null,
+          "winningTeam": null
+        }
+      ],
+      "kc": null,
+      "matchAltId": "817486e3-a91b-41b8-80c7-2ad690728b14",
+      "matchId": "817486e3-a91b-41b8-80c7-2ad690728b14",
+      "outcome": "A",
+      "rankingsWeight": null,
+      "scores": [
+        10,
+        5
+      ],
+      "sport": "WRS",
+      "status": "C",
+      "teams": [
+        {
+          "abbreviation": "USA",
+          "altId": "cc8bb81f-30ab-4536-be0f-d57b2532d83f",
+          "annotations": null,
+          "countryCode": null,
+          "id": "3974",
+          "metadata": {},
+          "name": "USA 7s"
+        },
+        {
+          "abbreviation": "FRA",
+          "altId": "a0ca71b9-4aa3-471a-9686-641b568d9233",
+          "annotations": null,
+          "countryCode": null,
+          "id": "3937",
+          "metadata": {},
+          "name": "France 7s"
+        }
+      ],
+      "time": {
+        "gmtOffset": 4.0,
+        "label": "2026-11-28",
+        "millis": 1795873560000
+      },
+      "venue": {
+        "altId": "7615657a-9a1b-4904-a5f2-914db2453054",
+        "city": "Dubai",
+        "country": "United Arab Emirates",
+        "id": "892",
+        "name": "The Sevens Stadium"
+      },
+      "weather": null
+    },
+    {
+      "attendance": null,
+      "competition": "Women's Sevens Series 2027",
+      "description": "Match 10",
+      "eventPhase": "Pool A",
+      "eventPhaseId": {
+        "subType": "A",
+        "type": "Pool"
+      },
+      "events": [
+        {
+          "abbr": null,
+          "altId": "399c1cb8-594b-4899-907a-05a390367251",
+          "end": {
+            "gmtOffset": 4.0,
+            "label": "2026-11-29",
+            "millis": 1795910400000
+          },
+          "eventStatus": {
+            "eventStatusID": 1,
+            "eventStatusName": "Scheduled"
+          },
+          "id": "399c1cb8-594b-4899-907a-05a390367251",
+          "impactPlayers": null,
+          "label": "Women's Sevens Series 2027",
+          "metadata": {},
+          "rankingsWeight": 0.0,
+          "seriesAltId": null,
+          "seriesId": null,
+          "sport": "wrs",
+          "start": {
+            "gmtOffset": 4.0,
+            "label": "2026-11-28",
+            "millis": 1795824000000
+          },
+          "teamPerformances": null,
+          "winningTeam": null
+        }
+      ],
+      "kc": null,
+      "matchAltId": "42151923-9537-463c-96c7-f8b72d2b66fe",
+      "matchId": "42151923-9537-463c-96c7-f8b72d2b66fe",
+      "outcome": "A",
+      "rankingsWeight": null,
+      "scores": [
+        29,
+        5
+      ],
+      "sport": "WRS",
+      "status": "C",
+      "teams": [
+        {
+          "abbreviation": "AUS",
+          "altId": "3e94512e-7098-44b4-b998-0964abcfb4c1",
+          "annotations": null,
+          "countryCode": null,
+          "id": "3927",
+          "metadata": {},
+          "name": "Australia 7s"
+        },
+        {
+          "abbreviation": "ESP",
+          "altId": "7bb9c3f9-e0d2-4cf0-ac51-400b4610cec7",
+          "annotations": null,
+          "countryCode": null,
+          "id": "3967",
+          "metadata": {},
+          "name": "Spain 7s"
+        }
+      ],
+      "time": {
+        "gmtOffset": 4.0,
+        "label": "2026-11-28",
+        "millis": 1795874880000
+      },
+      "venue": {
+        "altId": "7615657a-9a1b-4904-a5f2-914db2453054",
+        "city": "Dubai",
+        "country": "United Arab Emirates",
+        "id": "892",
+        "name": "The Sevens Stadium"
+      },
+      "weather": null
+    },
+    {
+      "attendance": null,
+      "competition": "Women's Sevens Series 2027",
+      "description": "Match 11",
+      "eventPhase": "Pool B",
+      "eventPhaseId": {
+        "subType": "B",
+        "type": "Pool"
+      },
+      "events": [
+        {
+          "abbr": null,
+          "altId": "399c1cb8-594b-4899-907a-05a390367251",
+          "end": {
+            "gmtOffset": 4.0,
+            "label": "2026-11-29",
+            "millis": 1795910400000
+          },
+          "eventStatus": {
+            "eventStatusID": 1,
+            "eventStatusName": "Scheduled"
+          },
+          "id": "399c1cb8-594b-4899-907a-05a390367251",
+          "impactPlayers": null,
+          "label": "Women's Sevens Series 2027",
+          "metadata": {},
+          "rankingsWeight": 0.0,
+          "seriesAltId": null,
+          "seriesId": null,
+          "sport": "wrs",
+          "start": {
+            "gmtOffset": 4.0,
+            "label": "2026-11-28",
+            "millis": 1795824000000
+          },
+          "teamPerformances": null,
+          "winningTeam": null
+        }
+      ],
+      "kc": null,
+      "matchAltId": "bd783816-af40-41b6-8589-1aa54317e2f5",
+      "matchId": "bd783816-af40-41b6-8589-1aa54317e2f5",
+      "outcome": "B",
+      "rankingsWeight": null,
+      "scores": [
+        12,
+        17
+      ],
+      "sport": "WRS",
+      "status": "C",
+      "teams": [
+        {
+          "abbreviation": "CAN",
+          "altId": "41455e60-9f24-4c05-ae3b-99d65e12837a",
+          "annotations": null,
+          "countryCode": null,
+          "id": "3929",
+          "metadata": {},
+          "name": "Canada 7s"
+        },
+        {
+          "abbreviation": "JPN",
+          "altId": "6b4f0f9a-95fa-49a3-8513-002c3e85c286",
+          "annotations": null,
+          "countryCode": null,
+          "id": "3944",
+          "metadata": {},
+          "name": "Japan 7s"
+        }
+      ],
+      "time": {
+        "gmtOffset": 4.0,
+        "label": "2026-11-28",
+        "millis": 1795876200000
+      },
+      "venue": {
+        "altId": "7615657a-9a1b-4904-a5f2-914db2453054",
+        "city": "Dubai",
+        "country": "United Arab Emirates",
+        "id": "892",
+        "name": "The Sevens Stadium"
+      },
+      "weather": null
+    },
+    {
+      "attendance": null,
+      "competition": "Women's Sevens Series 2027",
+      "description": "Match 12",
+      "eventPhase": "Pool B",
+      "eventPhaseId": {
+        "subType": "B",
+        "type": "Pool"
+      },
+      "events": [
+        {
+          "abbr": null,
+          "altId": "399c1cb8-594b-4899-907a-05a390367251",
+          "end": {
+            "gmtOffset": 4.0,
+            "label": "2026-11-29",
+            "millis": 1795910400000
+          },
+          "eventStatus": {
+            "eventStatusID": 1,
+            "eventStatusName": "Scheduled"
+          },
+          "id": "399c1cb8-594b-4899-907a-05a390367251",
+          "impactPlayers": null,
+          "label": "Women's Sevens Series 2027",
+          "metadata": {},
+          "rankingsWeight": 0.0,
+          "seriesAltId": null,
+          "seriesId": null,
+          "sport": "wrs",
+          "start": {
+            "gmtOffset": 4.0,
+            "label": "2026-11-28",
+            "millis": 1795824000000
+          },
+          "teamPerformances": null,
+          "winningTeam": null
+        }
+      ],
+      "kc": null,
+      "matchAltId": "ce7dc965-b5c8-4b5e-b522-e49655980df0",
+      "matchId": "ce7dc965-b5c8-4b5e-b522-e49655980df0",
+      "outcome": "A",
+      "rankingsWeight": null,
+      "scores": [
+        36,
+        33
+      ],
+      "sport": "WRS",
+      "status": "C",
+      "teams": [
+        {
+          "abbreviation": "NZL",
+          "altId": "a2cb068c-e7d6-47c4-9cda-dcb8e997e02c",
+          "annotations": null,
+          "countryCode": null,
+          "id": "3954",
+          "metadata": {},
+          "name": "New Zealand 7s"
+        },
+        {
+          "abbreviation": "FIJ",
+          "altId": "4087c912-73d2-4214-942c-442e2d2bbe65",
+          "annotations": null,
+          "countryCode": null,
+          "id": "3936",
+          "metadata": {},
+          "name": "Fiji 7s"
+        }
+      ],
+      "time": {
+        "gmtOffset": 4.0,
+        "label": "2026-11-28",
+        "millis": 1795877520000
+      },
+      "venue": {
+        "altId": "7615657a-9a1b-4904-a5f2-914db2453054",
+        "city": "Dubai",
+        "country": "United Arab Emirates",
+        "id": "892",
+        "name": "The Sevens Stadium"
+      },
+      "weather": null
+    },
+    {
+      "attendance": null,
+      "competition": "Women's Sevens Series 2027",
+      "description": "Match 13",
+      "eventPhase": "5th Place Semi Final",
+      "eventPhaseId": {
+        "subType": "Final",
+        "type": "Semi"
+      },
+      "events": [
+        {
+          "abbr": null,
+          "altId": "399c1cb8-594b-4899-907a-05a390367251",
+          "end": {
+            "gmtOffset": 4.0,
+            "label": "2026-11-29",
+            "millis": 1795910400000
+          },
+          "eventStatus": {
+            "eventStatusID": 1,
+            "eventStatusName": "Scheduled"
+          },
+          "id": "399c1cb8-594b-4899-907a-05a390367251",
+          "impactPlayers": null,
+          "label": "Women's Sevens Series 2027",
+          "metadata": {},
+          "rankingsWeight": 0.0,
+          "seriesAltId": null,
+          "seriesId": null,
+          "sport": "wrs",
+          "start": {
+            "gmtOffset": 4.0,
+            "label": "2026-11-28",
+            "millis": 1795824000000
+          },
+          "teamPerformances": null,
+          "winningTeam": null
+        }
+      ],
+      "kc": null,
+      "matchAltId": "be227aee-45e4-4be3-943b-ed4c0cfc3922",
+      "matchId": "be227aee-45e4-4be3-943b-ed4c0cfc3922",
+      "outcome": "A",
+      "rankingsWeight": null,
+      "scores": [
+        33,
+        5
+      ],
+      "sport": "WRS",
+      "status": "C",
+      "teams": [
+        {
+          "abbreviation": "FRA",
+          "altId": "a0ca71b9-4aa3-471a-9686-641b568d9233",
+          "annotations": null,
+          "countryCode": null,
+          "id": "3937",
+          "metadata": {},
+          "name": "France 7s"
+        },
+        {
+          "abbreviation": "CAN",
+          "altId": "41455e60-9f24-4c05-ae3b-99d65e12837a",
+          "annotations": null,
+          "countryCode": null,
+          "id": "3929",
+          "metadata": {},
+          "name": "Canada 7s"
+        }
+      ],
+      "time": {
+        "gmtOffset": 4.0,
+        "label": "2026-11-29",
+        "millis": 1795934880000
+      },
+      "venue": {
+        "altId": "7615657a-9a1b-4904-a5f2-914db2453054",
+        "city": "Dubai",
+        "country": "United Arab Emirates",
+        "id": "892",
+        "name": "The Sevens Stadium"
+      },
+      "weather": null
+    },
+    {
+      "attendance": null,
+      "competition": "Women's Sevens Series 2027",
+      "description": "Match 14",
+      "eventPhase": "5th Place Semi Final",
+      "eventPhaseId": {
+        "subType": "Final",
+        "type": "Semi"
+      },
+      "events": [
+        {
+          "abbr": null,
+          "altId": "399c1cb8-594b-4899-907a-05a390367251",
+          "end": {
+            "gmtOffset": 4.0,
+            "label": "2026-11-29",
+            "millis": 1795910400000
+          },
+          "eventStatus": {
+            "eventStatusID": 1,
+            "eventStatusName": "Scheduled"
+          },
+          "id": "399c1cb8-594b-4899-907a-05a390367251",
+          "impactPlayers": null,
+          "label": "Women's Sevens Series 2027",
+          "metadata": {},
+          "rankingsWeight": 0.0,
+          "seriesAltId": null,
+          "seriesId": null,
+          "sport": "wrs",
+          "start": {
+            "gmtOffset": 4.0,
+            "label": "2026-11-28",
+            "millis": 1795824000000
+          },
+          "teamPerformances": null,
+          "winningTeam": null
+        }
+      ],
+      "kc": null,
+      "matchAltId": "d3ed2e7a-8802-40cb-9a7f-f67e96f002b8",
+      "matchId": "d3ed2e7a-8802-40cb-9a7f-f67e96f002b8",
+      "outcome": "B",
+      "rankingsWeight": null,
+      "scores": [
+        14,
+        21
+      ],
+      "sport": "WRS",
+      "status": "C",
+      "teams": [
+        {
+          "abbreviation": "FIJ",
+          "altId": "4087c912-73d2-4214-942c-442e2d2bbe65",
+          "annotations": null,
+          "countryCode": null,
+          "id": "3936",
+          "metadata": {},
+          "name": "Fiji 7s"
+        },
+        {
+          "abbreviation": "ESP",
+          "altId": "7bb9c3f9-e0d2-4cf0-ac51-400b4610cec7",
+          "annotations": null,
+          "countryCode": null,
+          "id": "3967",
+          "metadata": {},
+          "name": "Spain 7s"
+        }
+      ],
+      "time": {
+        "gmtOffset": 4.0,
+        "label": "2026-11-29",
+        "millis": 1795936200000
+      },
+      "venue": {
+        "altId": "7615657a-9a1b-4904-a5f2-914db2453054",
+        "city": "Dubai",
+        "country": "United Arab Emirates",
+        "id": "892",
+        "name": "The Sevens Stadium"
+      },
+      "weather": null
+    },
+    {
+      "attendance": null,
+      "competition": "Women's Sevens Series 2027",
+      "description": "Match 15",
+      "eventPhase": "Cup Semi Finals",
+      "eventPhaseId": {
+        "subType": "Final",
+        "type": "Semi"
+      },
+      "events": [
+        {
+          "abbr": null,
+          "altId": "399c1cb8-594b-4899-907a-05a390367251",
+          "end": {
+            "gmtOffset": 4.0,
+            "label": "2026-11-29",
+            "millis": 1795910400000
+          },
+          "eventStatus": {
+            "eventStatusID": 1,
+            "eventStatusName": "Scheduled"
+          },
+          "id": "399c1cb8-594b-4899-907a-05a390367251",
+          "impactPlayers": null,
+          "label": "Women's Sevens Series 2027",
+          "metadata": {},
+          "rankingsWeight": 0.0,
+          "seriesAltId": null,
+          "seriesId": null,
+          "sport": "wrs",
+          "start": {
+            "gmtOffset": 4.0,
+            "label": "2026-11-28",
+            "millis": 1795824000000
+          },
+          "teamPerformances": null,
+          "winningTeam": null
+        }
+      ],
+      "kc": null,
+      "matchAltId": "b83c0ad4-05d0-4b34-adb9-884138554c34",
+      "matchId": "b83c0ad4-05d0-4b34-adb9-884138554c34",
+      "outcome": "B",
+      "rankingsWeight": null,
+      "scores": [
+        14,
+        24
+      ],
+      "sport": "WRS",
+      "status": "C",
+      "teams": [
+        {
+          "abbreviation": "AUS",
+          "altId": "3e94512e-7098-44b4-b998-0964abcfb4c1",
+          "annotations": null,
+          "countryCode": null,
+          "id": "3927",
+          "metadata": {},
+          "name": "Australia 7s"
+        },
+        {
+          "abbreviation": "JPN",
+          "altId": "6b4f0f9a-95fa-49a3-8513-002c3e85c286",
+          "annotations": null,
+          "countryCode": null,
+          "id": "3944",
+          "metadata": {},
+          "name": "Japan 7s"
+        }
+      ],
+      "time": {
+        "gmtOffset": 4.0,
+        "label": "2026-11-29",
+        "millis": 1795943520000
+      },
+      "venue": {
+        "altId": "7615657a-9a1b-4904-a5f2-914db2453054",
+        "city": "Dubai",
+        "country": "United Arab Emirates",
+        "id": "892",
+        "name": "The Sevens Stadium"
+      },
+      "weather": null
+    },
+    {
+      "attendance": null,
+      "competition": "Women's Sevens Series 2027",
+      "description": "Match 16",
+      "eventPhase": "Cup Semi Finals",
+      "eventPhaseId": {
+        "subType": "Final",
+        "type": "Semi"
+      },
+      "events": [
+        {
+          "abbr": null,
+          "altId": "399c1cb8-594b-4899-907a-05a390367251",
+          "end": {
+            "gmtOffset": 4.0,
+            "label": "2026-11-29",
+            "millis": 1795910400000
+          },
+          "eventStatus": {
+            "eventStatusID": 1,
+            "eventStatusName": "Scheduled"
+          },
+          "id": "399c1cb8-594b-4899-907a-05a390367251",
+          "impactPlayers": null,
+          "label": "Women's Sevens Series 2027",
+          "metadata": {},
+          "rankingsWeight": 0.0,
+          "seriesAltId": null,
+          "seriesId": null,
+          "sport": "wrs",
+          "start": {
+            "gmtOffset": 4.0,
+            "label": "2026-11-28",
+            "millis": 1795824000000
+          },
+          "teamPerformances": null,
+          "winningTeam": null
+        }
+      ],
+      "kc": null,
+      "matchAltId": "555f6481-ebdb-413e-bbf1-2367b0ca36e2",
+      "matchId": "555f6481-ebdb-413e-bbf1-2367b0ca36e2",
+      "outcome": "A",
+      "rankingsWeight": null,
+      "scores": [
+        24,
+        19
+      ],
+      "sport": "WRS",
+      "status": "C",
+      "teams": [
+        {
+          "abbreviation": "NZL",
+          "altId": "a2cb068c-e7d6-47c4-9cda-dcb8e997e02c",
+          "annotations": null,
+          "countryCode": null,
+          "id": "3954",
+          "metadata": {},
+          "name": "New Zealand 7s"
+        },
+        {
+          "abbreviation": "USA",
+          "altId": "cc8bb81f-30ab-4536-be0f-d57b2532d83f",
+          "annotations": null,
+          "countryCode": null,
+          "id": "3974",
+          "metadata": {},
+          "name": "USA 7s"
+        }
+      ],
+      "time": {
+        "gmtOffset": 4.0,
+        "label": "2026-11-29",
+        "millis": 1795944840000
+      },
+      "venue": {
+        "altId": "7615657a-9a1b-4904-a5f2-914db2453054",
+        "city": "Dubai",
+        "country": "United Arab Emirates",
+        "id": "892",
+        "name": "The Sevens Stadium"
+      },
+      "weather": null
+    },
+    {
+      "attendance": null,
+      "competition": "Women's Sevens Series 2027",
+      "description": "Match 17",
+      "eventPhase": "7th Place Play-Off",
+      "eventPhaseId": {
+        "subType": "7th",
+        "type": "Play-Off"
+      },
+      "events": [
+        {
+          "abbr": null,
+          "altId": "399c1cb8-594b-4899-907a-05a390367251",
+          "end": {
+            "gmtOffset": 4.0,
+            "label": "2026-11-29",
+            "millis": 1795910400000
+          },
+          "eventStatus": {
+            "eventStatusID": 1,
+            "eventStatusName": "Scheduled"
+          },
+          "id": "399c1cb8-594b-4899-907a-05a390367251",
+          "impactPlayers": null,
+          "label": "Women's Sevens Series 2027",
+          "metadata": {},
+          "rankingsWeight": 0.0,
+          "seriesAltId": null,
+          "seriesId": null,
+          "sport": "wrs",
+          "start": {
+            "gmtOffset": 4.0,
+            "label": "2026-11-28",
+            "millis": 1795824000000
+          },
+          "teamPerformances": null,
+          "winningTeam": null
+        }
+      ],
+      "kc": null,
+      "matchAltId": "61a83198-3a8b-41f9-8df9-4e039cd3d094",
+      "matchId": "61a83198-3a8b-41f9-8df9-4e039cd3d094",
+      "outcome": "A",
+      "rankingsWeight": null,
+      "scores": [
+        24,
+        12
+      ],
+      "sport": "WRS",
+      "status": "C",
+      "teams": [
+        {
+          "abbreviation": "CAN",
+          "altId": "41455e60-9f24-4c05-ae3b-99d65e12837a",
+          "annotations": null,
+          "countryCode": null,
+          "id": "3929",
+          "metadata": {},
+          "name": "Canada 7s"
+        },
+        {
+          "abbreviation": "FIJ",
+          "altId": "4087c912-73d2-4214-942c-442e2d2bbe65",
+          "annotations": null,
+          "countryCode": null,
+          "id": "3936",
+          "metadata": {},
+          "name": "Fiji 7s"
+        }
+      ],
+      "time": {
+        "gmtOffset": 4.0,
+        "label": "2026-11-29",
+        "millis": 1795951200000
+      },
+      "venue": {
+        "altId": "7615657a-9a1b-4904-a5f2-914db2453054",
+        "city": "Dubai",
+        "country": "United Arab Emirates",
+        "id": "892",
+        "name": "The Sevens Stadium"
+      },
+      "weather": null
+    },
+    {
+      "attendance": null,
+      "competition": "Women's Sevens Series 2027",
+      "description": "Match 18",
+      "eventPhase": "5th Place Play-Off",
+      "eventPhaseId": {
+        "subType": "5th",
+        "type": "Play-Off"
+      },
+      "events": [
+        {
+          "abbr": null,
+          "altId": "399c1cb8-594b-4899-907a-05a390367251",
+          "end": {
+            "gmtOffset": 4.0,
+            "label": "2026-11-29",
+            "millis": 1795910400000
+          },
+          "eventStatus": {
+            "eventStatusID": 1,
+            "eventStatusName": "Scheduled"
+          },
+          "id": "399c1cb8-594b-4899-907a-05a390367251",
+          "impactPlayers": null,
+          "label": "Women's Sevens Series 2027",
+          "metadata": {},
+          "rankingsWeight": 0.0,
+          "seriesAltId": null,
+          "seriesId": null,
+          "sport": "wrs",
+          "start": {
+            "gmtOffset": 4.0,
+            "label": "2026-11-28",
+            "millis": 1795824000000
+          },
+          "teamPerformances": null,
+          "winningTeam": null
+        }
+      ],
+      "kc": null,
+      "matchAltId": "061231ff-e36e-406c-a09b-4682a1b5e367",
+      "matchId": "061231ff-e36e-406c-a09b-4682a1b5e367",
+      "outcome": "A",
+      "rankingsWeight": null,
+      "scores": [
+        10,
+        5
+      ],
+      "sport": "WRS",
+      "status": "C",
+      "teams": [
+        {
+          "abbreviation": "FRA",
+          "altId": "a0ca71b9-4aa3-471a-9686-641b568d9233",
+          "annotations": null,
+          "countryCode": null,
+          "id": "3937",
+          "metadata": {},
+          "name": "France 7s"
+        },
+        {
+          "abbreviation": "ESP",
+          "altId": "7bb9c3f9-e0d2-4cf0-ac51-400b4610cec7",
+          "annotations": null,
+          "countryCode": null,
+          "id": "3967",
+          "metadata": {},
+          "name": "Spain 7s"
+        }
+      ],
+      "time": {
+        "gmtOffset": 4.0,
+        "label": "2026-11-29",
+        "millis": 1795956240000
+      },
+      "venue": {
+        "altId": "7615657a-9a1b-4904-a5f2-914db2453054",
+        "city": "Dubai",
+        "country": "United Arab Emirates",
+        "id": "892",
+        "name": "The Sevens Stadium"
+      },
+      "weather": null
+    },
+    {
+      "attendance": null,
+      "competition": "Women's Sevens Series 2027",
+      "description": "Match 19",
+      "eventPhase": "3rd Place Play-Off",
+      "eventPhaseId": {
+        "subType": "3rd",
+        "type": "Play-Off"
+      },
+      "events": [
+        {
+          "abbr": null,
+          "altId": "399c1cb8-594b-4899-907a-05a390367251",
+          "end": {
+            "gmtOffset": 4.0,
+            "label": "2026-11-29",
+            "millis": 1795910400000
+          },
+          "eventStatus": {
+            "eventStatusID": 1,
+            "eventStatusName": "Scheduled"
+          },
+          "id": "399c1cb8-594b-4899-907a-05a390367251",
+          "impactPlayers": null,
+          "label": "Women's Sevens Series 2027",
+          "metadata": {},
+          "rankingsWeight": 0.0,
+          "seriesAltId": null,
+          "seriesId": null,
+          "sport": "wrs",
+          "start": {
+            "gmtOffset": 4.0,
+            "label": "2026-11-28",
+            "millis": 1795824000000
+          },
+          "teamPerformances": null,
+          "winningTeam": null
+        }
+      ],
+      "kc": null,
+      "matchAltId": "da89af6a-98a3-4856-abf2-724b594f9626",
+      "matchId": "da89af6a-98a3-4856-abf2-724b594f9626",
+      "outcome": "A",
+      "rankingsWeight": null,
+      "scores": [
+        17,
+        12
+      ],
+      "sport": "WRS",
+      "status": "C",
+      "teams": [
+        {
+          "abbreviation": "AUS",
+          "altId": "3e94512e-7098-44b4-b998-0964abcfb4c1",
+          "annotations": null,
+          "countryCode": null,
+          "id": "3927",
+          "metadata": {},
+          "name": "Australia 7s"
+        },
+        {
+          "abbreviation": "USA",
+          "altId": "cc8bb81f-30ab-4536-be0f-d57b2532d83f",
+          "annotations": null,
+          "countryCode": null,
+          "id": "3974",
+          "metadata": {},
+          "name": "USA 7s"
+        }
+      ],
+      "time": {
+        "gmtOffset": 4.0,
+        "label": "2026-11-29",
+        "millis": 1795962900000
+      },
+      "venue": {
+        "altId": "7615657a-9a1b-4904-a5f2-914db2453054",
+        "city": "Dubai",
+        "country": "United Arab Emirates",
+        "id": "892",
+        "name": "The Sevens Stadium"
+      },
+      "weather": null
+    },
+    {
+      "attendance": null,
+      "competition": "Women's Sevens Series 2027",
+      "description": "Match 20",
+      "eventPhase": "Cup Final",
+      "eventPhaseId": {
+        "subType": "Final",
+        "type": "Final"
+      },
+      "events": [
+        {
+          "abbr": null,
+          "altId": "399c1cb8-594b-4899-907a-05a390367251",
+          "end": {
+            "gmtOffset": 4.0,
+            "label": "2026-11-29",
+            "millis": 1795910400000
+          },
+          "eventStatus": {
+            "eventStatusID": 1,
+            "eventStatusName": "Scheduled"
+          },
+          "id": "399c1cb8-594b-4899-907a-05a390367251",
+          "impactPlayers": null,
+          "label": "Women's Sevens Series 2027",
+          "metadata": {},
+          "rankingsWeight": 0.0,
+          "seriesAltId": null,
+          "seriesId": null,
+          "sport": "wrs",
+          "start": {
+            "gmtOffset": 4.0,
+            "label": "2026-11-28",
+            "millis": 1795824000000
+          },
+          "teamPerformances": null,
+          "winningTeam": null
+        }
+      ],
+      "kc": null,
+      "matchAltId": "2f2f6f4c-c8c3-4338-be61-c34d64040860",
+      "matchId": "2f2f6f4c-c8c3-4338-be61-c34d64040860",
+      "outcome": "B",
+      "rankingsWeight": null,
+      "scores": [
+        0,
+        27
+      ],
+      "sport": "WRS",
+      "status": "C",
+      "teams": [
+        {
+          "abbreviation": "JPN",
+          "altId": "6b4f0f9a-95fa-49a3-8513-002c3e85c286",
+          "annotations": null,
+          "countryCode": null,
+          "id": "3944",
+          "metadata": {},
+          "name": "Japan 7s"
+        },
+        {
+          "abbreviation": "NZL",
+          "altId": "a2cb068c-e7d6-47c4-9cda-dcb8e997e02c",
+          "annotations": null,
+          "countryCode": null,
+          "id": "3954",
+          "metadata": {},
+          "name": "New Zealand 7s"
+        }
+      ],
+      "time": {
+        "gmtOffset": 4.0,
+        "label": "2026-11-29",
+        "millis": 1795966500000
+      },
+      "venue": {
+        "altId": "7615657a-9a1b-4904-a5f2-914db2453054",
+        "city": "Dubai",
+        "country": "United Arab Emirates",
+        "id": "892",
+        "name": "The Sevens Stadium"
+      },
+      "weather": null
+    }
+  ]
+}

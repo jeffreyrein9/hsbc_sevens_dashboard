@@ -1,0 +1,1562 @@
+{
+  "match": {
+    "attendance": null,
+    "competition": "Women's Sevens Series 2027",
+    "description": "Match 11",
+    "eventPhase": "Pool B",
+    "eventPhaseId": {
+      "subType": "B",
+      "type": "Pool"
+    },
+    "events": [
+      {
+        "abbr": "Dubai",
+        "altId": "399c1cb8-594b-4899-907a-05a390367251",
+        "end": {
+          "gmtOffset": 4.0,
+          "label": "2026-11-29",
+          "millis": 1795910400000
+        },
+        "eventStatus": {
+          "eventStatusID": 1,
+          "eventStatusName": "Scheduled"
+        },
+        "id": "399c1cb8-594b-4899-907a-05a390367251",
+        "impactPlayers": null,
+        "label": "Women's Sevens Series 2027",
+        "metadata": {},
+        "rankingsWeight": 0.0,
+        "seriesAltId": null,
+        "seriesId": null,
+        "sport": "wrs",
+        "start": {
+          "gmtOffset": 4.0,
+          "label": "2026-11-28",
+          "millis": 1795824000000
+        },
+        "teamPerformances": null,
+        "winningTeam": null
+      }
+    ],
+    "kc": null,
+    "matchAltId": "bd783816-af40-41b6-8589-1aa54317e2f5",
+    "matchId": "bd783816-af40-41b6-8589-1aa54317e2f5",
+    "outcome": "B",
+    "rankingsWeight": null,
+    "scores": [
+      12,
+      17
+    ],
+    "sport": "wrs",
+    "status": "C",
+    "teams": [
+      {
+        "abbreviation": "CAN",
+        "altId": "41455e60-9f24-4c05-ae3b-99d65e12837a",
+        "annotations": null,
+        "countryCode": null,
+        "id": "3929",
+        "metadata": {},
+        "name": "Canada 7s"
+      },
+      {
+        "abbreviation": "JPN",
+        "altId": "6b4f0f9a-95fa-49a3-8513-002c3e85c286",
+        "annotations": null,
+        "countryCode": null,
+        "id": "3944",
+        "metadata": {},
+        "name": "Japan 7s"
+      }
+    ],
+    "time": {
+      "gmtOffset": 4.0,
+      "label": "2026-11-28",
+      "millis": 1795876200000
+    },
+    "venue": {
+      "altId": "7615657a-9a1b-4904-a5f2-914db2453054",
+      "city": "Dubai",
+      "country": "United Arab Emirates",
+      "id": "892",
+      "name": "The Sevens Stadium"
+    },
+    "weather": {
+      "matchMaxTemperature": null,
+      "matchMinTemperature": null,
+      "matchPitchConditions": null,
+      "matchWeather": null,
+      "matchWindConditions": null
+    }
+  },
+  "teamStats": [
+    {
+      "playerStats": [
+        {
+          "number": "17",
+          "player": {
+            "altId": "a91db181-0c4f-4fd0-b462-8596b1ef42b3",
+            "caps": 0,
+            "country": "Canada",
+            "dob": {
+              "gmtOffset": 0.0,
+              "label": "2004-08-01",
+              "millis": 1091318400000
+            },
+            "dod": null,
+            "firstMatch": null,
+            "gender": "F",
+            "hallOfFameInducted": null,
+            "hasBeenImpactPlayer": false,
+            "hasBeenPlayerOfFinal": false,
+            "hasLeftSquad": false,
+            "height": 0,
+            "id": "a91db181-0c4f-4fd0-b462-8596b1ef42b3",
+            "isForward": false,
+            "isPlayerOfTheMatch": false,
+            "isPlayerOfTheMatchNominee": false,
+            "isReplacement": true,
+            "lastMatch": null,
+            "maiden": null,
+            "name": {
+              "display": "Ava Van Santen",
+              "first": {
+                "known": "Ava",
+                "official": "Ava Emily"
+              },
+              "initials": "A",
+              "last": {
+                "known": "Van Santen",
+                "official": "Van Santen"
+              }
+            },
+            "nickname": null,
+            "pob": "Langley, Canada",
+            "role": "Player",
+            "weight": 0
+          },
+          "position": "NPR",
+          "positionLabel": "Non-Playing Reserve",
+          "stats": {}
+        },
+        {
+          "number": "47",
+          "player": {
+            "altId": "7a80a056-c30a-4e83-b52c-9262dd30c4a1",
+            "caps": 0,
+            "country": "Canada",
+            "dob": {
+              "gmtOffset": 0.0,
+              "label": "2002-04-22",
+              "millis": 1019433600000
+            },
+            "dod": null,
+            "firstMatch": {
+              "gmtOffset": 8.0,
+              "label": "2025-01-24",
+              "millis": 1737690240000
+            },
+            "gender": "F",
+            "hallOfFameInducted": null,
+            "hasBeenImpactPlayer": false,
+            "hasBeenPlayerOfFinal": false,
+            "hasLeftSquad": false,
+            "height": 0,
+            "id": "7a80a056-c30a-4e83-b52c-9262dd30c4a1",
+            "isForward": false,
+            "isPlayerOfTheMatch": false,
+            "isPlayerOfTheMatchNominee": false,
+            "isReplacement": true,
+            "lastMatch": {
+              "gmtOffset": 8.0,
+              "label": "2026-04-19",
+              "millis": 1776591300000
+            },
+            "maiden": null,
+            "name": {
+              "display": "Larah Wright",
+              "first": {
+                "known": "Larah",
+                "official": "Larah Ruth"
+              },
+              "initials": "LR",
+              "last": {
+                "known": "Wright",
+                "official": "Wright"
+              }
+            },
+            "nickname": null,
+            "pob": null,
+            "role": "Player",
+            "weight": 0
+          },
+          "position": "Rep",
+          "positionLabel": "Replacement",
+          "stats": {}
+        },
+        {
+          "number": "21",
+          "player": {
+            "altId": "bde9ce8b-1f4d-4986-bc57-969d5da51070",
+            "caps": 0,
+            "country": "Canada",
+            "dob": {
+              "gmtOffset": 0.0,
+              "label": "2005-12-21",
+              "millis": 1135123200000
+            },
+            "dod": null,
+            "firstMatch": {
+              "gmtOffset": 4.0,
+              "label": "2025-11-29",
+              "millis": 1764392640000
+            },
+            "gender": "F",
+            "hallOfFameInducted": null,
+            "hasBeenImpactPlayer": false,
+            "hasBeenPlayerOfFinal": false,
+            "hasLeftSquad": false,
+            "height": 0,
+            "id": "bde9ce8b-1f4d-4986-bc57-969d5da51070",
+            "isForward": false,
+            "isPlayerOfTheMatch": false,
+            "isPlayerOfTheMatchNominee": false,
+            "isReplacement": false,
+            "lastMatch": {
+              "gmtOffset": 2.0,
+              "label": "2026-06-06",
+              "millis": 1780759680000
+            },
+            "maiden": null,
+            "name": {
+              "display": "Adia Pye",
+              "first": {
+                "known": "Adia",
+                "official": "Adia Elise"
+              },
+              "initials": "AE",
+              "last": {
+                "known": "Pye",
+                "official": "Pye"
+              }
+            },
+            "nickname": null,
+            "pob": null,
+            "role": "Player",
+            "weight": 0
+          },
+          "position": "Bck",
+          "positionLabel": "Back",
+          "stats": {}
+        },
+        {
+          "number": "13",
+          "player": {
+            "altId": "9b298357-e53c-4aab-bfa5-b8c41281236c",
+            "caps": 6,
+            "country": "Canada",
+            "dob": {
+              "gmtOffset": 0.0,
+              "label": "2003-06-15",
+              "millis": 1055635200000
+            },
+            "dod": null,
+            "firstMatch": {
+              "gmtOffset": 4.0,
+              "label": "2021-11-27",
+              "millis": 1637993160000
+            },
+            "gender": "F",
+            "hallOfFameInducted": null,
+            "hasBeenImpactPlayer": false,
+            "hasBeenPlayerOfFinal": false,
+            "hasLeftSquad": false,
+            "height": 168,
+            "id": "72805",
+            "isForward": false,
+            "isPlayerOfTheMatch": false,
+            "isPlayerOfTheMatchNominee": false,
+            "isReplacement": false,
+            "lastMatch": {
+              "gmtOffset": 8.0,
+              "label": "2026-02-08",
+              "millis": 1770532500000
+            },
+            "maiden": null,
+            "name": {
+              "display": "Krissy Scurfield",
+              "first": {
+                "known": "Krissy",
+                "official": "Krista Jane"
+              },
+              "initials": "KJ",
+              "last": {
+                "known": "Scurfield",
+                "official": "Scurfield"
+              }
+            },
+            "nickname": null,
+            "pob": null,
+            "role": "Player",
+            "weight": 70
+          },
+          "position": "Bck",
+          "positionLabel": "Back",
+          "stats": {
+            "Points": 5.0,
+            "Tries": 1.0,
+            "YellowCards": 1.0
+          }
+        },
+        {
+          "number": "4",
+          "player": {
+            "altId": "1ae85130-c4f7-48c0-bc2b-84bc7ca4a6b3",
+            "caps": 0,
+            "country": "Canada",
+            "dob": {
+              "gmtOffset": 0.0,
+              "label": "1994-02-20",
+              "millis": 761702400000
+            },
+            "dod": null,
+            "firstMatch": {
+              "gmtOffset": 4.0,
+              "label": "2016-12-01",
+              "millis": 1480580520000
+            },
+            "gender": "F",
+            "hallOfFameInducted": null,
+            "hasBeenImpactPlayer": false,
+            "hasBeenPlayerOfFinal": false,
+            "hasLeftSquad": false,
+            "height": 163,
+            "id": "56656",
+            "isForward": false,
+            "isPlayerOfTheMatch": false,
+            "isPlayerOfTheMatchNominee": false,
+            "isReplacement": false,
+            "lastMatch": {
+              "gmtOffset": 2.0,
+              "label": "2026-06-07",
+              "millis": 1780841100000
+            },
+            "maiden": null,
+            "name": {
+              "display": "Breanne Nicholas",
+              "first": {
+                "known": "Breanne",
+                "official": "Breanne"
+              },
+              "initials": "B",
+              "last": {
+                "known": "Nicholas",
+                "official": "Nicholas"
+              }
+            },
+            "nickname": null,
+            "pob": null,
+            "role": "Player",
+            "weight": 65
+          },
+          "position": "Bck",
+          "positionLabel": "Back",
+          "stats": {}
+        },
+        {
+          "number": "20",
+          "player": {
+            "altId": "0f017a1e-34eb-4bbc-870b-a2e6f9943427",
+            "caps": 0,
+            "country": "Canada",
+            "dob": {
+              "gmtOffset": 0.0,
+              "label": "1999-12-02",
+              "millis": 944092800000
+            },
+            "dod": null,
+            "firstMatch": {
+              "gmtOffset": 4.0,
+              "label": "2024-11-30",
+              "millis": 1732942800000
+            },
+            "gender": "F",
+            "hallOfFameInducted": null,
+            "hasBeenImpactPlayer": false,
+            "hasBeenPlayerOfFinal": false,
+            "hasLeftSquad": false,
+            "height": 0,
+            "id": "0f017a1e-34eb-4bbc-870b-a2e6f9943427",
+            "isForward": false,
+            "isPlayerOfTheMatch": false,
+            "isPlayerOfTheMatchNominee": false,
+            "isReplacement": true,
+            "lastMatch": {
+              "gmtOffset": 2.0,
+              "label": "2024-12-08",
+              "millis": 1733666760000
+            },
+            "maiden": null,
+            "name": {
+              "display": "Maya Addai",
+              "first": {
+                "known": "Maya",
+                "official": "Maya Yaa"
+              },
+              "initials": "MY",
+              "last": {
+                "known": "Addai",
+                "official": "Addai"
+              }
+            },
+            "nickname": null,
+            "pob": null,
+            "role": "Player",
+            "weight": 0
+          },
+          "position": "Rep",
+          "positionLabel": "Replacement",
+          "stats": {}
+        },
+        {
+          "number": "22",
+          "player": {
+            "altId": "58af2856-04a3-449e-92fc-71b81b276293",
+            "caps": 13,
+            "country": "Canada",
+            "dob": {
+              "gmtOffset": 0.0,
+              "label": "1992-03-10",
+              "millis": 700185600000
+            },
+            "dod": null,
+            "firstMatch": {
+              "gmtOffset": 0.0,
+              "label": "2018-11-18",
+              "millis": 1542549600000
+            },
+            "gender": "F",
+            "hallOfFameInducted": null,
+            "hasBeenImpactPlayer": false,
+            "hasBeenPlayerOfFinal": false,
+            "hasLeftSquad": false,
+            "height": 163,
+            "id": "62185",
+            "isForward": false,
+            "isPlayerOfTheMatch": false,
+            "isPlayerOfTheMatchNominee": false,
+            "isReplacement": false,
+            "lastMatch": {
+              "gmtOffset": 8.0,
+              "label": "2026-04-19",
+              "millis": 1776575640000
+            },
+            "maiden": null,
+            "name": {
+              "display": "Sabrina Poulin",
+              "first": {
+                "known": "Sabrina",
+                "official": "Sabrina"
+              },
+              "initials": "S",
+              "last": {
+                "known": "Poulin",
+                "official": "Poulin"
+              }
+            },
+            "nickname": null,
+            "pob": "Montreal, Canada",
+            "role": "Player",
+            "weight": 65
+          },
+          "position": "Bck",
+          "positionLabel": "Back",
+          "stats": {
+            "Points": 5.0,
+            "Tries": 1.0
+          }
+        },
+        {
+          "number": "3",
+          "player": {
+            "altId": "a9841f42-f797-448b-9bcc-6ebd556bfd8d",
+            "caps": 0,
+            "country": "Canada",
+            "dob": {
+              "gmtOffset": 0.0,
+              "label": "1999-06-14",
+              "millis": 929318400000
+            },
+            "dod": null,
+            "firstMatch": {
+              "gmtOffset": 8.0,
+              "label": "2025-04-05",
+              "millis": 1743848220000
+            },
+            "gender": "F",
+            "hallOfFameInducted": null,
+            "hasBeenImpactPlayer": false,
+            "hasBeenPlayerOfFinal": false,
+            "hasLeftSquad": false,
+            "height": 0,
+            "id": "a9841f42-f797-448b-9bcc-6ebd556bfd8d",
+            "isForward": false,
+            "isPlayerOfTheMatch": false,
+            "isPlayerOfTheMatchNominee": false,
+            "isReplacement": true,
+            "lastMatch": {
+              "gmtOffset": -4.0,
+              "label": "2026-03-15",
+              "millis": 1773599280000
+            },
+            "maiden": null,
+            "name": {
+              "display": "Vanessa Chiappetta",
+              "first": {
+                "known": "Vanessa ",
+                "official": "Vanessa Teresa"
+              },
+              "initials": "VT",
+              "last": {
+                "known": "Chiappetta",
+                "official": "Chiappetta"
+              }
+            },
+            "nickname": null,
+            "pob": null,
+            "role": "Player",
+            "weight": 0
+          },
+          "position": "Rep",
+          "positionLabel": "Replacement",
+          "stats": {
+            "MissedConversions": 1.0
+          }
+        },
+        {
+          "number": "23",
+          "player": {
+            "altId": "b52935c4-7c3c-4437-8f1f-5868f7dc01c4",
+            "caps": 0,
+            "country": "Canada",
+            "dob": {
+              "gmtOffset": 0.0,
+              "label": "1999-06-12",
+              "millis": 929145600000
+            },
+            "dod": null,
+            "firstMatch": {
+              "gmtOffset": 4.0,
+              "label": "2022-12-02",
+              "millis": 1669989960000
+            },
+            "gender": "F",
+            "hallOfFameInducted": null,
+            "hasBeenImpactPlayer": false,
+            "hasBeenPlayerOfFinal": false,
+            "hasLeftSquad": false,
+            "height": 167,
+            "id": "75697",
+            "isForward": true,
+            "isPlayerOfTheMatch": false,
+            "isPlayerOfTheMatchNominee": false,
+            "isReplacement": false,
+            "lastMatch": {
+              "gmtOffset": -7.0,
+              "label": "2025-05-04",
+              "millis": 1746399900000
+            },
+            "maiden": null,
+            "name": {
+              "display": "Shalaya Valenzuela",
+              "first": {
+                "known": "Shalaya",
+                "official": "Shalaya Margaret"
+              },
+              "initials": "SM",
+              "last": {
+                "known": "Valenzuela",
+                "official": "Valenzuela"
+              }
+            },
+            "nickname": null,
+            "pob": null,
+            "role": "Player",
+            "weight": 65
+          },
+          "position": "For",
+          "positionLabel": "Forward",
+          "stats": {}
+        },
+        {
+          "number": "28",
+          "player": {
+            "altId": "75359536-32ef-44be-b69b-bcc755832f88",
+            "caps": 3,
+            "country": "Canada",
+            "dob": {
+              "gmtOffset": 0.0,
+              "label": "2001-08-25",
+              "millis": 998697600000
+            },
+            "dod": null,
+            "firstMatch": {
+              "gmtOffset": -7.0,
+              "label": "2026-04-11",
+              "millis": 1775959200000
+            },
+            "gender": "F",
+            "hallOfFameInducted": null,
+            "hasBeenImpactPlayer": false,
+            "hasBeenPlayerOfFinal": false,
+            "hasLeftSquad": false,
+            "height": 0,
+            "id": "75359536-32ef-44be-b69b-bcc755832f88",
+            "isForward": false,
+            "isPlayerOfTheMatch": false,
+            "isPlayerOfTheMatchNominee": false,
+            "isReplacement": true,
+            "lastMatch": {
+              "gmtOffset": -5.0,
+              "label": "2026-04-24",
+              "millis": 1777077000000
+            },
+            "maiden": null,
+            "name": {
+              "display": "Aurora Bowie",
+              "first": {
+                "known": "Aurora",
+                "official": "Aurora Holland"
+              },
+              "initials": "A",
+              "last": {
+                "known": "Bowie",
+                "official": "Bowie"
+              }
+            },
+            "nickname": null,
+            "pob": null,
+            "role": "Player",
+            "weight": 0
+          },
+          "position": "Rep",
+          "positionLabel": "Replacement",
+          "stats": {}
+        },
+        {
+          "number": "27",
+          "player": {
+            "altId": "8b1753d5-7eaf-4b68-9c43-09ea02d783a5",
+            "caps": 7,
+            "country": "Canada",
+            "dob": {
+              "gmtOffset": 0.0,
+              "label": "2001-08-11",
+              "millis": 997488000000
+            },
+            "dod": null,
+            "firstMatch": {
+              "gmtOffset": -5.0,
+              "label": "2026-04-17",
+              "millis": 1776464100000
+            },
+            "gender": "F",
+            "hallOfFameInducted": null,
+            "hasBeenImpactPlayer": false,
+            "hasBeenPlayerOfFinal": false,
+            "hasLeftSquad": false,
+            "height": 0,
+            "id": "8b1753d5-7eaf-4b68-9c43-09ea02d783a5",
+            "isForward": true,
+            "isPlayerOfTheMatch": false,
+            "isPlayerOfTheMatchNominee": false,
+            "isReplacement": false,
+            "lastMatch": {
+              "gmtOffset": -4.0,
+              "label": "2026-10-23",
+              "millis": 1792796400000
+            },
+            "maiden": null,
+            "name": {
+              "display": "Lizzie Gibson",
+              "first": {
+                "known": "Lizzie",
+                "official": "Elizabeth Paige"
+              },
+              "initials": "EP",
+              "last": {
+                "known": "Gibson",
+                "official": "Gibson"
+              }
+            },
+            "nickname": null,
+            "pob": "Mississauga, Canada",
+            "role": "Player",
+            "weight": 0
+          },
+          "position": "For",
+          "positionLabel": "Forward",
+          "stats": {}
+        },
+        {
+          "number": "40",
+          "player": {
+            "altId": "dfb44095-2955-49b5-a922-b0dc413b742a",
+            "caps": 31,
+            "country": "Canada",
+            "dob": {
+              "gmtOffset": 0.0,
+              "label": "2000-07-23",
+              "millis": 964310400000
+            },
+            "dod": null,
+            "firstMatch": {
+              "gmtOffset": 0.0,
+              "label": "2018-11-18",
+              "millis": 1542549600000
+            },
+            "gender": "F",
+            "hallOfFameInducted": null,
+            "hasBeenImpactPlayer": false,
+            "hasBeenPlayerOfFinal": true,
+            "hasLeftSquad": false,
+            "height": 170,
+            "id": "62178",
+            "isForward": true,
+            "isPlayerOfTheMatch": false,
+            "isPlayerOfTheMatchNominee": false,
+            "isReplacement": false,
+            "lastMatch": {
+              "gmtOffset": -4.0,
+              "label": "2026-10-23",
+              "millis": 1792796400000
+            },
+            "maiden": null,
+            "name": {
+              "display": "Taylor Perry",
+              "first": {
+                "known": "Taylor",
+                "official": "Taylor Elizabeth"
+              },
+              "initials": "TE",
+              "last": {
+                "known": "Perry",
+                "official": "Perry"
+              }
+            },
+            "nickname": null,
+            "pob": "Oakville, Canada",
+            "role": "Player",
+            "weight": 0
+          },
+          "position": "For",
+          "positionLabel": "Forward",
+          "stats": {
+            "Conversions": 1.0,
+            "Points": 2.0
+          }
+        },
+        {
+          "number": "88",
+          "player": {
+            "altId": "1369de57-9e38-47dc-bd34-b5ab4e975b88",
+            "caps": 46,
+            "country": "Canada",
+            "dob": {
+              "gmtOffset": 0.0,
+              "label": "1997-06-13",
+              "millis": 866160000000
+            },
+            "dod": null,
+            "firstMatch": {
+              "gmtOffset": 0.0,
+              "label": "2018-11-18",
+              "millis": 1542549600000
+            },
+            "gender": "F",
+            "hallOfFameInducted": null,
+            "hasBeenImpactPlayer": false,
+            "hasBeenPlayerOfFinal": false,
+            "hasLeftSquad": false,
+            "height": 175,
+            "id": "65185",
+            "isForward": false,
+            "isPlayerOfTheMatch": false,
+            "isPlayerOfTheMatchNominee": false,
+            "isReplacement": true,
+            "lastMatch": {
+              "gmtOffset": -4.0,
+              "label": "2026-10-23",
+              "millis": 1792796400000
+            },
+            "maiden": null,
+            "name": {
+              "display": "Gabrielle Senft",
+              "first": {
+                "known": "Gabrielle",
+                "official": "Gabrielle Le Jewel"
+              },
+              "initials": "G",
+              "last": {
+                "known": "Senft",
+                "official": "Senft"
+              }
+            },
+            "nickname": null,
+            "pob": "Regina, Canada",
+            "role": "Player",
+            "weight": 0
+          },
+          "position": "Rep",
+          "positionLabel": "Replacement",
+          "stats": {}
+        }
+      ],
+      "stats": {
+        "Conversions": 1.0,
+        "MissedConversions": 1.0,
+        "Points": 12.0,
+        "Tries": 2.0,
+        "YellowCards": 1.0
+      }
+    },
+    {
+      "playerStats": [
+        {
+          "number": "4",
+          "player": {
+            "altId": "04dcbefe-828b-476f-85d8-56929a2ce8a3",
+            "caps": 0,
+            "country": "Japan",
+            "dob": {
+              "gmtOffset": 0.0,
+              "label": "2000-03-15",
+              "millis": 953078400000
+            },
+            "dod": null,
+            "firstMatch": {
+              "gmtOffset": 8.0,
+              "label": "2017-04-06",
+              "millis": 1491456480000
+            },
+            "gender": "F",
+            "hallOfFameInducted": null,
+            "hasBeenImpactPlayer": false,
+            "hasBeenPlayerOfFinal": true,
+            "hasLeftSquad": false,
+            "height": 160,
+            "id": "66364",
+            "isForward": false,
+            "isPlayerOfTheMatch": false,
+            "isPlayerOfTheMatchNominee": false,
+            "isReplacement": true,
+            "lastMatch": {
+              "gmtOffset": 2.0,
+              "label": "2026-12-06",
+              "millis": 1796560920000
+            },
+            "maiden": null,
+            "name": {
+              "display": "Yume Hirano",
+              "first": {
+                "known": "Yume",
+                "official": "Yume"
+              },
+              "initials": "Y",
+              "last": {
+                "known": "Hirano",
+                "official": "Hirano"
+              }
+            },
+            "nickname": null,
+            "pob": null,
+            "role": "Player",
+            "weight": 60
+          },
+          "position": "Rep",
+          "positionLabel": "Replacement",
+          "stats": {}
+        },
+        {
+          "number": "8",
+          "player": {
+            "altId": "d23b3996-92c5-419a-878c-cb22c010e875",
+            "caps": 0,
+            "country": "Japan",
+            "dob": {
+              "gmtOffset": 0.0,
+              "label": "2001-06-23",
+              "millis": 993254400000
+            },
+            "dod": null,
+            "firstMatch": {
+              "gmtOffset": -7.0,
+              "label": "2022-04-30",
+              "millis": 1651349880000
+            },
+            "gender": "F",
+            "hallOfFameInducted": null,
+            "hasBeenImpactPlayer": false,
+            "hasBeenPlayerOfFinal": true,
+            "hasLeftSquad": false,
+            "height": 160,
+            "id": "73488",
+            "isForward": false,
+            "isPlayerOfTheMatch": false,
+            "isPlayerOfTheMatchNominee": false,
+            "isReplacement": false,
+            "lastMatch": {
+              "gmtOffset": 2.0,
+              "label": "2026-12-06",
+              "millis": 1796547120000
+            },
+            "maiden": null,
+            "name": {
+              "display": "Mayu Yoshino",
+              "first": {
+                "known": "Mayu",
+                "official": "Mayu"
+              },
+              "initials": "M",
+              "last": {
+                "known": "Yoshino",
+                "official": "Yoshino"
+              }
+            },
+            "nickname": null,
+            "pob": null,
+            "role": "Player",
+            "weight": 60
+          },
+          "position": "Bck",
+          "positionLabel": "Back",
+          "stats": {}
+        },
+        {
+          "number": "19",
+          "player": {
+            "altId": "f9ac45a1-6795-4dbd-a712-e3d8d594dc27",
+            "caps": 15,
+            "country": "Japan",
+            "dob": {
+              "gmtOffset": 0.0,
+              "label": "2005-03-06",
+              "millis": 1110067200000
+            },
+            "dod": null,
+            "firstMatch": {
+              "gmtOffset": -7.0,
+              "label": "2022-04-30",
+              "millis": 1651349880000
+            },
+            "gender": "F",
+            "hallOfFameInducted": null,
+            "hasBeenImpactPlayer": false,
+            "hasBeenPlayerOfFinal": true,
+            "hasLeftSquad": false,
+            "height": 169,
+            "id": "73486",
+            "isForward": false,
+            "isPlayerOfTheMatch": false,
+            "isPlayerOfTheMatchNominee": false,
+            "isReplacement": false,
+            "lastMatch": {
+              "gmtOffset": 1.0,
+              "label": "2025-09-07",
+              "millis": 1757242800000
+            },
+            "maiden": null,
+            "name": {
+              "display": "Misaki Matsumura",
+              "first": {
+                "known": "Misaki",
+                "official": "Misaki"
+              },
+              "initials": "M",
+              "last": {
+                "known": "Matsumura",
+                "official": "Matsumura"
+              }
+            },
+            "nickname": null,
+            "pob": null,
+            "role": "Player",
+            "weight": 0
+          },
+          "position": "Bck",
+          "positionLabel": "Back",
+          "stats": {}
+        },
+        {
+          "number": "7",
+          "player": {
+            "altId": "1ed96b4d-d7a4-42ee-8dba-fd2dc9ecfbe6",
+            "caps": 0,
+            "country": "Japan",
+            "dob": {
+              "gmtOffset": 0.0,
+              "label": "2000-05-28",
+              "millis": 959472000000
+            },
+            "dod": null,
+            "firstMatch": {
+              "gmtOffset": 9.0,
+              "label": "2021-07-29",
+              "millis": 1627549200000
+            },
+            "gender": "F",
+            "hallOfFameInducted": null,
+            "hasBeenImpactPlayer": false,
+            "hasBeenPlayerOfFinal": true,
+            "hasLeftSquad": false,
+            "height": 162,
+            "id": "71748",
+            "isForward": true,
+            "isPlayerOfTheMatch": false,
+            "isPlayerOfTheMatchNominee": false,
+            "isReplacement": false,
+            "lastMatch": {
+              "gmtOffset": 2.0,
+              "label": "2026-12-06",
+              "millis": 1796560920000
+            },
+            "maiden": null,
+            "name": {
+              "display": "Mei Ohtani",
+              "first": {
+                "known": "Mei",
+                "official": "Mei"
+              },
+              "initials": "M",
+              "last": {
+                "known": "Ohtani",
+                "official": "Ohtani"
+              }
+            },
+            "nickname": null,
+            "pob": null,
+            "role": "Player",
+            "weight": 61
+          },
+          "position": "For",
+          "positionLabel": "Forward",
+          "stats": {
+            "Points": 5.0,
+            "Tries": 1.0
+          }
+        },
+        {
+          "number": "3",
+          "player": {
+            "altId": "a4fa211b-0add-4bbb-9d99-eead5e566aac",
+            "caps": 0,
+            "country": "Japan",
+            "dob": {
+              "gmtOffset": 0.0,
+              "label": "1999-09-20",
+              "millis": 937785600000
+            },
+            "dod": null,
+            "firstMatch": {
+              "gmtOffset": 9.0,
+              "label": "2021-07-29",
+              "millis": 1627522200000
+            },
+            "gender": "F",
+            "hallOfFameInducted": null,
+            "hasBeenImpactPlayer": false,
+            "hasBeenPlayerOfFinal": true,
+            "hasLeftSquad": false,
+            "height": 164,
+            "id": "71749",
+            "isForward": true,
+            "isPlayerOfTheMatch": false,
+            "isPlayerOfTheMatchNominee": false,
+            "isReplacement": false,
+            "lastMatch": {
+              "gmtOffset": 2.0,
+              "label": "2026-12-06",
+              "millis": 1796560920000
+            },
+            "maiden": null,
+            "name": {
+              "display": "Marin Kajiki",
+              "first": {
+                "known": "Marin",
+                "official": "Marin"
+              },
+              "initials": "M",
+              "last": {
+                "known": "Kajiki",
+                "official": "Kajiki"
+              }
+            },
+            "nickname": null,
+            "pob": null,
+            "role": "Player",
+            "weight": 68
+          },
+          "position": "For",
+          "positionLabel": "Forward",
+          "stats": {}
+        },
+        {
+          "number": "1",
+          "player": {
+            "altId": "da3f3132-435d-4ad6-83ec-181390811c0f",
+            "caps": 0,
+            "country": "Japan",
+            "dob": {
+              "gmtOffset": 0.0,
+              "label": "1997-03-21",
+              "millis": 858902400000
+            },
+            "dod": null,
+            "firstMatch": {
+              "gmtOffset": -7.0,
+              "label": "2022-04-30",
+              "millis": 1651340160000
+            },
+            "gender": "F",
+            "hallOfFameInducted": null,
+            "hasBeenImpactPlayer": false,
+            "hasBeenPlayerOfFinal": true,
+            "hasLeftSquad": false,
+            "height": 167,
+            "id": "73484",
+            "isForward": true,
+            "isPlayerOfTheMatch": false,
+            "isPlayerOfTheMatchNominee": false,
+            "isReplacement": false,
+            "lastMatch": {
+              "gmtOffset": 2.0,
+              "label": "2026-12-06",
+              "millis": 1796560920000
+            },
+            "maiden": null,
+            "name": {
+              "display": "Chiaki Saegusa",
+              "first": {
+                "known": "Chiaki",
+                "official": "Chiaki"
+              },
+              "initials": "C",
+              "last": {
+                "known": "Saegusa",
+                "official": "Saegusa"
+              }
+            },
+            "nickname": null,
+            "pob": "Tokyo, Japan",
+            "role": "Player",
+            "weight": 68
+          },
+          "position": "For",
+          "positionLabel": "Forward",
+          "stats": {}
+        },
+        {
+          "number": "17",
+          "player": {
+            "altId": "deac27ee-cb21-4717-a6f3-926ea5de5bb5",
+            "caps": 16,
+            "country": "Japan",
+            "dob": {
+              "gmtOffset": 0.0,
+              "label": "2001-12-05",
+              "millis": 1007510400000
+            },
+            "dod": null,
+            "firstMatch": {
+              "gmtOffset": 8.0,
+              "label": "2019-04-04",
+              "millis": 1554344520000
+            },
+            "gender": "F",
+            "hallOfFameInducted": null,
+            "hasBeenImpactPlayer": false,
+            "hasBeenPlayerOfFinal": true,
+            "hasLeftSquad": false,
+            "height": 170,
+            "id": "66361",
+            "isForward": false,
+            "isPlayerOfTheMatch": false,
+            "isPlayerOfTheMatchNominee": false,
+            "isReplacement": true,
+            "lastMatch": {
+              "gmtOffset": 2.0,
+              "label": "2026-12-06",
+              "millis": 1796560920000
+            },
+            "maiden": null,
+            "name": {
+              "display": "Rinka Matsuda",
+              "first": {
+                "known": "Rinka",
+                "official": "Rinka"
+              },
+              "initials": "R",
+              "last": {
+                "known": "Matsuda",
+                "official": "Matsuda"
+              }
+            },
+            "nickname": null,
+            "pob": "Tokyo, Japan",
+            "role": "Player",
+            "weight": 74
+          },
+          "position": "Rep",
+          "positionLabel": "Replacement",
+          "stats": {}
+        },
+        {
+          "number": "5",
+          "player": {
+            "altId": "813cef13-872b-4a2f-b3d3-f4488c1540af",
+            "caps": 0,
+            "country": "Japan",
+            "dob": {
+              "gmtOffset": 0.0,
+              "label": "2000-03-16",
+              "millis": 953164800000
+            },
+            "dod": null,
+            "firstMatch": {
+              "gmtOffset": 4.0,
+              "label": "2022-12-02",
+              "millis": 1669958520000
+            },
+            "gender": "F",
+            "hallOfFameInducted": null,
+            "hasBeenImpactPlayer": false,
+            "hasBeenPlayerOfFinal": true,
+            "hasLeftSquad": false,
+            "height": 160,
+            "id": "75705",
+            "isForward": false,
+            "isPlayerOfTheMatch": false,
+            "isPlayerOfTheMatchNominee": false,
+            "isReplacement": false,
+            "lastMatch": {
+              "gmtOffset": 2.0,
+              "label": "2026-06-07",
+              "millis": 1780834800000
+            },
+            "maiden": null,
+            "name": {
+              "display": "Hanako Utsumi",
+              "first": {
+                "known": "Hanako",
+                "official": "Hanako"
+              },
+              "initials": "H",
+              "last": {
+                "known": "Utsumi",
+                "official": "Utsumi"
+              }
+            },
+            "nickname": null,
+            "pob": null,
+            "role": "Player",
+            "weight": 60
+          },
+          "position": "Bck",
+          "positionLabel": "Back",
+          "stats": {
+            "Points": 5.0,
+            "Tries": 1.0
+          }
+        },
+        {
+          "number": "9",
+          "player": {
+            "altId": "1ae4c2b7-5352-4eea-a481-87c4a9d70165",
+            "caps": 1,
+            "country": "Japan",
+            "dob": {
+              "gmtOffset": 0.0,
+              "label": "2002-07-15",
+              "millis": 1026691200000
+            },
+            "dod": null,
+            "firstMatch": {
+              "gmtOffset": 8.0,
+              "label": "2025-05-25",
+              "millis": 1748149200000
+            },
+            "gender": "F",
+            "hallOfFameInducted": null,
+            "hasBeenImpactPlayer": false,
+            "hasBeenPlayerOfFinal": true,
+            "hasLeftSquad": false,
+            "height": 0,
+            "id": "1ae4c2b7-5352-4eea-a481-87c4a9d70165",
+            "isForward": false,
+            "isPlayerOfTheMatch": false,
+            "isPlayerOfTheMatchNominee": false,
+            "isReplacement": true,
+            "lastMatch": {
+              "gmtOffset": 2.0,
+              "label": "2026-12-05",
+              "millis": 1796460720000
+            },
+            "maiden": null,
+            "name": {
+              "display": "Natsuki Ouchida",
+              "first": {
+                "known": "Natsuki",
+                "official": "Natsuki"
+              },
+              "initials": "N",
+              "last": {
+                "known": "Ouchida",
+                "official": "Ouchida"
+              }
+            },
+            "nickname": null,
+            "pob": null,
+            "role": "Player",
+            "weight": 0
+          },
+          "position": "Rep",
+          "positionLabel": "Replacement",
+          "stats": {}
+        },
+        {
+          "number": "12",
+          "player": {
+            "altId": "ae04fe8a-7ae9-420a-ab93-864a386cb3be",
+            "caps": 0,
+            "country": "Japan",
+            "dob": {
+              "gmtOffset": 0.0,
+              "label": "2004-08-02",
+              "millis": 1091404800000
+            },
+            "dod": null,
+            "firstMatch": {
+              "gmtOffset": -8.0,
+              "label": "2025-02-21",
+              "millis": 1740195000000
+            },
+            "gender": "F",
+            "hallOfFameInducted": null,
+            "hasBeenImpactPlayer": false,
+            "hasBeenPlayerOfFinal": true,
+            "hasLeftSquad": false,
+            "height": 0,
+            "id": "ae04fe8a-7ae9-420a-ab93-864a386cb3be",
+            "isForward": false,
+            "isPlayerOfTheMatch": false,
+            "isPlayerOfTheMatchNominee": false,
+            "isReplacement": true,
+            "lastMatch": {
+              "gmtOffset": 2.0,
+              "label": "2026-12-06",
+              "millis": 1796560920000
+            },
+            "maiden": null,
+            "name": {
+              "display": "Himawari Matsuda",
+              "first": {
+                "known": "Himawari",
+                "official": "Himawari"
+              },
+              "initials": "H",
+              "last": {
+                "known": "Matsuda",
+                "official": "Matsuda"
+              }
+            },
+            "nickname": null,
+            "pob": null,
+            "role": "Player",
+            "weight": 0
+          },
+          "position": "Rep",
+          "positionLabel": "Replacement",
+          "stats": {}
+        },
+        {
+          "number": "2",
+          "player": {
+            "altId": "91c7d31f-e94a-4a01-936a-1fdfe79ee9c5",
+            "caps": 9,
+            "country": "Japan",
+            "dob": {
+              "gmtOffset": 0.0,
+              "label": "1997-06-19",
+              "millis": 866678400000
+            },
+            "dod": null,
+            "firstMatch": {
+              "gmtOffset": 8.0,
+              "label": "2015-05-23",
+              "millis": 1432357200000
+            },
+            "gender": "F",
+            "hallOfFameInducted": null,
+            "hasBeenImpactPlayer": false,
+            "hasBeenPlayerOfFinal": true,
+            "hasLeftSquad": false,
+            "height": 154,
+            "id": "60202",
+            "isForward": false,
+            "isPlayerOfTheMatch": false,
+            "isPlayerOfTheMatchNominee": false,
+            "isReplacement": true,
+            "lastMatch": {
+              "gmtOffset": 2.0,
+              "label": "2026-12-06",
+              "millis": 1796560920000
+            },
+            "maiden": null,
+            "name": {
+              "display": "Honoka Tsutsumi",
+              "first": {
+                "known": "Honoka",
+                "official": "Honoka"
+              },
+              "initials": "H",
+              "last": {
+                "known": "Tsutsumi",
+                "official": "Tsutsumi"
+              }
+            },
+            "nickname": null,
+            "pob": null,
+            "role": "Player",
+            "weight": 56
+          },
+          "position": "NPR",
+          "positionLabel": "Non-Playing Reserve",
+          "stats": {}
+        },
+        {
+          "number": "16",
+          "player": {
+            "altId": "54daf948-f64b-4703-ac72-8b373f82037d",
+            "caps": 0,
+            "country": "Japan",
+            "dob": {
+              "gmtOffset": 0.0,
+              "label": "1994-06-21",
+              "millis": 772156800000
+            },
+            "dod": null,
+            "firstMatch": {
+              "gmtOffset": 13.0,
+              "label": "2023-01-21",
+              "millis": 1674264480000
+            },
+            "gender": "F",
+            "hallOfFameInducted": null,
+            "hasBeenImpactPlayer": false,
+            "hasBeenPlayerOfFinal": true,
+            "hasLeftSquad": false,
+            "height": 161,
+            "id": "75873",
+            "isForward": false,
+            "isPlayerOfTheMatch": false,
+            "isPlayerOfTheMatchNominee": false,
+            "isReplacement": true,
+            "lastMatch": {
+              "gmtOffset": 2.0,
+              "label": "2026-12-06",
+              "millis": 1796547120000
+            },
+            "maiden": null,
+            "name": {
+              "display": "Yukino Tsujisaki",
+              "first": {
+                "known": "Yukino",
+                "official": "Yukino"
+              },
+              "initials": "Y",
+              "last": {
+                "known": "Tsujisaki",
+                "official": "Tsujisaki"
+              }
+            },
+            "nickname": null,
+            "pob": null,
+            "role": "Player",
+            "weight": 61
+          },
+          "position": "Rep",
+          "positionLabel": "Replacement",
+          "stats": {
+            "Points": 5.0,
+            "Tries": 1.0
+          }
+        },
+        {
+          "number": "11",
+          "player": {
+            "altId": "f656b216-aa33-48a9-b513-910efae385da",
+            "caps": 0,
+            "country": "Japan",
+            "dob": {
+              "gmtOffset": 0.0,
+              "label": "2003-02-25",
+              "millis": 1046131200000
+            },
+            "dod": null,
+            "firstMatch": {
+              "gmtOffset": -4.0,
+              "label": "2022-08-12",
+              "millis": 1660316820000
+            },
+            "gender": "F",
+            "hallOfFameInducted": null,
+            "hasBeenImpactPlayer": false,
+            "hasBeenPlayerOfFinal": true,
+            "hasLeftSquad": false,
+            "height": 155,
+            "id": "74772",
+            "isForward": false,
+            "isPlayerOfTheMatch": false,
+            "isPlayerOfTheMatchNominee": false,
+            "isReplacement": false,
+            "lastMatch": {
+              "gmtOffset": 2.0,
+              "label": "2026-12-06",
+              "millis": 1796560920000
+            },
+            "maiden": null,
+            "name": {
+              "display": "Michiyo Suda",
+              "first": {
+                "known": "Michiyo",
+                "official": "Michiyo"
+              },
+              "initials": "M",
+              "last": {
+                "known": "Suda",
+                "official": "Suda"
+              }
+            },
+            "nickname": null,
+            "pob": null,
+            "role": "Player",
+            "weight": 61
+          },
+          "position": "Bck",
+          "positionLabel": "Back",
+          "stats": {
+            "Conversions": 1.0,
+            "MissedConversions": 1.0,
+            "Points": 2.0
+          }
+        }
+      ],
+      "stats": {
+        "Conversions": 1.0,
+        "MissedConversions": 1.0,
+        "Points": 17.0,
+        "Tries": 3.0
+      }
+    }
+  ]
+}
