@@ -61,3 +61,14 @@ def test_main_page_one_leg(gender, leg):
     at = run(comp="SVNS", gender=gender, leg=leg)
     if leg != "Nowhere":
         assert any(f"Final placings at {leg}" in h.value for h in at.subheader)
+
+
+def test_every_team_has_a_flag():
+    import sys
+    sys.path.insert(0, str(Path(APP).parent))
+    import data
+
+    styles = pd.read_csv(Path(APP).parent.parent / "data" / "seeds" / "team_styles.csv")
+    for code, abbr in zip(styles["country_code"], styles["abbreviation"]):
+        assert "<img class='team-flag'" in data.flag_html(code, abbr, abbr), abbr
+    assert "team-badge" in data.flag_html("", "XYZ", "Nowhere")

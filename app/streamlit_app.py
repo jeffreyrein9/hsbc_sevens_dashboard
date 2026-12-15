@@ -35,6 +35,9 @@ st.markdown(
                   position: relative; overflow: hidden;}
       .team-hero h1 {color: white; margin: 0; font-size: 2.6rem;}
       .team-hero p {margin: .2rem 0 0; opacity: .9;}
+      .team-hero .team-flag {position: absolute; right: 2rem; top: 50%; transform: translateY(-50%);
+                      height: 62%; max-width: 30%; border-radius: 6px;
+                      box-shadow: 0 4px 14px rgba(0,0,0,.35); border: 2px solid rgba(255,255,255,.9);}
       .team-hero .team-logo {position: absolute; right: 2rem; top: 50%; transform: translateY(-50%);
                       height: 78%; max-width: 30%; object-fit: contain;
                       filter: drop-shadow(0 4px 12px rgba(0,0,0,.35));}
@@ -349,8 +352,8 @@ def scorers_chart(p: pd.DataFrame, key: str, title: str, n: int = 10, badges: bo
         st.caption(f"No {label.lower()} yet.")
         return
     top["value"] = top[metric]
-    top["try_points"] = top["tries"] * 5
-    top["conversion_points"] = top["conversions"] * 2
+    top["tries_text"] = top["tries"].astype(str) + " (" + (top["tries"] * 5).astype(str) + " pts)"
+    top["cons_text"] = top["conversions"].astype(str) + " (" + (top["conversions"] * 2).astype(str) + " pts)"
     attempts = top["conversions"] + top["missed_conversions"]
     top["conv_pct"] = (top["conversions"] / attempts.where(attempts > 0)).fillna(0)
     top["label"] = top["value"].astype(str)
@@ -369,9 +372,7 @@ def scorers_chart(p: pd.DataFrame, key: str, title: str, n: int = 10, badges: bo
     x = alt.X("value:Q", axis=None, scale=alt.Scale(domain=[0, biggest * (1.2 if metric == "conversions" else 1.08)]))
     tooltip = [alt.Tooltip("player_name:N", title="Player"), alt.Tooltip("team_name:N", title="Team"),
                alt.Tooltip("points:Q", title="Points"),
-               alt.Tooltip("tries:Q", title="Tries"), alt.Tooltip("try_points:Q", title="Points from tries"),
-               alt.Tooltip("conversions:Q", title="Conversions"),
-               alt.Tooltip("conversion_points:Q", title="Points from conversions"),
+               alt.Tooltip("tries_text:N", title="Tries"), alt.Tooltip("cons_text:N", title="Conversions"),
                alt.Tooltip("conv_pct:Q", title="Conversion %", format=".0%")]
     bars = alt.Chart(top).mark_bar(cornerRadiusEnd=4, strokeWidth=1).encode(
         x=x, y=y, color=alt.Color("colour:N", scale=None), stroke=alt.Stroke("outline:N", scale=None),
@@ -472,12 +473,14 @@ def team_page(team_id: str) -> None:
     primary, secondary, logo = team_style(team)
     gender_label = "Men's" if team["gender"] == "men" else "Women's"
 
-    # Team background: a banner in the team's colours, with its logo on the right.
+    # Team background: a banner in the team's colours, with its flag on the right.
+    accent = team_colour(team_id)  # drawable on white (Fiji's white primary falls back to black)
+    hero_text = "#111827" if is_light(primary) else "#FFFFFF"
     st.markdown(
         f"<style>.team-hero {{background: linear-gradient(120deg, {primary} 0%, {secondary} 100%);}}"
+        f".team-hero h1, .team-hero p {{color: {hero_text} !important;}}"
         f"[data-testid='stButtonGroup'] button[aria-checked='true'] "
-        f"{{background: {primary}1A !important; border-color: {primary} !important; "
-        f"color: {primary if not is_light(primary) else secondary} !important;}}"
+        f"{{background: {accent}1A !important; border-color: {accent} !important; color: {secondary if is_light(accent) else accent} !important;}}"
         f"</style>",
         unsafe_allow_html=True,
     )
@@ -523,7 +526,7 @@ def team_page(team_id: str) -> None:
     players = player_stats(team_id, event_id)
     scorers_chart(players, key=f"team-{team_id}", title=f"Top scorers{where}", badges=False)
     st.subheader(f"Players{where}")
-    player_table(players, primary)
+    player_table(players, accent)
     if tournament is not None:
         st.subheader(f"Matches{where}")
         tournament_matches(team_id, event_id)
@@ -660,13 +663,21 @@ def opponent_table(team_id: str, event_id: str | None) -> None:
 
 
 def team_colour(team_id: str) -> str:
-    return team_style(teams.loc[team_id])[0] if team_id in teams.index else "#C8102E"
+    """Colour for drawing a team on a white page: its primary, or its secondary if the primary is near white."""
+    if team_id not in teams.index:
+        return "#C8102E"
+    primary, secondary, _ = team_style(teams.loc[team_id])
+    return secondary if luminance(primary) > 220 else primary
+
+
+def luminance(hex_colour: str) -> float:
+    h = hex_colour.lstrip("#")
+    r, g, b = (int(h[i:i + 2], 16) for i in (0, 2, 4))
+    return 0.299 * r + 0.587 * g + 0.114 * b
 
 
 def is_light(hex_colour: str) -> bool:
-    h = hex_colour.lstrip("#")
-    r, g, b = (int(h[i:i + 2], 16) for i in (0, 2, 4))
-    return 0.299 * r + 0.587 * g + 0.114 * b > 150
+    return luminance(hex_colour) > 150
 
 
 def ordinal(n: int) -> str:
