@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import base64
 from pathlib import Path
 
 import pandas as pd
@@ -14,7 +15,7 @@ SEEDS = ROOT / "data" / "seeds"
 COMPETITIONS = ["SVNS", "SVNS 2", "Championship"]
 GENDERS = {"Men's": "men", "Women's": "women"}
 CHAMPIONSHIP_DATE = "April 2027"
-FLAG_URL = "https://flagcdn.com/w640/{code}.png"
+LOGOS = Path(__file__).resolve().parent / "logos"
 
 
 def _read(name: str, **kwargs) -> pd.DataFrame:
@@ -38,10 +39,18 @@ def load() -> dict[str, pd.DataFrame]:
     return d
 
 
-def team_style(team: pd.Series) -> tuple[str, str, str | None]:
-    """Primary colour, secondary colour and flag URL for a team row."""
+def team_style(team: pd.Series) -> tuple[str, str, str]:
+    """Primary colour, secondary colour, and an <img> or badge HTML for the team's logo."""
     primary = team.get("primary_color") if isinstance(team.get("primary_color"), str) else "#1F2937"
     secondary = team.get("secondary_color") if isinstance(team.get("secondary_color"), str) else "#6B7280"
-    code = team.get("country_code")
-    flag = FLAG_URL.format(code=code) if isinstance(code, str) else None
-    return primary, secondary, flag
+    return primary, secondary, logo_html(str(team.get("abbreviation", "")), str(team.get("short_name", "")))
+
+
+def logo_html(abbreviation: str, name: str) -> str:
+    """The team's logo from app/logos/ if there is one, otherwise a badge with its abbreviation."""
+    for ext, mime in ((".svg", "image/svg+xml"), (".png", "image/png")):
+        path = LOGOS / f"{abbreviation}{ext}"
+        if path.exists():
+            data = base64.b64encode(path.read_bytes()).decode("ascii")
+            return f"<img class='team-logo' src='data:{mime};base64,{data}' alt='{name} logo'>"
+    return f"<div class='team-badge' aria-label='{name}'>{abbreviation}</div>"

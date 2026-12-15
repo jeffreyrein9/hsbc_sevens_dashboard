@@ -27,8 +27,14 @@ st.markdown(
                   position: relative; overflow: hidden;}
       .team-hero h1 {color: white; margin: 0; font-size: 2.6rem;}
       .team-hero p {margin: .2rem 0 0; opacity: .9;}
-      .team-hero img {position: absolute; right: 1.5rem; top: 50%; transform: translateY(-50%);
-                      height: 70%; border-radius: 6px; box-shadow: 0 4px 16px rgba(0,0,0,.3);}
+      .team-hero .team-logo {position: absolute; right: 2rem; top: 50%; transform: translateY(-50%);
+                      height: 78%; max-width: 30%; object-fit: contain;
+                      filter: drop-shadow(0 4px 12px rgba(0,0,0,.35));}
+      .team-hero .team-badge {position: absolute; right: 2rem; top: 50%; transform: translateY(-50%);
+                      width: 104px; height: 104px; border-radius: 50%; display: flex;
+                      align-items: center; justify-content: center; font-weight: 700; font-size: 1.7rem;
+                      letter-spacing: .05em; color: white; border: 3px solid rgba(255,255,255,.85);
+                      background: rgba(255,255,255,.12);}
       .footnote {color: #6B7280; font-size: .8rem;}
     </style>
     """,
@@ -233,20 +239,12 @@ def team_page(team_id: str) -> None:
             back_to_main()
         return
     team = teams.loc[team_id]
-    primary, secondary, flag = team_style(team)
+    primary, secondary, logo = team_style(team)
     gender_label = "Men's" if team["gender"] == "men" else "Women's"
 
-    # Team background: the team's colours, with the flag faded across the page.
-    flag_layer = f", url('{flag}') center / cover fixed" if flag else ""
+    # Team background: a banner in the team's colours, with its logo on the right.
     st.markdown(
-        f"""
-        <style>
-          .stApp {{
-            background: linear-gradient(rgba(255,255,255,.90), rgba(255,255,255,.93)){flag_layer};
-          }}
-          .team-hero {{background: linear-gradient(120deg, {primary} 0%, {secondary} 100%);}}
-        </style>
-        """,
+        f"<style>.team-hero {{background: linear-gradient(120deg, {primary} 0%, {secondary} 100%);}}</style>",
         unsafe_allow_html=True,
     )
 
@@ -258,10 +256,9 @@ def team_page(team_id: str) -> None:
     comp = row["competition"].iloc[0] if not row.empty else "SVNS"
     position = row["series_position"].iloc[0] if not row.empty else None
     pos_text = f"Series position: {int(position)}" if pd.notna(position) else "Series position: -"
-    flag_img = f"<img src='{flag}' alt='{team['short_name']} flag'>" if flag else ""
     st.markdown(
         f"<div class='team-hero'><h1>{team['short_name']}</h1>"
-        f"<p>{gender_label} · {comp} · {pos_text}</p>{flag_img}</div>",
+        f"<p>{gender_label} · {comp} · {pos_text}</p>{logo}</div>",
         unsafe_allow_html=True,
     )
 
@@ -352,6 +349,6 @@ else:
 st.markdown(
     "<p class='footnote'>Data: World Rugby's public API behind svns.com, refreshed daily. "
     "An independent portfolio project, not affiliated with World Rugby or HSBC. "
-    "Flags from flagcdn.com.</p>",
+    "Team names and emblems belong to their national unions.</p>",
     unsafe_allow_html=True,
 )

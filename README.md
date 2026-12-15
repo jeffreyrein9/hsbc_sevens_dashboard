@@ -63,8 +63,8 @@ streamlit run app/streamlit_app.py      # from the repo root, opens http://local
   - **Standings:** top 3 at each tournament, a medal table, and the series table with points per tournament, W-L and points difference
   - **Point leaders:** every player's matches, starts, points, tries, conversions and conversion %, sortable by any column, with search, team and minimum-points filters
   - **Results:** every match of a chosen tournament
-- **Team pages:** click a team, or a player's row, to open the team's page. It's styled in the team's colours with its flag in the background, and shows key numbers, finishing places, players, record against each opponent and results. Links are shareable, e.g. `?team=2413`.
-- Team colours and flag codes live in `data/seeds/team_styles.csv`.
+- **Team pages:** click a team, or a player's row, to open the team's page. It has a banner in the team's colours with its logo (from `app/logos/`, or a badge with the abbreviation until one is added), and shows key numbers, finishing places, players, record against each opponent and results. Links are shareable, e.g. `?team=2413`.
+- Team colours live in `data/seeds/team_styles.csv`. To add logos, see `app/logos/README.md`.
 
 **Deploying (free):** on [Streamlit Community Cloud](https://share.streamlit.io), choose **Create app**, pick this repo and branch `main`, and set the main file to `app/streamlit_app.py`. It redeploys on every push, including the daily data commit.
 

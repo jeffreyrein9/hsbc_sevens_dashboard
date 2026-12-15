@@ -41,3 +41,15 @@ def test_every_team_page():
 def test_unknown_team():
     at = run(team="does-not-exist")
     assert at.error
+
+
+def test_logo_file_used_when_present(tmp_path, monkeypatch):
+    import sys
+    sys.path.insert(0, str(Path(APP).parent))
+    import data
+
+    monkeypatch.setattr(data, "LOGOS", tmp_path)
+    assert "team-badge" in data.logo_html("NZL", "New Zealand")
+    (tmp_path / "NZL.svg").write_text("<svg xmlns='http://www.w3.org/2000/svg'/>")
+    html = data.logo_html("NZL", "New Zealand")
+    assert "<img" in html and "image/svg+xml" in html
