@@ -457,20 +457,37 @@ def scorers_chart(p: pd.DataFrame, key: str, title: str, n: int = 10, badges: bo
                alt.Tooltip("points:Q", title="Points"),
                alt.Tooltip("tries_text:N", title="Tries"), alt.Tooltip("cons_text:N", title="Conversions"),
                alt.Tooltip("conv_text:N", title="Conversion %")]
-    bars = alt.Chart(top).mark_bar(cornerRadiusEnd=4, strokeWidth=1).encode(
+    # Every layer gets its own click selection, so a click on the bar, the total or the badge
+    # opens the player page.
+    picks = [alt.selection_point(fields=["player_id"], name=f"pick{i}") for i in range(4)]
+    bars = alt.Chart(top).mark_bar(cornerRadiusEnd=4, strokeWidth=1, cursor="pointer").encode(
         x=x, y=y, color=alt.Color("colour:N", scale=None), stroke=alt.Stroke("outline:N", scale=None),
-        tooltip=tooltip)
-    totals = alt.Chart(top).mark_text(align="left", dx=6, fontWeight="bold", fontSize=12).encode(
-        x=x, y=y, text="label:N", tooltip=tooltip)
+        tooltip=tooltip).add_params(picks[0])
+    totals = alt.Chart(top).mark_text(align="left", dx=6, fontWeight="bold", fontSize=12, cursor="pointer").encode(
+        x=x, y=y, text="label:N", tooltip=tooltip).add_params(picks[1])
     with_logo = top[top["logo"].notna()]
     without = top[top["logo"].isna()]
-    badge_text = alt.Chart(without).mark_text(align="left", dx=6, fontWeight="bold", fontSize=11).encode(
-        x=alt.datum(0), y=y, text="abbreviation:N", color=alt.Color("text_colour:N", scale=None), tooltip=tooltip)
-    logos = alt.Chart(with_logo).mark_image(width=20, height=20, align="left").encode(
-        x=alt.datum(0), y=y, url="logo:N", tooltip=tooltip)
+    badge_text = alt.Chart(without).mark_text(align="left", dx=6, fontWeight="bold", fontSize=11,
+                                              cursor="pointer").encode(
+        x=alt.datum(0), y=y, text="abbreviation:N", color=alt.Color("text_colour:N", scale=None),
+        tooltip=tooltip).add_params(picks[2])
+    logos = alt.Chart(with_logo).mark_image(width=20, height=20, align="left", cursor="pointer").encode(
+        x=alt.datum(0), y=y, url="logo:N", tooltip=tooltip).add_params(picks[3])
     layers = [bars, totals, badge_text, logos] if badges else [bars, totals]
     chart = alt.layer(*layers).properties(height=alt.Step(30)).configure_view(stroke=None)
-    st.altair_chart(chart, width="stretch")
+    chart_key = f"scorers-{key}-{metric}"
+
+    def open_player() -> None:
+        state = st.session_state.get(chart_key)
+        selection = state.selection if state else {}
+        for name in ("pick0", "pick1", "pick2", "pick3"):
+            picked = selection.get(name) or []
+            if picked and picked[0].get("player_id"):
+                st.query_params["player"] = str(picked[0]["player_id"])
+                return
+
+    st.altair_chart(chart, width="stretch", on_select=open_player, key=chart_key)
+    st.caption("Click a bar to open the player's page.")
 
 
 def results_tab(comp: str, gender: str, leg: str, event_id: str | None) -> None:
