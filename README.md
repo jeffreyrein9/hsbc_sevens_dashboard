@@ -3,7 +3,7 @@
 An end-to-end data project on the HSBC SVNS rugby sevens series: men's and women's, SVNS and SVNS 2.
 A daily pipeline pulls match data, models it with dbt and DuckDB, and feeds two dashboards: Streamlit and Tableau Public.
 
-> Status: **Phase 2 of 6, ingest.** The dashboards come in later phases.
+> Status: **Phase 3 of 6, data models.** Ingest and dbt models are running daily. The dashboards come next.
 
 ## What the dashboards show
 
@@ -27,6 +27,61 @@ svns.com JSON API ──► Python ingest ──► raw JSON ──► DuckDB + 
 | Dashboards | Streamlit, Tableau Public (through Google Sheets) |
 | Orchestration | GitHub Actions, daily at 06:00 UTC |
 
+## Data model
+
+dbt builds everything from the raw JSON, in two layers. Staging models flatten the API responses, and the marts feed the dashboards.
+
+| Model | Grain | Used for |
+| --- | --- | --- |
+| `dim_team` | team (men's and women's ids differ) | names, abbreviations |
+| `dim_player` | player | name, team, position, bio |
+| `fact_match` | match | results, tournament context |
+| `fact_team_match` | team × match (each match twice, once from each side) | team pages |
+| `fact_player_match` | player × match (whole matchday squad) | player stats |
+| `mart_standings` | team × competition × season | standings, with W-L, points difference and medals |
+| `mart_player_leaders` | player × competition × season | sortable point leaders |
+| `mart_head_to_head` | team × opponent | opponent summaries |
+| `mart_finishes` | team × tournament (every team's finishing place) | podium strip, medal table, team finishing history |
+
+There are 44 dbt tests: unique and not-null keys, plus data checks such as:
+- a player's points equal 5 per try + 2 per conversion (+ 3 per penalty or drop goal)
+- the stats feed's team points match the official scoreline
+- players' points add up to their team's score
+- every team at a finished tournament gets exactly one place, numbered 1 to n with no gaps
+- finishing places agree with the official series points (a better finish never earns fewer points)
+
+The marts are exported to sorted CSVs in `data/marts/`, and the dashboards read those.
+
+## Browse and query the tables
+
+### On GitHub, with no setup
+
+The final tables are committed as CSVs in [`data/marts/`](data/marts), refreshed every day. Click any file and GitHub shows it as a searchable table. On a pull request, go to **Files changed**, then open a CSV's **⋯** menu and pick **View file**.
+
+### Locally, with SQL
+
+1. Clone the repo, for example with GitHub Desktop: **File > Clone repository**.
+2. Open a terminal in the repo folder, then set up Python and build the database:
+   ```bash
+   python -m venv .venv
+   .venv\Scripts\activate          # Windows (macOS/Linux: source .venv/bin/activate)
+   pip install -r requirements.txt
+   dbt build --project-dir dbt --profiles-dir dbt
+   ```
+   This creates `data/svns.duckdb`, which isn't committed, from the raw JSON in `data/raw/`. It runs all the tests too.
+3. Install the DuckDB command-line tool (v1.2.1 or newer):
+   - Windows: `winget install DuckDB.cli`
+   - macOS: `brew install duckdb`
+4. Open the database in DuckDB's local UI, a SQL notebook in your browser:
+   ```bash
+   duckdb data/svns.duckdb -ui
+   ```
+   It opens at `http://localhost:4213`. The tables are in the `marts` and `staging` schemas, for example:
+   ```sql
+   select * from marts.mart_standings where competition = 'SVNS' order by gender, series_position;
+   ```
+5. Close the UI (Ctrl+C in the terminal) before running `dbt build` again, since DuckDB lets only one program write to the file at a time.
+
 ## Idempotent by design
 
 Running the pipeline twice changes nothing the second time, and CI checks for this on every run.
@@ -45,7 +100,11 @@ python -m venv .venv && source .venv/bin/activate   # Windows: .venv\Scripts\act
 pip install -r requirements.txt
 python -m pytest tests -q        # unit tests, no network
 python -m ingest.fetch           # pulls every event listed in data/seeds/events.csv
+dbt build --project-dir dbt --profiles-dir dbt   # models + tests -> data/svns.duckdb
+python -m transform.export_marts                 # marts -> data/marts/*.csv
 ```
+
+Run every command from the repo root.
 
 When a new tournament is published, add its event IDs to `data/seeds/events.csv`.
 

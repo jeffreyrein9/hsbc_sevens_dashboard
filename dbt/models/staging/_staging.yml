@@ -1,0 +1,22 @@
+version: 2
+
+models:
+  - name: stg_matches
+    columns:
+      - name: match_id
+        tests: [unique, not_null]
+      - name: event_id
+        tests:
+          - relationships: {to: ref('stg_events'), field: event_id}
+  - name: stg_team_match_stats
+    tests:
+      - unique_combo:
+          columns: [match_id, team_id]
+  - name: stg_player_match_stats
+    tests:
+      - unique_combo:
+          columns: [match_id, player_id]
+  - name: stg_squads
+    tests:
+      - unique_combo:
+          columns: [match_id, player_id]

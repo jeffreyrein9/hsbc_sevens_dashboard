@@ -1,0 +1,7 @@
+svns:
+  target: dev
+  outputs:
+    dev:
+      type: duckdb
+      path: data/svns.duckdb
+      threads: 4

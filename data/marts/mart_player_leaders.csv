@@ -1,0 +1,224 @@
+season,competition,gender,player_id,player_name,team_id,team_name,abbreviation,position,matches,points,tries,conversions,missed_conversions,conversion_rate,yellow_cards,red_cards
+2027,SVNS,men,03d9722c-8270-4ed7-ac84-2d0aab585689,Juan Patricio Batac,2408,Argentina,ARG,Back,10,5,1,0,1,0.0,0,0
+2027,SVNS,men,05e9da07-4dbd-48d5-9d7f-e18da3be6c86,Fletcher Morgan,2416,New Zealand,NZL,Injured,10,0,0,0,0,,0,0
+2027,SVNS,men,0632fb25-fabd-4edb-a3e7-6cd5c0681ab2,Aquino Savenaca,2413,Fiji,FIJ,Back,10,5,1,0,0,,0,0
+2027,SVNS,men,083c54f3-cf5a-41fa-864b-f0a7ce5621b5,Orrin Bizer,2422,USA,USA,Forward,10,25,5,0,0,,0,0
+2027,SVNS,men,0b0e853b-6053-46b9-8f26-e06d9c346147,Luciano Gonzalez,2408,Argentina,ARG,Forward,10,60,12,0,0,,1,0
+2027,SVNS,men,0ca49467-5a77-43e2-957e-91ca58e44cf3,Henry Hutchison,2409,Australia,AUS,Forward,10,20,4,0,0,,2,0
+2027,SVNS,men,0cb29da3-2e25-4409-86e9-1ea37f9cba24,Asier Perez,3913,Spain,ESP,Forward,5,0,0,0,0,,0,0
+2027,SVNS,men,0f829d36-8f40-4289-806d-3bb850bc725d,Adam Channel,2422,USA,USA,Forward,10,5,1,0,0,,0,0
+2027,SVNS,men,1141be89-503e-4b10-a8af-75e2029e8fab,Porter Goodrum,2422,USA,USA,Replacement,10,8,0,4,3,0.571,1,0
+2027,SVNS,men,1269e860-a4e9-419d-8f09-eb2ac87c57a6,Paulin Riva,2414,France,FRA,Back,10,6,0,3,6,0.333,1,0
+2027,SVNS,men,12e40832-fe1c-43f3-a097-3390c986f984,Bradley Tocker,2416,New Zealand,NZL,Forward,10,5,1,0,0,,0,0
+2027,SVNS,men,157b74ed-79d4-471c-b05a-4efbfafc3e26,Grant de Jager,2420,South Africa,RSA,Replacement,10,15,3,0,0,,0,0
+2027,SVNS,men,16a27282-8582-43e9-bba2-c26a68ec8907,Harry Wilson,2409,Australia,AUS,Forward,10,15,3,0,0,,0,0
+2027,SVNS,men,18a81d52-36bb-4138-b3f3-63057f21a21b,Brady Rush,2416,New Zealand,NZL,Back,10,5,1,0,0,,0,0
+2027,SVNS,men,1b093eea-5b11-47a6-b0ff-911440da01b3,Andrew Knewstubb,2416,New Zealand,NZL,Replacement,10,11,1,3,3,0.5,0,0
+2027,SVNS,men,1bfa63f2-7a92-4ad4-a1bc-633833a0da83,Kavekini Tanivanuakula,2413,Fiji,FIJ,Forward,10,10,2,0,0,,0,0
+2027,SVNS,men,204c6c56-76b1-4170-8b2b-38cbba1abcb9,Stephen Parez Edo Martin ,2414,France,FRA,Replacement,10,35,3,10,1,0.909,1,0
+2027,SVNS,men,21c96a50-cf5d-4869-a001-2bfd5110fead,Nathan Lawson,2409,Australia,AUS,Forward,10,0,0,0,0,,1,0
+2027,SVNS,men,2af26f02-cb60-403b-98d1-d0d706ae20cd,Martiniano Arrieta,2408,Argentina,ARG,Replacement,10,10,2,0,0,,0,0
+2027,SVNS,men,2af299d9-54d5-462c-86e7-34277f8dde62,Grady Forbes,2416,New Zealand,NZL,Forward,10,20,4,0,0,,1,0
+2027,SVNS,men,2bab4544-00c3-48d4-9ea8-7df593ce6d10,Gino Cupido,2420,South Africa,RSA,Injured,5,10,2,0,0,,0,0
+2027,SVNS,men,2c0ede0f-6209-4f66-be3e-ee390601242f,Will Chevalier,2422,USA,USA,Back,10,12,2,1,1,0.5,0,0
+2027,SVNS,men,2d25f2ee-604f-4f46-8861-0beff5f71b1c,Dane Mitchell,2409,Australia,AUS,Replacement,10,0,0,0,0,,0,0
+2027,SVNS,men,30ee5919-e6ad-4d42-b748-a2b70516f900,Josep Serres,3913,Spain,ESP,Forward,10,5,1,0,0,,0,0
+2027,SVNS,men,32e509f0-2d12-4c1c-9412-71f3d7c0d04f,Arthur Mathiron,2414,France,FRA,Back,5,10,2,0,0,,0,0
+2027,SVNS,men,37e65cce-f373-4047-8a14-afb2fa0fd6c3,Antoine Zeghdar,2414,France,FRA,Injured,10,5,1,0,0,,0,0
+2027,SVNS,men,3fe75930-13e7-49a0-a67a-29564a2528e3,Nathan Gould,2422,USA,USA,Non-Playing Reserve,5,0,0,0,0,,0,0
+2027,SVNS,men,408fb22d-6133-484e-9562-42ca72655425,Viwa Naduvalo,2413,Fiji,FIJ,Replacement,10,34,6,2,1,0.667,0,0
+2027,SVNS,men,458eb6eb-4781-418c-b7c2-f49999553932,Santiago Castro,2408,Argentina,ARG,Non-Playing Reserve,5,0,0,0,0,,0,0
+2027,SVNS,men,48ab799f-0b41-4db0-a679-80b02e16a910,JC Mars,2420,South Africa,RSA,Replacement,10,0,0,0,0,,0,0
+2027,SVNS,men,48b4dd04-3673-42ac-9f11-115f3a0155b4,Riley Williams,2416,New Zealand,NZL,Replacement,10,13,1,4,1,0.8,0,0
+2027,SVNS,men,495c0b62-c6d5-4b2b-b218-cb04266ed75e,Eric Wills,2422,USA,USA,Replacement,5,0,0,0,0,,1,0
+2027,SVNS,men,4d65ec45-948f-4f83-a6c7-6c283383da32,Rand Santos,2422,USA,USA,Back,10,17,3,1,4,0.2,0,0
+2027,SVNS,men,4efe8df1-600b-4e83-b984-95c9a8e36af6,Bailey Roberts-Lintmeijer,2409,Australia,AUS,Replacement,10,5,1,0,0,,0,0
+2027,SVNS,men,510960a0-f453-411d-8afc-6da9a148ad1b,Hugo Carriere,3913,Spain,ESP,Replacement,10,0,0,0,0,,0,0
+2027,SVNS,men,55748748-ba1e-4fb2-a870-98bb2c567ccc,Zain Davids,2420,South Africa,RSA,Forward,10,5,1,0,0,,0,0
+2027,SVNS,men,55d349a6-2d3e-4708-a5d8-bf2eed3a87c8,Lucas Lacamp,2422,USA,USA,Back,10,35,5,5,5,0.5,1,0
+2027,SVNS,men,5c0dc05c-da8c-403d-87e1-d3a3d226ace4,Marcus Tupuola,2422,USA,USA,Replacement,10,5,1,0,1,0.0,0,0
+2027,SVNS,men,5d4540d7-8f28-489e-bd0f-44b443716293,James McGregor,2409,Australia,AUS,Back,10,11,1,3,6,0.333,0,0
+2027,SVNS,men,5ed3fcc5-0d58-4fac-ba06-aa554abb93eb,Steve Tomasin,2422,USA,USA,Forward,10,5,1,0,1,0.0,0,0
+2027,SVNS,men,648cbaff-2fd6-4238-9705-39bed1d99802,Juan Ramos,3913,Spain,ESP,Injured,10,10,0,5,5,0.5,0,0
+2027,SVNS,men,6631e4c8-e864-453b-b336-66a61fe0820d,Gabriel Rocaries,3913,Spain,ESP,Replacement,10,15,3,0,0,,0,0
+2027,SVNS,men,68c5b8b4-f5e0-40a7-b8ee-f072e7f0c12e,Filipe Sauturaga,2413,Fiji,FIJ,Injured,10,11,1,3,1,0.75,0,0
+2027,SVNS,men,6ab456d1-a792-4de0-afd2-0434ae1581cb,Sebastiaan Jobb,2420,South Africa,RSA,Back,10,25,5,0,0,,1,0
+2027,SVNS,men,6eacd0b4-afc3-4f25-a993-5e09c8e25187,Gregorio Perez Pardo,2408,Argentina,ARG,Replacement,10,0,0,0,0,,0,0
+2027,SVNS,men,7234af93-ad69-4ff4-ab0d-aef9768230f1,Santino Zangara,2408,Argentina,ARG,Forward,10,10,2,0,0,,0,0
+2027,SVNS,men,733a51f6-0724-4b74-845c-c03d9eef5a5b,Pol Pla,3913,Spain,ESP,Non-Playing Reserve,5,0,0,0,0,,0,0
+2027,SVNS,men,756802fa-cb80-4c49-8fbe-1cfeaf8d3b7c,Liam Delamare,2414,France,FRA,Forward,10,15,3,0,0,,0,0
+2027,SVNS,men,75c9e54a-1b92-4ed2-ba57-4953e8e13373,Diego Miranda,2414,France,FRA,Injured,5,0,0,0,0,,0,0
+2027,SVNS,men,75d9b309-e417-4be8-b246-74fdfd0c6d68,Santiago Mare,2408,Argentina,ARG,Back,10,7,1,1,0,1.0,0,0
+2027,SVNS,men,7d4457f0-2623-4ff7-ab7e-c73d9f773a72,Brayden Neilson,2416,New Zealand,NZL,Injured,10,5,1,0,0,,0,0
+2027,SVNS,men,7f22e9ab-0b42-4691-97cf-a9b9bdb7b98c,Quewin Nortje,2420,South Africa,RSA,Back,10,35,7,0,0,,0,0
+2027,SVNS,men,806dbdfd-cca1-435d-8e9b-c18478e18409,Joe Webber,2416,New Zealand,NZL,Back,10,25,5,0,0,,1,0
+2027,SVNS,men,821e876f-e1a8-4e5b-a45d-ed19b716eaca,Tristan Leyds,2420,South Africa,RSA,Injured,5,2,0,1,0,1.0,0,0
+2027,SVNS,men,83271d65-4ff1-4b1c-b7eb-0c131e72688e,Jorge Garreta,3913,Spain,ESP,Replacement,5,0,0,0,0,,0,0
+2027,SVNS,men,83c0e804-6c24-44e4-aded-067a594ef663,Hoani Bosmorin,2414,France,FRA,Back,10,45,9,0,0,,0,0
+2027,SVNS,men,84013010-18a1-4067-89d6-3ccc5e3216ee,Joaquin Pellandini,2408,Argentina,ARG,Non-Playing Reserve,5,2,0,1,0,1.0,0,0
+2027,SVNS,men,85eb1ffb-93e9-4243-9059-a30e75836308,Ronald Brown,2420,South Africa,RSA,Replacement,5,16,2,3,1,0.75,0,0
+2027,SVNS,men,8731242c-925e-46ff-80ae-6e37f59cd6fa,Waisake Salabiau,2416,New Zealand,NZL,Replacement,10,10,2,0,0,,0,0
+2027,SVNS,men,87ea9950-d7a7-4c85-8bb4-66be8a143fdd,Ricardo Duarttee,2420,South Africa,RSA,Back,10,52,4,16,7,0.696,0,0
+2027,SVNS,men,8f5cc1a8-0ee8-4845-8346-ae6ee2185e7f,Ryan Santos,2422,USA,USA,Replacement,10,10,2,0,0,,1,0
+2027,SVNS,men,90249312-0a84-4e98-8d1a-2263492b7db4,Telmo Fisher Obieta,3913,Spain,ESP,Back,5,5,1,0,0,,0,0
+2027,SVNS,men,90c0c3f1-1e8f-4d6d-9b9d-b599f5b01d0b,Matteo Graziano,2408,Argentina,ARG,Forward,10,30,6,0,0,,0,0
+2027,SVNS,men,923b8966-73d0-4086-b731-5a727b11ace6,Javier Lopez De Haro,3913,Spain,ESP,Replacement,10,10,0,5,0,1.0,0,0
+2027,SVNS,men,98a01bda-fadd-47a1-9e05-e246c890120a,Charly Mignot,2414,France,FRA,Forward,10,5,1,0,0,,0,0
+2027,SVNS,men,9aa07fe0-1611-49c8-a454-f341aecf054b,Francisco Calello,2408,Argentina,ARG,Replacement,10,7,1,1,0,1.0,0,0
+2027,SVNS,men,9ac647ed-03af-44fb-91be-75c5b8b4c795,Christie Grobbelaar,2420,South Africa,RSA,Forward,10,25,5,0,0,,0,0
+2027,SVNS,men,9e129e53-1183-4236-85ff-f662077b1ed1,Siviwe Soyizwapi,2420,South Africa,RSA,Replacement,5,5,1,0,0,,0,1
+2027,SVNS,men,a085ec49-a160-4716-abab-1dbfd73e472c,Enahemo Artaud,2414,France,FRA,Back,10,30,4,5,3,0.625,0,0
+2027,SVNS,men,a3c7b624-9837-4119-bbde-e98d0d0c62ca,Soumaila Camara,2414,France,FRA,Replacement,10,5,1,0,0,,0,0
+2027,SVNS,men,a3e41b19-78b4-4505-878b-17d49aedae6a,Santiago Alvarez,2408,Argentina,ARG,Replacement,10,0,0,0,0,,1,0
+2027,SVNS,men,a5e3adac-1a1f-4099-a685-dadf000ab74f,Joseva Talacolo,2413,Fiji,FIJ,Forward,10,25,5,0,0,,1,0
+2027,SVNS,men,a7aaf09a-6280-47f1-bcdb-e363f55e4eb5,Corbin Smith,2422,USA,USA,Back,10,5,1,0,0,,0,0
+2027,SVNS,men,a8e95298-b2e2-4ea2-89e7-4ede8a342d14,Van Reenen Kruger,2420,South Africa,RSA,Replacement,10,10,2,0,0,,0,0
+2027,SVNS,men,aa15d30f-a6df-4e18-801f-9cb82ff95b40,Maurice Longbottom,2409,Australia,AUS,Injured,10,25,3,5,4,0.556,0,0
+2027,SVNS,men,b1ce26cb-73a8-4997-9ab9-853c043ad81d,Iowane Teba,2413,Fiji,FIJ,Back,10,33,3,9,7,0.563,0,0
+2027,SVNS,men,b37a83ac-5676-4a27-ad2d-b6d3f7fb4c4f,Tucker Trickey,2422,USA,USA,Replacement,10,0,0,0,0,,0,0
+2027,SVNS,men,b47b3a42-a351-44ec-bcf0-146dfed7dec5,Enrique Bolinches,3913,Spain,ESP,Forward,10,10,2,0,0,,0,0
+2027,SVNS,men,b4f19123-9271-4587-b1d3-7202e0600848,Tira Wilagi,2413,Fiji,FIJ,Replacement,10,10,2,0,0,,0,0
+2027,SVNS,men,b50085ea-945c-4672-9136-5cc3261696e4,Ben Dalton,2409,Australia,AUS,Replacement,10,0,0,0,0,,0,0
+2027,SVNS,men,b5ff99c8-077e-463e-913a-0e4ed5cedef4,Jordan Sepho,2414,France,FRA,Forward,10,10,2,0,0,,0,0
+2027,SVNS,men,bb33cccc-def1-42f8-a5ef-62bbc54ee2df,Josselin Bouhier,2414,France,FRA,Injured,5,5,1,0,0,,0,0
+2027,SVNS,men,bf1a1a2d-5c2f-494d-96c1-7f08e6bd6575,Impi Visser,2420,South Africa,RSA,Replacement,5,0,0,0,0,,0,0
+2027,SVNS,men,bf298028-a218-405d-bd8b-0ca72f79ec8b,Akuila Rokolisoa,2416,New Zealand,NZL,Back,10,37,3,11,6,0.647,0,0
+2027,SVNS,men,c09360c8-c030-4cce-928c-210d45cda79b,Anton Legorburu Anso,3913,Spain,ESP,Back,10,15,3,0,0,,0,0
+2027,SVNS,men,c1c3ea9a-0c13-439a-a9f8-26f000e49543,Denzel Samoa,2409,Australia,AUS,Back,10,5,1,0,0,,1,0
+2027,SVNS,men,c3d7a1a8-ce71-487e-90fa-fe522bf27abf,Malacchi Esdale,2422,USA,USA,Replacement,10,25,5,0,0,,1,0
+2027,SVNS,men,c7b8eac7-13cc-4f0a-9608-5d18b2a4f6e2,Vilimone Raiqiso,2413,Fiji,FIJ,Forward,10,5,1,0,0,,0,0
+2027,SVNS,men,c7d7aa5c-4585-47a0-ae7c-8473b0a3d7ba,Sebastian Dubuc,2408,Argentina,ARG,Replacement,10,15,3,0,0,,0,0
+2027,SVNS,men,c81c8b4c-d8c5-4bb9-abd6-c0689a656808,James Turner,2409,Australia,AUS,Back,10,35,7,0,0,,0,0
+2027,SVNS,men,cdd19f96-d2fe-43ae-a9b5-8b1778313402,Francisco Cosculluela,3913,Spain,ESP,Back,10,0,0,0,1,0.0,0,0
+2027,SVNS,men,ced977e6-84c9-4f5b-b52d-6cea3efa77a4,Sofai Notoa-Tipo,2416,New Zealand,NZL,Replacement,10,21,3,3,0,1.0,0,0
+2027,SVNS,men,d0fe6973-58cf-4825-b5a1-20103c03aea4,Manu Moreno,3913,Spain,ESP,Replacement,10,20,4,0,0,,1,0
+2027,SVNS,men,d1c6c8bb-caaa-430d-87df-c97364c5cd68,Ali Dabo,2414,France,FRA,Replacement,10,10,2,0,0,,0,0
+2027,SVNS,men,d1db8888-fae8-4781-9d71-e98a0b0fdb23,George Bose,2413,Fiji,FIJ,Replacement,10,25,5,0,0,,0,0
+2027,SVNS,men,d20409e5-d0eb-4a1e-bdba-230818547ce2,Luca Mignot,2414,France,FRA,Replacement,10,6,0,3,0,1.0,1,0
+2027,SVNS,men,d69e5d9b-61b0-48fa-a1be-29bfe193fb28,Joe Quere Karaba,2414,France,FRA,Replacement,5,5,1,0,0,,1,0
+2027,SVNS,men,d908a7cc-90d4-409f-afaa-317d7fa6c044,Beau Morrison,2409,Australia,AUS,Replacement,10,0,0,0,0,,0,0
+2027,SVNS,men,d96c7bb0-e2dd-4910-af59-6a6a52f00821,Ethan Mcfarland,2409,Australia,AUS,Replacement,10,10,2,0,0,,0,0
+2027,SVNS,men,deca0069-2b9a-4189-b2d3-532b4ab389f6,Chayse Geros,2409,Australia,AUS,Back,10,9,1,2,3,0.4,0,0
+2027,SVNS,men,df392905-ed56-41cc-88e8-4bb8caa38753,Ryan Oosthuizen,2420,South Africa,RSA,Forward,10,10,2,0,0,,0,0
+2027,SVNS,men,dfd3bddc-ccf4-469a-9066-4d518467a6a3,Jayden Keelan,2416,New Zealand,NZL,Back,10,25,5,0,0,,0,0
+2027,SVNS,men,e1143437-1241-4b52-8fbc-e0d7f265eca7,Selvyn Davids,2420,South Africa,RSA,Back,10,15,3,0,4,0.0,0,0
+2027,SVNS,men,e3442723-7f9e-4b01-b7e9-10fd7177e301,Sanaila Daliga,2413,Fiji,FIJ,Back,10,11,1,3,1,0.75,0,0
+2027,SVNS,men,e550aef4-bc12-417b-a75b-a0df1a0bd20d,Marcos Moneta,2408,Argentina,ARG,Back,10,32,6,1,0,1.0,0,0
+2027,SVNS,men,eaa87e9b-eab1-46b8-bbb9-b61ee5a0bceb,Saimone Qeleca,2413,Fiji,FIJ,Back,10,10,2,0,0,,0,0
+2027,SVNS,men,f16d47a5-6527-4430-bde2-12d3e33ac113,Akuila Dranivotua,2413,Fiji,FIJ,Replacement,10,25,5,0,0,,0,0
+2027,SVNS,men,f3e2c5ef-d7a7-489c-b0a0-e7bdea9f3af2,Sione Molia,2416,New Zealand,NZL,Forward,10,20,4,0,0,,1,0
+2027,SVNS,men,f3f91f8d-ea1c-49b1-9232-7cdc4c238073,Dewald Human,2420,South Africa,RSA,Injured,5,10,0,5,1,0.833,0,0
+2027,SVNS,men,f6d5c861-80a3-41de-ba39-669fdf5345d4,Douglas Daveta,2413,Fiji,FIJ,Non-Playing Reserve,10,14,2,2,7,0.222,0,0
+2027,SVNS,men,f99d1d35-be19-493c-91fb-08d3c0aca02e,Santiago Vera Feld,2408,Argentina,ARG,Back,10,56,2,23,8,0.742,0,0
+2027,SVNS,men,fa6a0b74-07b9-49e6-9ddb-a1a7c1004c2c,Martin Sorreluz Uria,3913,Spain,ESP,Back,10,0,0,0,0,,0,0
+2027,SVNS,men,fa82e70f-2e4b-4f71-83ec-09c5415c8921,Alejandro Laforga,3913,Spain,ESP,Back,10,10,2,0,0,,0,0
+2027,SVNS,women,0211633b-78a5-43ea-b1b1-0fca182bc447,Ariana Ramsey,3974,USA,USA,Non-Playing Reserve,10,5,1,0,0,,4,1
+2027,SVNS,women,0309473e-4f6d-4bd7-8996-f00bbb38feb2,Jaymie Kolose,3954,New Zealand,NZL,Replacement,10,17,3,1,0,1.0,0,0
+2027,SVNS,women,0368649c-2ad2-43ca-a0e1-164f9b334fe7,Maria Garcia,3967,Spain,ESP,Injured,10,0,0,0,0,,0,0
+2027,SVNS,women,03970446-a0d2-4125-80ac-b8039a0d19ad,Hana Nagata,3944,Japan,JPN,Back,5,0,0,0,1,0.0,0,0
+2027,SVNS,women,04dcbefe-828b-476f-85d8-56929a2ce8a3,Yume Hirano,3944,Japan,JPN,Replacement,10,26,4,3,1,0.75,0,0
+2027,SVNS,women,09062735-1183-4ede-9461-9395d29264f3,Chloe Jacquet,3937,France,FRA,Back,10,25,3,5,5,0.5,0,0
+2027,SVNS,women,0e0f0cdf-0949-4afd-a7f1-4e778a86473a,Renee Holmes,3954,New Zealand,NZL,Back,10,6,0,3,5,0.375,0,0
+2027,SVNS,women,0f017a1e-34eb-4bbc-870b-a2e6f9943427,Maya Addai,3929,Canada,CAN,Replacement,10,30,6,0,0,,0,0
+2027,SVNS,women,10e15b34-62ff-423f-8c0a-b382f15a7d56,Alena Saili,3954,New Zealand,NZL,Replacement,10,10,2,0,0,,0,0
+2027,SVNS,women,12334703-dfc0-4c20-98a7-5b54cba304fd,Sesenieli Donu,3936,Fiji,FIJ,Forward,10,0,0,0,0,,0,0
+2027,SVNS,women,1369de57-9e38-47dc-bd34-b5ab4e975b88,Gabrielle Senft,3929,Canada,CAN,Replacement,10,0,0,0,0,,0,0
+2027,SVNS,women,19811dac-4b65-42db-9060-20a7a9d9d679,Garance Merle,3937,France,FRA,Injured,5,0,0,0,0,,0,0
+2027,SVNS,women,1ae4c2b7-5352-4eea-a481-87c4a9d70165,Natsuki Ouchida,3944,Japan,JPN,Non-Playing Reserve,10,5,1,0,0,,0,0
+2027,SVNS,women,1ae85130-c4f7-48c0-bc2b-84bc7ca4a6b3,Breanne Nicholas,3929,Canada,CAN,Back,10,12,2,1,2,0.333,0,0
+2027,SVNS,women,1ed96b4d-d7a4-42ee-8dba-fd2dc9ecfbe6,Mei Ohtani,3944,Japan,JPN,Back,10,20,4,0,0,,1,0
+2027,SVNS,women,20248358-a946-430c-a74c-77394db86df8,Maddison Levi,3927,Australia,AUS,Back,10,50,10,0,0,,1,0
+2027,SVNS,women,2597b9e5-cb84-4f49-995f-a9adb0d8e02c,Lou Noel,3937,France,FRA,Non-Playing Reserve,10,5,1,0,0,,0,0
+2027,SVNS,women,2e05fd8a-1c64-481f-8eda-a20e88625c36,Teagan Levi,3927,Australia,AUS,Back,10,30,4,5,4,0.556,0,0
+2027,SVNS,women,2f795aec-60e8-4cd5-a3d9-2fed180fda17,Olive Watherston,3954,New Zealand,NZL,Replacement,10,5,1,0,0,,1,0
+2027,SVNS,women,31ea5744-4037-4116-a3a3-ba3191bcaeb8,Charlie Gauyat,3937,France,FRA,Replacement,5,4,0,2,0,1.0,0,0
+2027,SVNS,women,327bfc6e-b501-4f1d-9be5-64cb3c05bb8a,Amahli Hala,3927,Australia,AUS,Replacement,10,7,1,1,0,1.0,0,0
+2027,SVNS,women,35423312-1417-4b7d-96cf-7979e74e8aac,Kavanah Lene,3954,New Zealand,NZL,Forward,10,35,7,0,0,,1,0
+2027,SVNS,women,37f500ec-a021-4977-bd38-6905e6dc348a,Amelia Whitaker,3927,Australia,AUS,Non-Playing Reserve,10,5,1,0,0,,0,0
+2027,SVNS,women,3990bc98-b2c3-490e-b3ec-2d04c9e4327f,Sereana Vulaono,3974,USA,USA,Replacement,10,15,3,0,0,,0,0
+2027,SVNS,women,3b3ed238-a67c-482b-854c-02f79e158ac9,Kaylen Thomas,3974,USA,USA,Back,10,40,8,0,0,,0,0
+2027,SVNS,women,3c6ac0a6-4f4b-4898-b93f-d6d416b04d63,Sammy Sullivan,3974,USA,USA,Forward,10,25,5,0,0,,0,0
+2027,SVNS,women,406c3d9e-034f-4dbb-9738-2aa23b4654cb,Kayla Canett,3974,USA,USA,Back,10,31,1,13,5,0.722,0,0
+2027,SVNS,women,4119adaa-83d8-42a3-b60f-2ede5c5647c5,Lilou Graciet,3937,France,FRA,Back,10,5,1,0,1,0.0,0,0
+2027,SVNS,women,483d994c-a447-4c94-bf3b-19daff2df772,Kahli Henwood,3927,Australia,AUS,Forward,10,2,0,1,0,1.0,0,0
+2027,SVNS,women,491a06cb-98bc-4f62-94cc-8c5234aaa797,Carmen Miranda Miralles,3967,Spain,ESP,Replacement,10,6,0,3,3,0.5,0,0
+2027,SVNS,women,49e851ed-373b-4b2d-9ca7-c550deea63d9,Sarah Levy,3974,USA,USA,Replacement,10,0,0,0,0,,0,0
+2027,SVNS,women,54daf948-f64b-4703-ac72-8b373f82037d,Yukino Tsujisaki,3944,Japan,JPN,Replacement,10,5,1,0,0,,0,0
+2027,SVNS,women,5866d6dc-1d5d-4bfa-ae29-a8641e65158e,Martina Serrano,3967,Spain,ESP,Forward,10,2,0,1,0,1.0,0,0
+2027,SVNS,women,58af2856-04a3-449e-92fc-71b81b276293,Sabrina Poulin,3929,Canada,CAN,Replacement,5,10,2,0,0,,1,0
+2027,SVNS,women,5a7974c4-0d7c-4fe1-ba0e-b95d2fe7bf06,Leire Aguilar,3967,Spain,ESP,Back,10,5,1,0,1,0.0,0,0
+2027,SVNS,women,5cbbf470-273e-4c9b-a3dc-112b85410b19,Ana Maria Naimasi,3936,Fiji,FIJ,Replacement,10,10,0,5,5,0.5,1,0
+2027,SVNS,women,611c38ef-4a68-4a0d-ad0e-e02980169705,Harura Yamada,3944,Japan,JPN,Replacement,5,10,2,0,0,,0,0
+2027,SVNS,women,622d91a6-5a71-41ed-9c22-57a54c36c0d7,Lea Trollier,3937,France,FRA,Forward,10,5,1,0,0,,0,0
+2027,SVNS,women,6ac1b04f-0139-4560-8343-47a119eedc27,Ilona Maher,3974,USA,USA,Non-Playing Reserve,5,15,3,0,0,,0,0
+2027,SVNS,women,6d391385-7e82-4cb4-b6fb-835a14872599,Claudia Perez Perez,3967,Spain,ESP,Replacement,10,5,1,0,0,,0,0
+2027,SVNS,women,6e5e1aea-933e-4d39-a699-4315bc9b8427,Faustine Piscicelli,3937,France,FRA,Replacement,10,0,0,0,0,,0,0
+2027,SVNS,women,7108bdfc-7213-48ab-abb7-8373a10c81ed,Isabella Nasser,3927,Australia,AUS,Forward,10,20,4,0,0,,0,0
+2027,SVNS,women,73decd6d-3380-4d86-9877-2f5257876e8e,Ashley Cowdrey,3974,USA,USA,Back,10,4,0,2,1,0.667,0,0
+2027,SVNS,women,75359536-32ef-44be-b69b-bcc755832f88,Aurora Bowie,3929,Canada,CAN,Injured,10,5,1,0,0,,0,0
+2027,SVNS,women,75a05a7e-ba2f-4591-a8ba-d24714a26b2e,Olivia Newsome,3929,Canada,CAN,Replacement,5,2,0,1,0,1.0,0,0
+2027,SVNS,women,765cc9dd-427b-49fc-9fbb-d0dd8a2de07d,Katelyn Vahaakolo,3954,New Zealand,NZL,Non-Playing Reserve,10,5,1,0,0,,0,0
+2027,SVNS,women,76795e4c-2818-460a-9584-fdc6938417f4,Hawa Tounkara,3937,France,FRA,Back,10,10,2,0,0,,0,0
+2027,SVNS,women,7837d04b-cc1c-4de1-bae2-9ddfa9d804aa,Reapi Ulunisau,3936,Fiji,FIJ,Back,10,30,4,5,2,0.714,0,0
+2027,SVNS,women,797619f6-7161-4bac-a301-aa0f6f1ff4f5,Fane Tausinga,3974,USA,USA,Forward,5,0,0,0,0,,1,0
+2027,SVNS,women,7a80a056-c30a-4e83-b52c-9262dd30c4a1,Larah Wright,3929,Canada,CAN,Replacement,10,5,1,0,0,,0,0
+2027,SVNS,women,7bcbd9f9-6ca9-40d1-9456-2db2a8e7eade,Manaia Nuku,3954,New Zealand,NZL,Back,10,28,2,9,6,0.6,0,0
+2027,SVNS,women,7d68d0e2-e958-4983-b712-c4cd72f0280d,Atelaite Buna Ralivanawa,3936,Fiji,FIJ,Injured,5,20,4,0,0,,0,0
+2027,SVNS,women,7d992e78-6cc4-4fc0-869b-a4ba4535c740,Jimena Blanco-Hortiguera,3967,Spain,ESP,Injured,10,5,1,0,2,0.0,0,0
+2027,SVNS,women,813cef13-872b-4a2f-b3d3-f4488c1540af,Hanako Utsumi,3944,Japan,JPN,Non-Playing Reserve,5,11,1,3,1,0.75,0,0
+2027,SVNS,women,827516e7-951e-4faa-a617-f30a53f2f18c,Jazmin Felix-Hotham,3954,New Zealand,NZL,Back,10,20,4,0,0,,0,0
+2027,SVNS,women,872f1b79-9566-4932-92f1-52c5f40225e1,Kaitlin Shave ,3927,Australia,AUS,Replacement,10,20,4,0,0,,0,0
+2027,SVNS,women,87d5bf4a-5c61-4047-b747-3e6b72deef8e,Heidi Dennis,3927,Australia,AUS,Forward,10,10,2,0,0,,0,0
+2027,SVNS,women,8b1753d5-7eaf-4b68-9c43-09ea02d783a5,Lizzie Gibson,3929,Canada,CAN,Forward,10,5,1,0,0,,0,0
+2027,SVNS,women,8ce56c50-4b98-4133-9da8-20e46af235c6,Sariah Ibarra,3974,USA,USA,Replacement,10,22,2,6,6,0.5,0,0
+2027,SVNS,women,8db87a12-95d7-4e33-bc68-e9264ef57989,Kelerayani Luvu,3936,Fiji,FIJ,Back,10,9,1,2,1,0.667,0,0
+2027,SVNS,women,91c7d31f-e94a-4a01-936a-1fdfe79ee9c5,Honoka Tsutsumi,3944,Japan,JPN,Back,10,10,2,0,0,,0,0
+2027,SVNS,women,97267ad8-e59c-4148-b9b5-779216c1012a,Laisani Moceisawana,3936,Fiji,FIJ,Replacement,10,0,0,0,0,,1,0
+2027,SVNS,women,9a296b2d-fd10-4ae4-be07-fde8b0cc23be,Kelly Arbey,3937,France,FRA,Replacement,10,22,2,6,2,0.75,1,0
+2027,SVNS,women,9b298357-e53c-4aab-bfa5-b8c41281236c,Krissy Scurfield,3929,Canada,CAN,Non-Playing Reserve,10,5,1,0,0,,2,0
+2027,SVNS,women,9c04d5ce-a033-489b-a55f-addb6610f973,Rachel Strasdas,3974,USA,USA,Forward,10,0,0,0,0,,0,0
+2027,SVNS,women,a11bdf80-4d39-47f1-8e67-56c24e06b89c,Kiiahla Duff,3927,Australia,AUS,Replacement,5,0,0,0,0,,0,0
+2027,SVNS,women,a4fa211b-0add-4bbb-9d99-eead5e566aac,Marin Kajiki,3944,Japan,JPN,Forward,10,10,2,0,0,,0,0
+2027,SVNS,women,a6126569-36c5-4f6f-9277-8c1fe279360c,Risi Pouri-Lane,3954,New Zealand,NZL,Forward,10,32,2,11,3,0.786,0,0
+2027,SVNS,women,a91db181-0c4f-4fd0-b462-8596b1ef42b3,Ava Van Santen,3929,Canada,CAN,Back,10,30,6,0,0,,0,0
+2027,SVNS,women,a9841f42-f797-448b-9bcc-6ebd556bfd8d,Vanessa Chiappetta,3929,Canada,CAN,Back,10,17,1,6,10,0.375,0,0
+2027,SVNS,women,a9f90214-1281-43d7-8e40-d73db1dbb7ba,Paula Requena,3967,Spain,ESP,Back,10,5,1,0,0,,0,0
+2027,SVNS,women,ae04fe8a-7ae9-420a-ab93-864a386cb3be,Himawari Matsuda,3944,Japan,JPN,Forward,10,15,3,0,0,,0,0
+2027,SVNS,women,ae6e557c-ec6c-49ef-92e5-f53dab8a959f,Alana Tregouet,3937,France,FRA,Replacement,10,0,0,0,0,,1,0
+2027,SVNS,women,b293ff03-4698-4032-b333-b39a58322779,Merewairita Neivosa,3936,Fiji,FIJ,Forward,10,25,5,0,0,,0,0
+2027,SVNS,women,b52935c4-7c3c-4437-8f1f-5868f7dc01c4,Shalaya Valenzuela,3929,Canada,CAN,Forward,10,5,1,0,0,,1,0
+2027,SVNS,women,b75704c1-e714-4f2d-85cf-cb40cfe66562,Alycia Christiaens,3937,France,FRA,Replacement,10,35,5,5,1,0.833,0,0
+2027,SVNS,women,b90bf7e4-237b-426f-8f28-94cece0d477d,Varanisese Qoro,3936,Fiji,FIJ,Replacement,10,10,2,0,0,,0,0
+2027,SVNS,women,bc22884e-6606-4a4d-a3c0-05379dfee4f7,Kristi Kirshe,3974,USA,USA,Replacement,10,20,4,0,0,,0,0
+2027,SVNS,women,bde9ce8b-1f4d-4986-bc57-969d5da51070,Adia Pye,3929,Canada,CAN,Back,10,30,6,0,0,,0,0
+2027,SVNS,women,bf704922-f468-4d05-b656-62ca70916eb0,Alysia Lefau-Fakaosilea,3927,Australia,AUS,Back,10,20,4,0,0,,0,0
+2027,SVNS,women,c05e5f5a-234f-43cf-aa71-f1bf25cc9498,Bienne Terita,3927,Australia,AUS,Replacement,10,10,2,0,0,,0,0
+2027,SVNS,women,c088a4ed-7820-4149-937e-23489bb30624,Mahina Paul,3954,New Zealand,NZL,Replacement,10,5,1,0,0,,0,0
+2027,SVNS,women,c3bc0460-d900-4e51-9ef0-6a94340aa12a,Su Adegoke,3974,USA,USA,Back,10,20,4,0,0,,0,0
+2027,SVNS,women,c6165435-5a31-4d3d-a20b-823579c5f0e5,Regan Chapman,3936,Fiji,FIJ,Replacement,10,0,0,0,0,,0,0
+2027,SVNS,women,cb0b533c-0a1e-4d4f-814b-d29d510eb151,Maia Davis,3954,New Zealand,NZL,Replacement,10,4,0,2,3,0.4,0,0
+2027,SVNS,women,cb1809af-63a9-442a-b13b-98762f51bd06,Rhani Hagan,3927,Australia,AUS,Replacement,5,10,2,0,0,,0,0
+2027,SVNS,women,cd89f5ef-f9f8-4275-a4a9-d8b874f522e2,Tia Hinds,3927,Australia,AUS,Back,10,41,3,13,9,0.591,0,0
+2027,SVNS,women,d23b3996-92c5-419a-878c-cb22c010e875,Mayu Yoshino,3944,Japan,JPN,Replacement,10,5,1,0,0,,0,0
+2027,SVNS,women,d289dea2-5e75-40ec-8810-cacbcb0b35b3,Aelig Tregouet,3937,France,FRA,Forward,10,25,5,0,0,,1,0
+2027,SVNS,women,da3f3132-435d-4ad6-83ec-181390811c0f,Chiaki Saegusa,3944,Japan,JPN,Forward,10,0,0,0,0,,0,0
+2027,SVNS,women,deac27ee-cb21-4717-a6f3-926ea5de5bb5,Rinka Matsuda,3944,Japan,JPN,Replacement,10,25,5,0,0,,0,0
+2027,SVNS,women,dfb44095-2955-49b5-a922-b0dc413b742a,Taylor Perry,3929,Canada,CAN,Forward,10,27,3,6,5,0.545,0,0
+2027,SVNS,women,e1715eb3-8cfd-48c5-951d-6dea6cfe17b8,Ruby Nicholas,3927,Australia,AUS,Replacement,10,30,4,5,3,0.625,0,0
+2027,SVNS,women,e554a076-6999-4794-9632-7fb4bc710cac,Marta Cantabrana,3967,Spain,ESP,Back,10,17,3,1,2,0.333,0,0
+2027,SVNS,women,e5d2f977-2014-48db-a0f8-6e7b6b7405fa,Mere Vocevoce,3936,Fiji,FIJ,Back,10,25,5,0,0,,1,0
+2027,SVNS,women,e5efa7bc-116c-484c-a8ce-20f6ee679f3b,Carmen Nwatu,3967,Spain,ESP,Replacement,10,0,0,0,0,,0,0
+2027,SVNS,women,e60c3c11-cc4d-44a0-98d0-1877a7372515,Lili Dezou,3937,France,FRA,Forward,10,12,2,1,0,1.0,1,0
+2027,SVNS,women,e7763784-a060-4894-98eb-f05c60f23d0d,Mariama Tandiang,3937,France,FRA,Back,10,30,6,0,0,,0,0
+2027,SVNS,women,e79d8a60-5c24-4e21-b059-67abe552e18b,Ametsa Ulibarri,3967,Spain,ESP,Replacement,10,15,3,0,0,,0,0
+2027,SVNS,women,e7c708b1-cb02-4c98-9817-af5bf69eeb9b,Maria Del Mar Molina,3967,Spain,ESP,Forward,10,5,1,0,0,,1,0
+2027,SVNS,women,e8dbbf20-e3b9-4fe0-a2b4-4d4e526c711d,Kelsey Teneti,3954,New Zealand,NZL,Back,10,55,11,0,0,,1,0
+2027,SVNS,women,ea7f5944-7236-4d4f-8851-14585dad0976,Jorja Miller,3954,New Zealand,NZL,Forward,10,65,13,0,2,0.0,0,0
+2027,SVNS,women,eae7ef51-ae8e-4ecd-998a-6bc77676b24b,Marta Fresno,3967,Spain,ESP,Forward,10,0,0,0,0,,1,0
+2027,SVNS,women,f11fab33-2c75-422c-90a0-473f085161a1,Abril Camacho Ruiz,3967,Spain,ESP,Back,10,10,2,0,0,,0,0
+2027,SVNS,women,f656b216-aa33-48a9-b513-910efae385da,Michiyo Suda,3944,Japan,JPN,Back,10,18,0,9,6,0.6,1,0
+2027,SVNS,women,f6b7b46d-798c-4f4b-9836-1dcaaef8f459,Adi Salote Nailolo,3936,Fiji,FIJ,Forward,10,40,8,0,0,,1,0
+2027,SVNS,women,f947141f-49a7-41cf-bd53-8b49ba30d56e,Ivi Talei Savu,3936,Fiji,FIJ,Replacement,10,5,1,0,0,,0,0
+2027,SVNS,women,f95bad07-b87a-4005-b9cd-3e9d4684d7d1,Autumn Czaplicki,3974,USA,USA,Replacement,10,10,2,0,0,,0,0
+2027,SVNS,women,f9ac45a1-6795-4dbd-a712-e3d8d594dc27,Misaki Matsumura,3944,Japan,JPN,Back,5,2,0,1,1,0.5,0,0
+2027,SVNS,women,fc5ac6e9-448c-4843-a1bb-b5cdab53b1e9,Mariana Talatoka,3936,Fiji,FIJ,Back,10,54,6,12,4,0.75,0,0
