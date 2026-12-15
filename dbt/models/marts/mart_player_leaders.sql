@@ -11,6 +11,7 @@ select
     p.position,
     count(*) filter (where f.is_in_matchday_squad)  as matches,
     count(*) filter (where f.is_starter)            as starts,
+    count(*) filter (where f.played_status = 'Came on') as confirmed_sub_appearances,
     sum(f.points)::integer                                   as points,
     sum(f.tries)::integer                                    as tries,
     sum(f.conversions)::integer                              as conversions,
