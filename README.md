@@ -3,7 +3,7 @@
 An end-to-end data project on the HSBC SVNS rugby sevens series: men's and women's, SVNS and SVNS 2.
 A daily pipeline pulls match data, models it with dbt and DuckDB, and feeds two dashboards: Streamlit and Tableau Public.
 
-> Status: **Phase 3 of 6, data models.** Ingest and dbt models are running daily. The dashboards come next.
+> Status: **Phase 4 of 6, Streamlit dashboard.** Ingest, dbt models and the Streamlit app are done. Tableau Public is next.
 
 ## What the dashboards show
 
@@ -43,14 +43,30 @@ dbt builds everything from the raw JSON, in two layers. Staging models flatten t
 | `mart_head_to_head` | team × opponent | opponent summaries |
 | `mart_finishes` | team × tournament (every team's finishing place) | podium strip, medal table, team finishing history |
 
-There are 44 dbt tests: unique and not-null keys, plus data checks such as:
+There are 45 dbt tests: unique and not-null keys, plus data checks such as:
 - a player's points equal 5 per try + 2 per conversion (+ 3 per penalty or drop goal)
 - the stats feed's team points match the official scoreline
 - players' points add up to their team's score
 - every team at a finished tournament gets exactly one place, numbered 1 to n with no gaps
 - finishing places agree with the official series points (a better finish never earns fewer points)
+- anyone who scored was in the matchday squad
 
 The marts are exported to sorted CSVs in `data/marts/`, and the dashboards read those.
+
+## Streamlit dashboard
+
+```bash
+streamlit run app/streamlit_app.py      # from the repo root, opens http://localhost:8501
+```
+
+- **Main page:** Competition (SVNS / SVNS 2 / Championship) and Men's / Women's filters, then three tabs:
+  - **Standings:** top 3 at each tournament, a medal table, and the series table with points per tournament, W-L and points difference
+  - **Point leaders:** every player's matches, starts, points, tries, conversions and conversion %, sortable by any column, with search, team and minimum-points filters
+  - **Results:** every match of a chosen tournament
+- **Team pages:** click a team, or a player's row, to open the team's page. It's styled in the team's colours with its flag in the background, and shows key numbers, finishing places, players, record against each opponent and results. Links are shareable, e.g. `?team=2413`.
+- Team colours and flag codes live in `data/seeds/team_styles.csv`.
+
+**Deploying (free):** on [Streamlit Community Cloud](https://share.streamlit.io), choose **Create app**, pick this repo and branch `main`, and set the main file to `app/streamlit_app.py`. It redeploys on every push, including the daily data commit.
 
 ## Browse and query the tables
 

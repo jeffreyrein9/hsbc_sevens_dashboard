@@ -1,4 +1,5 @@
--- One row per player in a matchday squad, with their scoring (zeros if they didn't score).
+-- One row per player listed for a match, with their scoring (zeros if they didn't score).
+-- The list includes non-playing reserves and injured players, so use is_in_matchday_squad to count appearances.
 select
     sq.match_id,
     sq.player_id,
@@ -13,6 +14,8 @@ select
     sq.position,
     sq.shirt_number,
     sq.is_replacement,
+    sq.position in ('Forward', 'Back', 'Replacement')  as is_in_matchday_squad,
+    sq.position in ('Forward', 'Back')                 as is_starter,
     coalesce(ps.points, 0)              as points,
     coalesce(ps.tries, 0)               as tries,
     coalesce(ps.conversions, 0)         as conversions,
