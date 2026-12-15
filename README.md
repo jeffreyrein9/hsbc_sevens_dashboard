@@ -52,6 +52,36 @@ There are 44 dbt tests: unique and not-null keys, plus data checks such as:
 
 The marts are exported to sorted CSVs in `data/marts/`, and the dashboards read those.
 
+## Browse and query the tables
+
+### On GitHub, with no setup
+
+The final tables are committed as CSVs in [`data/marts/`](data/marts), refreshed every day. Click any file and GitHub shows it as a searchable table. On a pull request, go to **Files changed**, then open a CSV's **⋯** menu and pick **View file**.
+
+### Locally, with SQL
+
+1. Clone the repo, for example with GitHub Desktop: **File > Clone repository**.
+2. Open a terminal in the repo folder, then set up Python and build the database:
+   ```bash
+   python -m venv .venv
+   .venv\Scripts\activate          # Windows (macOS/Linux: source .venv/bin/activate)
+   pip install -r requirements.txt
+   dbt build --project-dir dbt --profiles-dir dbt
+   ```
+   This creates `data/svns.duckdb`, which isn't committed, from the raw JSON in `data/raw/`. It runs all the tests too.
+3. Install the DuckDB command-line tool (v1.2.1 or newer):
+   - Windows: `winget install DuckDB.cli`
+   - macOS: `brew install duckdb`
+4. Open the database in DuckDB's local UI, a SQL notebook in your browser:
+   ```bash
+   duckdb data/svns.duckdb -ui
+   ```
+   It opens at `http://localhost:4213`. The tables are in the `marts` and `staging` schemas, for example:
+   ```sql
+   select * from marts.mart_standings where competition = 'SVNS' order by gender, series_position;
+   ```
+5. Close the UI (Ctrl+C in the terminal) before running `dbt build` again, since DuckDB lets only one program write to the file at a time.
+
 ## Idempotent by design
 
 Running the pipeline twice changes nothing the second time, and CI checks for this on every run.
