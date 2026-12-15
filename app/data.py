@@ -46,11 +46,18 @@ def team_style(team: pd.Series) -> tuple[str, str, str]:
     return primary, secondary, logo_html(str(team.get("abbreviation", "")), str(team.get("short_name", "")))
 
 
-def logo_html(abbreviation: str, name: str) -> str:
-    """The team's logo from app/logos/ if there is one, otherwise a badge with its abbreviation."""
+def logo_data_uri(abbreviation: str) -> str | None:
+    """data: URI of the team's logo file in app/logos/, or None if there isn't one."""
     for ext, mime in ((".svg", "image/svg+xml"), (".png", "image/png")):
         path = LOGOS / f"{abbreviation}{ext}"
         if path.exists():
-            data = base64.b64encode(path.read_bytes()).decode("ascii")
-            return f"<img class='team-logo' src='data:{mime};base64,{data}' alt='{name} logo'>"
+            return f"data:{mime};base64,{base64.b64encode(path.read_bytes()).decode('ascii')}"
+    return None
+
+
+def logo_html(abbreviation: str, name: str) -> str:
+    """The team's logo from app/logos/ if there is one, otherwise a badge with its abbreviation."""
+    uri = logo_data_uri(abbreviation)
+    if uri:
+        return f"<img class='team-logo' src='{uri}' alt='{name} logo'>"
     return f"<div class='team-badge' aria-label='{name}'>{abbreviation}</div>"

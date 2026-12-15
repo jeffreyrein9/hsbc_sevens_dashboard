@@ -10,7 +10,7 @@ import altair as alt
 import pandas as pd
 import streamlit as st
 
-from data import CHAMPIONSHIP_DATE, COMPETITIONS, GENDERS, load, team_style
+from data import CHAMPIONSHIP_DATE, COMPETITIONS, GENDERS, load, logo_data_uri, team_style
 
 st.set_page_config(page_title="HSBC SVNS Sevens Dashboard", page_icon="🏉", layout="wide")
 
@@ -108,9 +108,25 @@ def medal_table(standings: pd.DataFrame) -> None:
     )
 
 
-def standings_tab(comp: str, gender: str) -> None:
+def series_table(comp: str, gender: str) -> tuple[pd.DataFrame, list[str]]:
+    """Standings in order, with one column of series points per tournament played so far."""
     s = data["mart_standings"]
     s = s[(s["competition"] == comp) & (s["gender"] == gender)].copy()
+    finishes = data["mart_finishes"]
+    finishes = finishes[(finishes["competition"] == comp) & (finishes["gender"] == gender)]
+    events = data["events"]
+    played = events[(events["competition"] == comp) & (events["gender"] == gender)]
+    played = played[played["event_id"].isin(finishes["event_id"])].sort_values("start_date")
+    cities = list(played["city"])
+    per_event = s["event_points"].fillna("").astype(str).str.split("|")
+    for i, city in enumerate(cities):
+        s[city] = per_event.map(lambda pts, i=i: int(pts[i]) if len(pts) > i and pts[i] != "" else 0)
+    s = s.sort_values(["series_position", "series_points"], ascending=[True, False], na_position="last")
+    return s, cities
+
+
+def standings_tab(comp: str, gender: str) -> None:
+    s, cities = series_table(comp, gender)
     finishes = data["mart_finishes"]
     finishes = finishes[(finishes["competition"] == comp) & (finishes["gender"] == gender)]
     if s.empty:
@@ -127,16 +143,7 @@ def standings_tab(comp: str, gender: str) -> None:
             st.subheader("Medal table")
             medal_table(s)
 
-    # One column of series points per tournament played so far.
-    events = data["events"]
-    played = events[(events["competition"] == comp) & (events["gender"] == gender)]
-    played = played[played["event_id"].isin(finishes["event_id"])].sort_values("start_date")
-    per_event = s["event_points"].fillna("").astype(str).str.split("|")
-    for i, city in enumerate(played["city"]):
-        s[city] = per_event.map(lambda pts, i=i: int(pts[i]) if len(pts) > i and pts[i] != "" else 0)
-
-    s = s.sort_values(["series_position", "series_points"], ascending=[True, False], na_position="last")
-    view = s[["series_position", "team_name", "series_points", *played["city"],
+    view = s[["series_position", "team_name", "series_points", *cities,
               "played", "won", "lost", "points_for", "points_against", "point_diff", "team_id"]]
     st.subheader("Series standings")
     st.caption("Click a row to open that team's page. Click a column header to sort.")
@@ -157,16 +164,20 @@ def standings_tab(comp: str, gender: str) -> None:
     if row is not None:
         go_to_team(row["team_id"])
 
-    if len(played) >= 1:
-        standings_race(s, list(played["city"]), f"{comp}-{gender}")
+    if cities:
+        st.subheader("The race so far")
+        names = dict(zip(s["team_id"], s["team_name"]))
+        focus = st.pills("Highlight a team", list(names), format_func=names.get, default=s["team_id"].iloc[0],
+                         required=True, key=f"race-{comp}-{gender}")
+        race_chart(s, cities, focus, key=f"race-chart-{comp}-{gender}")
 
 
-def standings_race(s: pd.DataFrame, cities: list[str], key: str) -> None:
-    """Cumulative series points after each tournament. One team's line is coloured, the rest grey."""
-    st.subheader("The race so far")
-    names = list(s["team_name"])  # already in standings order, leader first
-    focus = st.pills("Highlight a team", names, default=names[0], key=f"race-{key}") or names[0]
+def race_chart(s: pd.DataFrame, cities: list[str], focus_id: str, key: str,
+               selected_city: str | None = None, pick_key: str | None = None) -> None:
+    """Cumulative series points after each tournament. The focus team is coloured, the rest grey.
 
+    With pick_key, clicking one of the focus team's dots stores that tournament in session_state[pick_key].
+    """
     long = s.melt(id_vars=["team_name", "team_id"], value_vars=cities,
                   var_name="Tournament", value_name="Points")
     long["step"] = long["Tournament"].map({c: i for i, c in enumerate(cities)})
@@ -175,23 +186,42 @@ def standings_race(s: pd.DataFrame, cities: list[str], key: str) -> None:
     start = long.drop_duplicates("team_name").assign(Tournament="Start", step=-1, Points=0,
                                                      **{"Series points": 0})
     long = pd.concat([start, long])
-    long["is_focus"] = long["team_name"] == focus
+    long["is_focus"] = long["team_id"] == focus_id
+    mine = long[long["is_focus"]]
+    colour = team_colour(focus_id)
 
-    focus_id = s.loc[s["team_name"] == focus, "team_id"].iloc[0]
-    colour = team_style(teams.loc[focus_id])[0] if focus_id in teams.index else "#C8102E"
-    x = alt.X("Tournament:N", sort=["Start", *cities], axis=alt.Axis(labelAngle=0, title=None))
+    x = alt.X("Tournament:N", sort=["Start", *cities], axis=alt.Axis(labelAngle=0, title=None, labelFontSize=12))
     y = alt.Y("Series points:Q", title="Series points")
     tooltip = [alt.Tooltip("team_name:N", title="Team"), "Tournament:N",
                alt.Tooltip("Points:Q", title="Earned"), "Series points:Q"]
-    others = alt.Chart(long[~long["is_focus"]]).mark_line(color="#D1D5DB", strokeWidth=1.5).encode(
-        x=x, y=y, detail="team_name:N", tooltip=tooltip)
-    mine = long[long["is_focus"]]
-    line = alt.Chart(mine).mark_line(color=colour, strokeWidth=4, point=alt.OverlayMarkDef(
-        color=colour, size=70)).encode(x=x, y=y, tooltip=tooltip)
-    labels = alt.Chart(mine[mine["step"] >= 0]).mark_text(
-        dy=-14, fontWeight="bold", fontSize=13, color="#111827").encode(x=x, y=y, text="Series points:Q")
-    st.altair_chart((others + line + labels).properties(height=340).configure_view(stroke=None),
-                    width="stretch")
+    layers = []
+    if selected_city:
+        layers.append(alt.Chart(pd.DataFrame({"Tournament": [selected_city]})).mark_rule(
+            color=colour, opacity=0.12, size=60).encode(x=x))
+    layers.append(alt.Chart(long[~long["is_focus"]]).mark_line(color="#D1D5DB", strokeWidth=1.5).encode(
+        x=x, y=y, detail="team_name:N", tooltip=tooltip))
+    layers.append(alt.Chart(mine).mark_line(color=colour, strokeWidth=4).encode(x=x, y=y))
+    dot = alt.selection_point(fields=["Tournament"], name="dot")
+    points = alt.Chart(mine).mark_circle(color=colour, size=110, opacity=1,
+                                         cursor="pointer" if pick_key else "default").encode(
+        x=x, y=y, tooltip=tooltip)
+    layers.append(points.add_params(dot) if pick_key else points)
+    layers.append(alt.Chart(mine[mine["step"] >= 0]).mark_text(
+        dy=-15, fontWeight="bold", fontSize=13, color="#111827").encode(x=x, y=y, text="Series points:Q"))
+    chart = alt.layer(*layers).properties(height=320).configure_view(stroke=None)
+
+    if not pick_key:
+        st.altair_chart(chart, width="stretch", key=key)
+        return
+
+    def on_click() -> None:
+        state = st.session_state.get(key)
+        picked = (state.selection.get("dot") or []) if state else []
+        city = picked[0].get("Tournament") if picked else None
+        if city and city != "Start":
+            st.session_state[pick_key] = city
+
+    st.altair_chart(chart, width="stretch", on_select=on_click, key=key)
 
 
 def leaders_tab(comp: str, gender: str) -> None:
@@ -213,7 +243,7 @@ def leaders_tab(comp: str, gender: str) -> None:
         p = p[p["team_name"].isin(picked)]
     p = p[p["points"] >= min_points].sort_values(["points", "tries"], ascending=False)
 
-    top_scorers_chart(p)
+    scorers_chart(p, key=f"{comp}-{gender}", title="Top 10")
 
     view = p[["player_name", "team_name", "position", "matches", "starts", "replacement_apps",
               "non_playing_reserve", "points", "tries", "conversions", "conversion_rate", "team_id"]]
@@ -241,33 +271,48 @@ def leaders_tab(comp: str, gender: str) -> None:
         go_to_team(row["team_id"])
 
 
-def top_scorers_chart(p: pd.DataFrame, n: int = 10) -> None:
-    """Horizontal bars for the top points scorers, split into try and kicking points."""
-    top = p[p["points"] > 0].head(n).copy()
-    if top.empty:
+METRICS = {"Points": "points", "Tries": "tries", "Conversions": "conversions"}
+
+
+def scorers_chart(p: pd.DataFrame, key: str, title: str, n: int = 10, badges: bool = True) -> None:
+    """Top players for one metric: bars in each team's colour, logo or abbreviation inside the bar."""
+    if p.empty:
         return
-    top["label"] = top["player_name"] + " (" + top["abbreviation"] + ")"
-    top["Try points"] = top["tries"] * 5
-    top["Kicking points"] = top["points"] - top["Try points"]
-    long = top.melt(id_vars=["label", "points", "tries", "conversions"],
-                    value_vars=["Try points", "Kicking points"], var_name="Source", value_name="Pts")
-    y = alt.Y("label:N", sort=list(top["label"]), title=None,
-              axis=alt.Axis(labelLimit=260, labelOverlap=False, domain=False, ticks=False, labelFontSize=12))
-    bars = alt.Chart(long).mark_bar().encode(
-        x=alt.X("Pts:Q", stack="zero", axis=None, scale=alt.Scale(domain=[0, top["points"].max() * 1.08])),
-        y=y,
-        color=alt.Color("Source:N", scale=alt.Scale(domain=["Try points", "Kicking points"],
-                                                     range=["#C8102E", "#F2A3AE"]),
-                        legend=alt.Legend(title=None, orient="top")),
-        order=alt.Order("Source:N", sort="descending"),
-        tooltip=[alt.Tooltip("label:N", title="Player"), alt.Tooltip("points:Q", title="Total points"),
-                 "tries:Q", "conversions:Q"],
-    )
-    totals = alt.Chart(top).mark_text(align="left", dx=5, fontWeight="bold", fontSize=12).encode(
-        x="points:Q", y=y, text="points:Q")
-    chart = (bars + totals).configure_view(stroke=None)
-    st.subheader(f"Top {len(top)} points scorers")
-    st.altair_chart(chart.properties(height=alt.Step(26)), width="stretch")
+    st.subheader(title)
+    label = st.pills("Rank by", list(METRICS), default="Points", required=True, key=f"metric-{key}")
+    metric = METRICS[label]
+    top = p[p[metric] > 0].sort_values([metric, "player_name"], ascending=[False, True]).head(n).copy()
+    if top.empty:
+        st.caption(f"No {label.lower()} yet.")
+        return
+    top["value"] = top[metric]
+    top["colour"] = top["team_id"].map(team_colour)
+    top["outline"] = top["colour"].map(lambda c: "#1F2937" if is_light(c) else c)
+    top["text_colour"] = top["colour"].map(lambda c: "#111827" if is_light(c) else "#FFFFFF")
+    top["logo"] = top["abbreviation"].map(logo_data_uri)
+    biggest = top["value"].max()
+    # Badges need room inside the bar; a short bar gets its badge in dark text instead.
+    top.loc[top["value"] < biggest * 0.12, "text_colour"] = "#111827"
+
+    y = alt.Y("player_name:N", sort=list(top["player_name"]), title=None,
+              axis=alt.Axis(labelLimit=220, labelOverlap=False, domain=False, ticks=False, labelFontSize=12))
+    x = alt.X("value:Q", axis=None, scale=alt.Scale(domain=[0, biggest * 1.08]))
+    tooltip = [alt.Tooltip("player_name:N", title="Player"), alt.Tooltip("team_name:N", title="Team"),
+               alt.Tooltip("value:Q", title=label)]
+    bars = alt.Chart(top).mark_bar(cornerRadiusEnd=4, strokeWidth=1).encode(
+        x=x, y=y, color=alt.Color("colour:N", scale=None), stroke=alt.Stroke("outline:N", scale=None),
+        tooltip=tooltip)
+    totals = alt.Chart(top).mark_text(align="left", dx=6, fontWeight="bold", fontSize=12).encode(
+        x=x, y=y, text="value:Q")
+    with_logo = top[top["logo"].notna()]
+    without = top[top["logo"].isna()]
+    badge_text = alt.Chart(without).mark_text(align="left", dx=6, fontWeight="bold", fontSize=11).encode(
+        x=alt.datum(0), y=y, text="abbreviation:N", color=alt.Color("text_colour:N", scale=None))
+    logos = alt.Chart(with_logo).mark_image(width=20, height=20, align="left").encode(
+        x=alt.datum(0), y=y, url="logo:N")
+    layers = [bars, totals, badge_text, logos] if badges else [bars, totals]
+    chart = alt.layer(*layers).properties(height=alt.Step(30)).configure_view(stroke=None)
+    st.altair_chart(chart, width="stretch")
 
 
 def results_tab(comp: str, gender: str) -> None:
@@ -336,7 +381,11 @@ def team_page(team_id: str) -> None:
 
     # Team background: a banner in the team's colours, with its logo on the right.
     st.markdown(
-        f"<style>.team-hero {{background: linear-gradient(120deg, {primary} 0%, {secondary} 100%);}}</style>",
+        f"<style>.team-hero {{background: linear-gradient(120deg, {primary} 0%, {secondary} 100%);}}"
+        f"[data-testid='stButtonGroup'] button[aria-checked='true'] "
+        f"{{background: {primary}1A !important; border-color: {primary} !important; "
+        f"color: {primary if not is_light(primary) else secondary} !important;}}"
+        f"</style>",
         unsafe_allow_html=True,
     )
 
@@ -362,23 +411,30 @@ def team_page(team_id: str) -> None:
         st.session_state[pick_key] = "Season"
     if cities:
         st.segmented_control("Show", ["Season", *cities], key=pick_key,
-                             help="Pick a tournament, or click its bar in the chart below.")
+                             help="Pick a tournament, or click its dot in the race chart.")
     choice = st.session_state.get(pick_key) or "Season"
     tournament = None if choice == "Season" else finishes[finishes["event_city"] == choice].iloc[0]
 
     kpi_cards(team_id, row, tournament)
-    if cities:
-        tournament_chart(finishes, primary, choice, pick_key)
+    if cities and not row.empty:
+        series, played = series_table(row["competition"].iloc[0], row["gender"].iloc[0])
+        st.subheader("The race so far")
+        st.caption("Series points after each tournament against the rest of the field. "
+                   "Click a dot to show that tournament.")
+        race_chart(series, played, team_id, key=f"race-{team_id}-{choice}",
+                   selected_city=None if choice == "Season" else choice, pick_key=pick_key)
     st.divider()
 
     event_id = None if tournament is None else tournament["event_id"]
+    where = "" if tournament is None else f" at {choice}"
+    players = player_stats(team_id, event_id)
+    scorers_chart(players, key=f"team-{team_id}", title=f"Top scorers{where}", badges=False)
+    st.subheader(f"Players{where}")
+    player_table(players, primary)
     if tournament is not None:
-        st.subheader(f"Matches at {choice}")
+        st.subheader(f"Matches{where}")
         tournament_matches(team_id, event_id)
-    st.subheader("Players" + ("" if tournament is None else f" at {choice}"))
-    player_table(team_id, event_id)
-
-    st.subheader("Against each opponent" + ("" if tournament is None else f" at {choice}"))
+    st.subheader(f"Against each opponent{where}")
     opponent_table(team_id, event_id)
 
 
@@ -406,42 +462,6 @@ def kpi_cards(team_id: str, standings_row: pd.DataFrame, tournament: pd.Series |
     k[2].metric("Points for", pf)
     k[3].metric("Points against", pa)
     k[4].metric("Point difference", f"{pf - pa:+d}")
-
-
-def tournament_chart(finishes: pd.DataFrame, primary: str, choice: str, pick_key: str) -> None:
-    """Series points per tournament; clicking a bar picks that tournament."""
-    t = finishes.assign(
-        Finish=finishes["finish_place"].map(lambda n: f"{MEDALS.get(n, '')} {ordinal(n)}".strip()),
-        pts=finishes["series_points_earned"].fillna(0).astype(int),
-    )[["event_city", "Finish", "pts"]]
-    t["label"] = t["Finish"] + " · " + t["pts"].astype(str) + " pts"
-    order = list(t["event_city"])
-    click = alt.selection_point(fields=["event_city"], name="bar")
-    highlight = alt.value(1) if choice == "Season" else alt.condition(
-        alt.datum.event_city == choice, alt.value(1), alt.value(0.3))
-    x = alt.X("event_city:N", sort=order, title=None, axis=alt.Axis(labelAngle=0, labelFontSize=13),
-              scale=alt.Scale(paddingInner=0.6, paddingOuter=0.4))
-    y = alt.Y("pts:Q", title=None, axis=None, scale=alt.Scale(domain=[0, 24]))
-    bars = alt.Chart(t).mark_bar(cornerRadiusTopLeft=4, cornerRadiusTopRight=4, cursor="pointer").encode(
-        x=x, y=y, color=alt.value(primary), opacity=highlight,
-        tooltip=[alt.Tooltip("event_city:N", title="Tournament"), "Finish:N",
-                 alt.Tooltip("pts:Q", title="Series pts")],
-    ).add_params(click)
-    labels = alt.Chart(t).mark_text(dy=-10, fontWeight="bold", fontSize=13).encode(
-        x=x, y=y, text="label:N", opacity=highlight)
-    chart = (bars + labels).properties(height=200).configure_view(stroke=None).configure_axis(
-        grid=False, domain=False, ticks=False)
-
-    chart_key = f"{pick_key}-chart-{choice}"
-
-    def on_click() -> None:
-        state = st.session_state.get(chart_key)
-        picked = (state.selection.get("bar") or []) if state else []
-        if picked and picked[0].get("event_city"):
-            st.session_state[pick_key] = picked[0]["event_city"]
-
-    st.caption("Series points by tournament. Click a bar to show that tournament.")
-    st.altair_chart(chart, width="stretch", on_select=on_click, key=chart_key)
 
 
 def tournament_matches(team_id: str, event_id: str) -> None:
@@ -479,11 +499,13 @@ def player_stats(team_id: str, event_id: str | None) -> pd.DataFrame:
     g["conversion_rate"] = (g["conversions"] / attempts.where(attempts > 0)).round(3)
     players = data["dim_player"].set_index("player_id")[["player_name", "position"]]
     g = g.join(players).reset_index()
+    g["team_id"] = team_id
+    g["team_name"] = teams.loc[team_id, "short_name"]
+    g["abbreviation"] = teams.loc[team_id, "abbreviation"]
     return g.sort_values(["points", "tries", "player_name"], ascending=[False, False, True])
 
 
-def player_table(team_id: str, event_id: str | None) -> None:
-    players = player_stats(team_id, event_id)
+def player_table(players: pd.DataFrame, colour: str) -> None:
     if players.empty:
         st.info("No player stats.")
         return
@@ -503,7 +525,7 @@ def player_table(team_id: str, event_id: str | None) -> None:
             "tries": st.column_config.NumberColumn("Tries", width="small"),
             "conversions": st.column_config.NumberColumn("Cons", width="small"),
             "conversion_rate": st.column_config.ProgressColumn(
-                "Conv %", min_value=0, max_value=1, format="percent", width="small"),
+                "Conv %", min_value=0, max_value=1, format="percent", width="small", color=colour),
         },
     )
 
@@ -542,6 +564,16 @@ def opponent_table(team_id: str, event_id: str | None) -> None:
     sel = selected_row(event, view)
     if sel is not None:
         go_to_team(sel["opponent_id"])
+
+
+def team_colour(team_id: str) -> str:
+    return team_style(teams.loc[team_id])[0] if team_id in teams.index else "#C8102E"
+
+
+def is_light(hex_colour: str) -> bool:
+    h = hex_colour.lstrip("#")
+    r, g, b = (int(h[i:i + 2], 16) for i in (0, 2, 4))
+    return 0.299 * r + 0.587 * g + 0.114 * b > 150
 
 
 def ordinal(n: int) -> str:
