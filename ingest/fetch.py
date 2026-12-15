@@ -26,7 +26,7 @@ import logging
 import os
 import tempfile
 import time
-from dataclasses import dataclass
+from dataclasses import dataclass, field
 from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any, Callable
@@ -88,7 +88,7 @@ def atomic_write(path: Path, data: bytes) -> None:
 
 
 def http_fetcher(session: requests.Session | None = None, pause: float = 0.5,
-                 retries: int = 4) -> FetchJson:
+                 retries: int = 5) -> FetchJson:
     """Polite JSON fetcher: one request at a time, retries with backoff on errors."""
     session = session or requests.Session()
     session.headers.update({"User-Agent": "svns-portfolio-pipeline/1.0", "Accept": "application/json"})
@@ -96,7 +96,7 @@ def http_fetcher(session: requests.Session | None = None, pause: float = 0.5,
     def fetch(url: str) -> Any:
         for attempt in range(retries):
             try:
-                resp = session.get(url, timeout=30)
+                resp = session.get(url, timeout=60)
                 if resp.status_code >= 500:
                     raise requests.HTTPError(f"{resp.status_code} from {url}")
                 resp.raise_for_status()
@@ -197,6 +197,7 @@ class RunStats:
     written: int = 0
     unchanged: int = 0
     skipped: int = 0
+    failed: list[str] = field(default_factory=list)
 
 
 class Ingestor:
@@ -242,7 +243,15 @@ class Ingestor:
                 self.stats.skipped += 1
                 continue
             for ep, rel in paths.items():
-                payload = self._get(f"{API_BASE}/match/{match_id}/{ep}")
+                url = f"{API_BASE}/match/{match_id}/{ep}"
+                try:
+                    payload = self._get(url)
+                except requests.RequestException as exc:
+                    # One bad match must not sink the run. Its files stay incomplete,
+                    # so the next run retries it.
+                    log.warning("giving up on %s for now: %s", url, exc)
+                    self.stats.failed.append(url)
+                    continue
                 self._save(f"match_{ep}", match_id, rel, payload)
 
     def run(self, events: list[Event], series: list[Series]) -> RunStats:
@@ -269,7 +278,13 @@ def main(argv: list[str] | None = None) -> int:
         events = [e for e in events if e.event_id == args.event]
         series = []
     stats = Ingestor(http_fetcher(pause=args.pause)).run(events, series)
-    log.info("done: %s", stats)
+    log.info("done: fetched=%d written=%d unchanged=%d skipped=%d failed=%d",
+             stats.fetched, stats.written, stats.unchanged, stats.skipped, len(stats.failed))
+    if stats.failed:
+        # GitHub Actions annotation; the run still commits what it got.
+        print(f"::warning::{len(stats.failed)} request(s) failed and will be retried next run")
+        if stats.fetched == len(stats.failed):
+            return 1  # nothing worked at all: the API is probably down
     return 0
 
 

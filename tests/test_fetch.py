@@ -114,3 +114,32 @@ def test_fixed_paths_and_no_temp_files(setup):
 def test_strip_volatile_is_recursive():
     data = {"clock": 1, "a": [{"age": 2, "b": 3}], "c": {"clock": 4, "d": 5}}
     assert strip_volatile(data) == {"a": [{"b": 3}], "c": {"d": 5}}
+
+
+def test_failed_match_is_skipped_then_retried(setup):
+    import requests
+
+    api, root, run = setup
+    real_call = FakeApi.__call__
+    broken = {"on": True}
+
+    def flaky(self, url):
+        if broken["on"] and url.endswith("/m1/summary"):
+            self.calls.append(url)
+            raise requests.HTTPError("504")
+        return real_call(self, url)
+
+    FakeApi.__call__ = flaky
+    try:
+        first = run()
+        assert first.failed == [f"{API_BASE}/match/m1/summary"]
+        assert (root / "raw/2027/svns/men/ev1/matches/m1.stats.json").exists()
+        assert not (root / "raw/2027/svns/men/ev1/matches/m1.summary.json").exists()
+
+        broken["on"] = False
+        second = run()
+        assert second.failed == []
+        assert (root / "raw/2027/svns/men/ev1/matches/m1.summary.json").exists()
+        assert second.written == 1  # only the missing file; stats/timeline unchanged
+    finally:
+        FakeApi.__call__ = real_call
