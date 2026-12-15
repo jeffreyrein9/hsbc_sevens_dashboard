@@ -53,6 +53,24 @@ data = load()
 teams = data["dim_team"].set_index("team_id")
 
 
+# --------------------------------------------------------------------------- tables
+
+def table(frame: pd.DataFrame, **kwargs):
+    """st.dataframe with every column left-aligned, so values sit under their headers."""
+    config = dict(kwargs.pop("column_config", None) or {})
+    for col in frame.columns:
+        cfg = config.get(col)
+        if isinstance(cfg, dict) and cfg.get("type_config", {}).get("type") == "progress":
+            continue
+        align = "left"
+        if cfg is None or isinstance(cfg, str):
+            label = cfg if isinstance(cfg, str) else col
+            config[col] = st.column_config.Column(label, alignment=align)
+        else:
+            config[col] = {**cfg, "alignment": align}
+    return st.dataframe(frame, column_config=config, **kwargs)
+
+
 # --------------------------------------------------------------------------- navigation
 
 def go_to_team(team_id: str) -> None:
@@ -104,7 +122,7 @@ def medal_table(standings: pd.DataFrame) -> None:
     if medals.empty:
         return
     medals = medals.sort_values(["golds", "silvers", "bronzes"], ascending=False)
-    st.dataframe(
+    table(
         medals[["team_name", "golds", "silvers", "bronzes"]].rename(columns={
             "team_name": "Team", "golds": "🥇 1st", "silvers": "🥈 2nd", "bronzes": "🥉 3rd"}),
         hide_index=True, width="stretch",
@@ -145,7 +163,7 @@ def leg_standings(comp: str, gender: str, leg: str, event_id: str) -> None:
               "point_diff", "team_id"]]
     st.subheader(f"Final placings at {leg}")
     st.caption("Click a row to open that team's page.")
-    event = st.dataframe(
+    event = table(
         view.drop(columns="team_id"), hide_index=True, width="stretch", on_select="rerun",
         selection_mode="single-row", key=f"leg-{event_id}",
         column_config={
@@ -184,7 +202,7 @@ def standings_tab(comp: str, gender: str, leg: str = "Season", event_id: str | N
               "played", "won", "lost", "points_for", "points_against", "point_diff", "team_id"]]
     st.subheader("Series standings")
     st.caption("Click a row to open that team's page. Click a column header to sort.")
-    event = st.dataframe(
+    event = table(
         view.drop(columns="team_id"),
         hide_index=True, width="stretch", on_select="rerun", selection_mode="single-row",
         key=f"standings-{comp}-{gender}",
@@ -228,7 +246,8 @@ def race_chart(s: pd.DataFrame, cities: list[str], focus_id: str, key: str,
     colour = team_colour(focus_id)
 
     x = alt.X("Tournament:N", sort=["Start", *cities], axis=alt.Axis(labelAngle=0, title=None, labelFontSize=12))
-    y = alt.Y("Series points:Q", title="Series points")
+    top_of_axis = int(-(-long["Series points"].max() * 1.15 // 10) * 10) or 10  # same for every team
+    y = alt.Y("Series points:Q", title="Series points", scale=alt.Scale(domain=[0, top_of_axis], nice=False))
     tooltip = [alt.Tooltip("team_name:N", title="Team"), "Tournament:N",
                alt.Tooltip("Points:Q", title="Earned"), "Series points:Q"]
     layers = []
@@ -288,9 +307,9 @@ def leaders_tab(comp: str, gender: str, leg: str, event_id: str | None) -> None:
     scorers_chart(p, key=f"{comp}-{gender}-{leg}", title="Top 10" + where, colour=NEUTRAL)
 
     view = p[["player_name", "team_name", "position", "matches", "starts", "replacement_apps",
-              "non_playing_reserve", "points", "tries", "conversions", "conversion_rate", "team_id"]]
+              "points", "tries", "conversions", "conversion_rate", "team_id"]]
     st.caption("Click any column header to sort by it. Click a row to open the player's team.")
-    event = st.dataframe(
+    event = table(
         view.drop(columns="team_id"),
         hide_index=True, width="stretch", height=560,
         on_select="rerun", selection_mode="single-row", key=f"leaders-{comp}-{gender}-{leg}",
@@ -300,8 +319,6 @@ def leaders_tab(comp: str, gender: str, leg: str, event_id: str | None) -> None:
             "starts": st.column_config.NumberColumn("Starts", help="Named in the starting 7"),
             "replacement_apps": st.column_config.NumberColumn(
                 "Replacement", help="Named as a replacement (the API doesn't say if they came on)"),
-            "non_playing_reserve": st.column_config.NumberColumn(
-                "Non-playing reserve", help="Travelling reserve, not in the matchday 12"),
             "points": "Points", "tries": "Tries",
             "conversions": "Conversions",
             "conversion_rate": st.column_config.ProgressColumn(
@@ -332,6 +349,13 @@ def scorers_chart(p: pd.DataFrame, key: str, title: str, n: int = 10, badges: bo
         st.caption(f"No {label.lower()} yet.")
         return
     top["value"] = top[metric]
+    top["try_points"] = top["tries"] * 5
+    top["conversion_points"] = top["conversions"] * 2
+    attempts = top["conversions"] + top["missed_conversions"]
+    top["conv_pct"] = (top["conversions"] / attempts.where(attempts > 0)).fillna(0)
+    top["label"] = top["value"].astype(str)
+    if metric == "conversions":
+        top["label"] = top["label"] + "  (" + (top["conv_pct"] * 100).round().astype(int).astype(str) + "%)"
     top["colour"] = colour if colour else top["team_id"].map(team_colour)
     top["outline"] = top["colour"].map(lambda c: "#1F2937" if is_light(c) else c)
     top["text_colour"] = top["colour"].map(lambda c: "#111827" if is_light(c) else "#FFFFFF")
@@ -342,14 +366,18 @@ def scorers_chart(p: pd.DataFrame, key: str, title: str, n: int = 10, badges: bo
 
     y = alt.Y("player_name:N", sort=list(top["player_name"]), title=None,
               axis=alt.Axis(labelLimit=220, labelOverlap=False, domain=False, ticks=False, labelFontSize=12))
-    x = alt.X("value:Q", axis=None, scale=alt.Scale(domain=[0, biggest * 1.08]))
+    x = alt.X("value:Q", axis=None, scale=alt.Scale(domain=[0, biggest * (1.2 if metric == "conversions" else 1.08)]))
     tooltip = [alt.Tooltip("player_name:N", title="Player"), alt.Tooltip("team_name:N", title="Team"),
-               alt.Tooltip("value:Q", title=label)]
+               alt.Tooltip("points:Q", title="Points"),
+               alt.Tooltip("tries:Q", title="Tries"), alt.Tooltip("try_points:Q", title="Points from tries"),
+               alt.Tooltip("conversions:Q", title="Conversions"),
+               alt.Tooltip("conversion_points:Q", title="Points from conversions"),
+               alt.Tooltip("conv_pct:Q", title="Conversion %", format=".0%")]
     bars = alt.Chart(top).mark_bar(cornerRadiusEnd=4, strokeWidth=1).encode(
         x=x, y=y, color=alt.Color("colour:N", scale=None), stroke=alt.Stroke("outline:N", scale=None),
         tooltip=tooltip)
     totals = alt.Chart(top).mark_text(align="left", dx=6, fontWeight="bold", fontSize=12).encode(
-        x=x, y=y, text="value:Q")
+        x=x, y=y, text="label:N", tooltip=tooltip)
     with_logo = top[top["logo"].notna()]
     without = top[top["logo"].isna()]
     badge_text = alt.Chart(without).mark_text(align="left", dx=6, fontWeight="bold", fontSize=11).encode(
@@ -382,7 +410,7 @@ def results_tab(comp: str, gender: str, leg: str, event_id: str | None) -> None:
         "Score": m["score_a"].astype(str) + " - " + m["score_b"].astype(str),
         "Team B": m["team_b_id"].map(name),
     })
-    st.dataframe(view, hide_index=True, width="stretch", height=740)
+    table(view, hide_index=True, width="stretch", height=740)
 
 
 def main_page() -> None:
@@ -532,7 +560,7 @@ def kpi_cards(team_id: str, standings_row: pd.DataFrame, tournament: pd.Series |
 def tournament_matches(team_id: str, event_id: str) -> None:
     tm = data["fact_team_match"]
     tm = tm[(tm["team_id"] == team_id) & (tm["event_id"] == event_id)].sort_values("kickoff_utc")
-    st.dataframe(
+    table(
         pd.DataFrame({
             "Phase": tm["phase"],
             "Opponent": tm["opponent_id"].map(teams["short_name"]),
@@ -574,7 +602,7 @@ def player_table(players: pd.DataFrame, colour: str) -> None:
     if players.empty:
         st.info("No player stats.")
         return
-    st.dataframe(
+    table(
         players[["player_name", "position", "matches", "starts", "points", "tries", "conversions",
                  "conversion_rate"]],
         hide_index=True, width="stretch", height=35 * (len(players) + 1) + 3,  # every row, no scrolling
@@ -616,7 +644,7 @@ def opponent_table(team_id: str, event_id: str | None) -> None:
     view = h2h[["opponent_name", "played", "won", "lost", "points_for", "points_against", "point_diff",
                 "opponent_id"]]
     st.caption("Click a row to open that team's page.")
-    event = st.dataframe(
+    event = table(
         view.drop(columns="opponent_id"),
         hide_index=True, width="stretch", height=35 * (len(view) + 1) + 3,
         on_select="rerun", selection_mode="single-row", key=f"h2h-{team_id}-{event_id}",
