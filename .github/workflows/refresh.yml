@@ -32,15 +32,21 @@ jobs:
       - name: Ingest from the SVNS API
         run: python -m ingest.fetch
 
+      - name: Build and test models (dbt)
+        run: dbt build --project-dir dbt --profiles-dir dbt
+
+      - name: Export marts to CSV
+        run: python -m transform.export_marts
+
       - name: Idempotency check (a second run must change nothing)
         run: |
           git add -A data
           python -m ingest.fetch
+          dbt build --project-dir dbt --profiles-dir dbt --quiet
+          python -m transform.export_marts
           git diff --exit-code -- data
 
-      # Added in later phases:
-      # - name: Build models
-      #   run: dbt build --project-dir dbt --profiles-dir dbt
+      # Added in a later phase:
       # - name: Export marts to Google Sheets for Tableau
       #   env:
       #     GOOGLE_SERVICE_ACCOUNT_JSON: ${{ secrets.GOOGLE_SERVICE_ACCOUNT_JSON }}

@@ -3,7 +3,7 @@
 An end-to-end data project on the HSBC SVNS rugby sevens series: men's and women's, SVNS and SVNS 2.
 A daily pipeline pulls match data, models it with dbt and DuckDB, and feeds two dashboards: Streamlit and Tableau Public.
 
-> Status: **Phase 2 of 6, ingest.** The dashboards come in later phases.
+> Status: **Phase 3 of 6, data models.** Ingest and dbt models are running daily. The dashboards come next.
 
 ## What the dashboards show
 
@@ -27,6 +27,30 @@ svns.com JSON API ──► Python ingest ──► raw JSON ──► DuckDB + 
 | Dashboards | Streamlit, Tableau Public (through Google Sheets) |
 | Orchestration | GitHub Actions, daily at 06:00 UTC |
 
+## Data model
+
+dbt builds everything from the raw JSON, in two layers. Staging models flatten the API responses, and the marts feed the dashboards.
+
+| Model | Grain | Used for |
+| --- | --- | --- |
+| `dim_team` | team (men's and women's ids differ) | names, abbreviations |
+| `dim_player` | player | name, team, position, bio |
+| `fct_match` | match | results, tournament context |
+| `fct_team_match` | team × match (each match twice, once from each side) | team pages |
+| `fct_player_match` | player × match (whole matchday squad) | player stats |
+| `mart_standings` | team × competition × season | standings, with W-L, points difference and medals |
+| `mart_player_leaders` | player × competition × season | sortable point leaders |
+| `mart_head_to_head` | team × opponent | opponent summaries |
+| `mart_podiums` | tournament × place (1st to 3rd) | podium strip, medal table |
+
+There are 42 dbt tests: unique and not-null keys, plus data checks such as:
+- a player's points equal 5 per try + 2 per conversion (+ 3 per penalty or drop goal)
+- the stats feed's team points match the official scoreline
+- players' points add up to their team's score
+- every finished tournament has exactly three podium places
+
+The marts are exported to sorted CSVs in `data/marts/`, and the dashboards read those.
+
 ## Idempotent by design
 
 Running the pipeline twice changes nothing the second time, and CI checks for this on every run.
@@ -45,7 +69,11 @@ python -m venv .venv && source .venv/bin/activate   # Windows: .venv\Scripts\act
 pip install -r requirements.txt
 python -m pytest tests -q        # unit tests, no network
 python -m ingest.fetch           # pulls every event listed in data/seeds/events.csv
+dbt build --project-dir dbt --profiles-dir dbt   # models + tests -> data/svns.duckdb
+python -m transform.export_marts                 # marts -> data/marts/*.csv
 ```
+
+Run every command from the repo root.
 
 When a new tournament is published, add its event IDs to `data/seeds/events.csv`.
 

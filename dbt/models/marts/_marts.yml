@@ -1,0 +1,42 @@
+version: 2
+
+models:
+  - name: dim_team
+    description: Every team, men's and women's (separate ids).
+    columns:
+      - name: team_id
+        tests: [unique, not_null]
+      - name: gender
+        tests:
+          - accepted_values: {values: ['men', 'women']}
+  - name: dim_player
+    columns:
+      - name: player_id
+        tests: [unique, not_null]
+  - name: fct_match
+    columns:
+      - name: match_id
+        tests: [unique, not_null]
+  - name: fct_team_match
+    description: Each completed match twice, once from each side.
+    tests:
+      - unique_combo: {columns: [match_id, team_id]}
+    columns:
+      - name: result
+        tests:
+          - accepted_values: {values: ['W', 'L', 'D']}
+  - name: fct_player_match
+    tests:
+      - unique_combo: {columns: [match_id, player_id]}
+  - name: mart_podiums
+    tests:
+      - unique_combo: {columns: [event_id, finish_place]}
+  - name: mart_standings
+    tests:
+      - unique_combo: {columns: [season, competition, gender, team_id]}
+  - name: mart_player_leaders
+    tests:
+      - unique_combo: {columns: [season, competition, gender, player_id, team_id]}
+  - name: mart_head_to_head
+    tests:
+      - unique_combo: {columns: [season, competition, gender, team_id, opponent_id]}

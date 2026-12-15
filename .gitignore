@@ -9,3 +9,5 @@ dbt/dbt_packages/
 .env
 service_account*.json
 .streamlit/secrets.toml
+data/svns.duckdb
+dbt/.user.yml
