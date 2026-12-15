@@ -342,7 +342,7 @@ def race_chart(s: pd.DataFrame, cities: list[str], focus_id: str, key: str,
     layers = []
     layers.append(alt.Chart(long[~long["is_focus"]]).mark_line(color="#D1D5DB", strokeWidth=1.5).encode(
         x=x, y=y, detail="team_name:N", tooltip=tooltip))
-    layers.append(alt.Chart(mine).mark_line(color=colour, strokeWidth=4).encode(x=x, y=y))
+    layers.append(alt.Chart(mine).mark_line(color=colour, strokeWidth=4).encode(x=x, y=y, tooltip=tooltip))
     dot = alt.selection_point(fields=["Tournament"], name="dot")
     points = alt.Chart(mine).mark_circle(color=colour, size=110, opacity=1,
                                          cursor="pointer" if pick_key else "default").encode(
@@ -353,7 +353,7 @@ def race_chart(s: pd.DataFrame, cities: list[str], focus_id: str, key: str,
             shape=STAR, size=1500, filled=True, color=colour, stroke="white", strokeWidth=2.5,
             opacity=1).encode(x=x, y=y, tooltip=tooltip))
     layers.append(alt.Chart(mine[mine["step"] >= 0]).mark_text(
-        dy=-20, fontWeight="bold", fontSize=13, color="#111827").encode(x=x, y=y, text="Series points:Q"))
+        dy=-20, fontWeight="bold", fontSize=13, color="#111827").encode(x=x, y=y, text="Series points:Q", tooltip=tooltip))
     chart = alt.layer(*layers).properties(height=320).configure_view(stroke=None)
 
     if not pick_key:
@@ -465,9 +465,9 @@ def scorers_chart(p: pd.DataFrame, key: str, title: str, n: int = 10, badges: bo
     with_logo = top[top["logo"].notna()]
     without = top[top["logo"].isna()]
     badge_text = alt.Chart(without).mark_text(align="left", dx=6, fontWeight="bold", fontSize=11).encode(
-        x=alt.datum(0), y=y, text="abbreviation:N", color=alt.Color("text_colour:N", scale=None))
+        x=alt.datum(0), y=y, text="abbreviation:N", color=alt.Color("text_colour:N", scale=None), tooltip=tooltip)
     logos = alt.Chart(with_logo).mark_image(width=20, height=20, align="left").encode(
-        x=alt.datum(0), y=y, url="logo:N")
+        x=alt.datum(0), y=y, url="logo:N", tooltip=tooltip)
     layers = [bars, totals, badge_text, logos] if badges else [bars, totals]
     chart = alt.layer(*layers).properties(height=alt.Step(30)).configure_view(stroke=None)
     st.altair_chart(chart, width="stretch")
@@ -856,12 +856,14 @@ def player_page(player_id: str) -> None:
     x = alt.X("event_city:N", sort=order, title=None, axis=alt.Axis(labelAngle=0, labelFontSize=13))
     y = alt.Y("points:Q", title=None, axis=None,
               scale=alt.Scale(domain=[0, max(10, by_event["points"].max() * 1.25)]))
+    event_tooltip = [alt.Tooltip("event_city:N", title="Tournament"), alt.Tooltip("matches:Q", title="Matches"),
+                     alt.Tooltip("points:Q", title="Points"), alt.Tooltip("tries:Q", title="Tries"),
+                     alt.Tooltip("conversions:Q", title="Conversions")]
     bars = alt.Chart(by_event).mark_bar(cornerRadiusTopLeft=4, cornerRadiusTopRight=4, color=accent,
                                         size=70).encode(
-        x=x, y=y, tooltip=[alt.Tooltip("event_city:N", title="Tournament"), "matches:Q", "points:Q",
-                           "tries:Q", "conversions:Q"])
+        x=x, y=y, tooltip=event_tooltip)
     labels = alt.Chart(by_event).mark_text(dy=-10, fontWeight="bold", fontSize=13, color="#111827").encode(
-        x=x, y=y, text="label:N")
+        x=x, y=y, text="label:N", tooltip=event_tooltip)
     st.subheader("Points by tournament")
     st.altair_chart((bars + labels).properties(height=220).configure_view(stroke=None)
                     .configure_axis(grid=False, domain=False, ticks=False), width="stretch")
