@@ -15,7 +15,8 @@ SEEDS = ROOT / "data" / "seeds"
 COMPETITIONS = ["SVNS", "SVNS 2", "Championship"]
 GENDERS = {"Men's": "men", "Women's": "women"}
 CHAMPIONSHIP_DATE = "April 2027"
-LOGOS = Path(__file__).resolve().parent / "logos"
+LOGOS = Path(__file__).resolve().parent / "logos"  # unused for now: logos are shelved, flags are shown
+FLAGS = Path(__file__).resolve().parent / "flags"  # SVGs from lipis/flag-icons (MIT)
 
 
 def _read(name: str, **kwargs) -> pd.DataFrame:
@@ -40,10 +41,20 @@ def load() -> dict[str, pd.DataFrame]:
 
 
 def team_style(team: pd.Series) -> tuple[str, str, str]:
-    """Primary colour, secondary colour, and an <img> or badge HTML for the team's logo."""
+    """Primary colour, secondary colour, and the team's flag (or an abbreviation badge) as HTML."""
     primary = team.get("primary_color") if isinstance(team.get("primary_color"), str) else "#1F2937"
     secondary = team.get("secondary_color") if isinstance(team.get("secondary_color"), str) else "#6B7280"
-    return primary, secondary, logo_html(str(team.get("abbreviation", "")), str(team.get("short_name", "")))
+    code = team.get("country_code") if isinstance(team.get("country_code"), str) else ""
+    return primary, secondary, flag_html(code, str(team.get("abbreviation", "")), str(team.get("short_name", "")))
+
+
+def flag_html(country_code: str, abbreviation: str, name: str) -> str:
+    """The country's flag from app/flags/, otherwise a badge with the team's abbreviation."""
+    path = FLAGS / f"{country_code}.svg"
+    if country_code and path.exists():
+        data = base64.b64encode(path.read_bytes()).decode("ascii")
+        return f"<img class='team-flag' src='data:image/svg+xml;base64,{data}' alt='{name} flag'>"
+    return f"<div class='team-badge' aria-label='{name}'>{abbreviation}</div>"
 
 
 def logo_data_uri(abbreviation: str) -> str | None:
