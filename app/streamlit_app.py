@@ -10,6 +10,7 @@ import html
 from urllib.parse import urlencode
 
 import altair as alt
+import requests
 import pandas as pd
 import streamlit as st
 
@@ -50,6 +51,24 @@ st.markdown(
                       letter-spacing: .05em; color: white; border: 3px solid rgba(255,255,255,.85);
                       background: rgba(255,255,255,.12);}
       .footnote {color: #6B7280; font-size: .8rem;}
+      .updated {color: #6B7280; font-size: .85rem; margin-top: -.6rem;}
+      /* Phones: smaller title and banner, flag tucked into the corner, KPI cards three to a row. */
+      @media (max-width: 640px) {
+        h1 {font-size: 1.9rem !important;}
+        .team-hero {padding: 1.2rem 1.2rem 1rem;}
+        .team-hero h1 {font-size: 1.7rem !important; padding-right: 4.5rem;}
+        .team-hero p {font-size: .85rem; padding-right: 0;}
+        .team-hero .team-flag {top: 1rem; right: 1rem; transform: none; height: 2.4rem; max-width: 4rem;}
+        .team-hero .team-badge {top: 1rem; right: 1rem; transform: none; width: 3.2rem; height: 3.2rem;
+                                font-size: .9rem;}
+        [data-testid="stHorizontalBlock"]:has([data-testid="stMetric"]) {flex-wrap: wrap; gap: .5rem 0;}
+        [data-testid="stHorizontalBlock"]:has([data-testid="stMetric"]) > [data-testid="stColumn"] {
+            min-width: 33% !important; flex: 1 1 33% !important; width: 33% !important;}
+        [data-testid="stMetricValue"] {font-size: 1.5rem !important;}
+        [data-testid="stMetricLabel"] p {font-size: .75rem !important;}
+        .tbl table {font-size: .8rem;}
+        .tbl th, .tbl td {padding: .4rem .5rem;}
+      }
       .tbl {overflow: auto; border: 1px solid rgba(49,51,63,.12); border-radius: .5rem; margin-bottom: 1rem;}
       .tbl table {width: 100%; border-collapse: collapse; font-size: .9rem; margin: 0;}
       .tbl th, .tbl td {padding: .45rem .7rem; border: none; border-bottom: 1px solid rgba(49,51,63,.08);
@@ -75,16 +94,17 @@ teams = data["dim_team"].set_index("team_id")
 # --------------------------------------------------------------------------- tables
 
 def table(frame: pd.DataFrame, column_config: dict | None = None, left: int = 1,
-          link: tuple[str, str] | None = None, sort_key: str | None = None,
+          link: tuple[str, str] | None = None, player_link: bool = False, sort_key: str | None = None,
           max_height: int | None = None, **_ignored) -> None:
     """An HTML table: the first `left` columns left-aligned, every other header and value centred.
 
     Streamlit's own grid can't centre headers, so tables are drawn as HTML.
     link=(id_col, name_col) turns name_col into a link to that team's page (id_col is not shown).
+    player_link=True links player_name to that player's page (player_id is not shown).
     sort_key makes headers clickable; the sort column and direction live in the URL.
     """
     config = column_config or {}
-    hidden = {link[0]} if link else set()
+    hidden = ({link[0]} if link else set()) | ({"player_id"} if player_link else set())
     cols = [c for c in frame.columns if c not in hidden]
     frame = frame.copy()
 
@@ -140,7 +160,9 @@ def table(frame: pd.DataFrame, column_config: dict | None = None, left: int = 1,
             else:
                 cell = html.escape(str(value))
             if link and col == link[1] and pd.notna(row[link[0]]):
-                cell = f"<a href='{url_with(team=row[link[0]])}' target='_self'>{cell}</a>"
+                cell = f"<a href='{url_with(team=row[link[0]], player='')}' target='_self'>{cell}</a>"
+            if player_link and col == "player_name" and pd.notna(row.get("player_id")):
+                cell = f"<a href='{url_with(player=row['player_id'])}' target='_self'>{cell}</a>"
             cells.append(f"<td class='{align}'>{cell}</td>")
         body.append("<tr>" + "".join(cells) + "</tr>")
 
@@ -378,10 +400,10 @@ def leaders_tab(comp: str, gender: str, leg: str, event_id: str | None) -> None:
     scorers_chart(p, key=f"{comp}-{gender}-{leg}", title="Top 10" + where, colour=NEUTRAL)
 
     view = p[["player_name", "team_name", "position", "matches", "starts",
-              "points", "tries", "conversions", "conversion_rate", "team_id"]]
-    st.caption("Click a column header to sort by it (click again to flip). Click a team to open its page.")
+              "points", "tries", "conversions", "conversion_rate", "team_id", "player_id"]]
+    st.caption("Click a column header to sort by it (click again to flip). Click a player or team to open their page.")
     table(
-        view, left=2, link=("team_id", "team_name"), sort_key="leaders", max_height=560,
+        view, left=2, link=("team_id", "team_name"), player_link=True, sort_key="leaders", max_height=560,
         column_config={
             "player_name": "Player", "team_name": "Team", "position": "Position",
             "matches": st.column_config.NumberColumn("Matches", help="Named in the matchday 12 (starter or replacement)"),
@@ -475,9 +497,44 @@ def results_tab(comp: str, gender: str, leg: str, event_id: str | None) -> None:
     table(view, left=0)
 
 
+REPO = "jeffreyrein9/hsbc_sevens_dashboard"
+
+
+@st.cache_data(ttl=1800, show_spinner=False)
+def last_refresh_run() -> pd.Timestamp | None:
+    """When the daily refresh workflow last succeeded (GitHub's public API), or None if unreachable."""
+    try:
+        r = requests.get(f"https://api.github.com/repos/{REPO}/actions/workflows/refresh.yml/runs",
+                         params={"status": "success", "per_page": 1}, timeout=4)
+        r.raise_for_status()
+        runs = r.json().get("workflow_runs", [])
+        return pd.Timestamp(runs[0]["updated_at"]) if runs else None
+    except Exception:  # noqa: BLE001 - the line just falls back to the data timestamp
+        return None
+
+
+def freshness_line() -> str:
+    """'Refreshed daily · last run ... · latest tournament ...' under the title."""
+    parts = ["🔄 Refreshed daily at 06:00 UTC"]
+    run = last_refresh_run()
+    if run is not None:
+        parts.append(f"last run {run:%b %-d, %H:%M} UTC")
+    else:
+        changed = data["ingest_log"]["changed_at"].max() if not data["ingest_log"].empty else None
+        if changed:
+            parts.append(f"data last changed {pd.Timestamp(changed):%b %-d, %Y}")
+    played = data["events"][data["events"]["event_id"].isin(data["mart_finishes"]["event_id"])]
+    if not played.empty:
+        latest = played.sort_values("end_date").iloc[-1]
+        start, end = pd.Timestamp(latest["start_date"]), pd.Timestamp(latest["end_date"])
+        parts.append(f"latest tournament: {latest['city']} ({start:%b %-d}–{end:%-d})")
+    return " · ".join(parts)
+
+
 def main_page() -> None:
     st.title("🏉 HSBC SVNS Dashboard")
-    st.caption("Standings, point leaders and team pages for the 2026/27 HSBC SVNS series, refreshed daily.")
+    st.caption("Standings, point leaders, team and player pages for the 2026/27 HSBC SVNS series.")
+    st.markdown(f"<p class='updated'>{freshness_line()}</p>", unsafe_allow_html=True)
 
     c1, c2 = st.columns([2, 1])
     default_comp = st.query_params.get("comp", "SVNS")
@@ -524,6 +581,22 @@ def main_page() -> None:
 
 # --------------------------------------------------------------------------- team page
 
+def team_theme(team_id: str) -> str:
+    """Banner gradient, readable banner text and team-coloured pickers. Returns the chart accent colour."""
+    primary, secondary, _ = team_style(teams.loc[team_id])
+    accent = team_colour(team_id)  # drawable on white (Fiji's white primary falls back to black)
+    hero_text = "#111827" if is_light(primary) else "#FFFFFF"
+    st.markdown(
+        f"<style>.team-hero {{background: linear-gradient(120deg, {primary} 0%, {secondary} 100%);}}"
+        f".team-hero h1, .team-hero p {{color: {hero_text} !important;}}"
+        f"[data-testid='stButtonGroup'] button[aria-checked='true'] "
+        f"{{background: {accent}1A !important; border-color: {accent} !important; "
+        f"color: {secondary if is_light(accent) else accent} !important;}}</style>",
+        unsafe_allow_html=True,
+    )
+    return accent
+
+
 def team_page(team_id: str) -> None:
     if team_id not in teams.index:
         st.error("Team not found.")
@@ -534,17 +607,7 @@ def team_page(team_id: str) -> None:
     primary, secondary, logo = team_style(team)
     gender_label = "Men's" if team["gender"] == "men" else "Women's"
 
-    # Team background: a banner in the team's colours, with its flag on the right.
-    accent = team_colour(team_id)  # drawable on white (Fiji's white primary falls back to black)
-    hero_text = "#111827" if is_light(primary) else "#FFFFFF"
-    st.markdown(
-        f"<style>.team-hero {{background: linear-gradient(120deg, {primary} 0%, {secondary} 100%);}}"
-        f".team-hero h1, .team-hero p {{color: {hero_text} !important;}}"
-        f"[data-testid='stButtonGroup'] button[aria-checked='true'] "
-        f"{{background: {accent}1A !important; border-color: {accent} !important; color: {secondary if is_light(accent) else accent} !important;}}"
-        f"</style>",
-        unsafe_allow_html=True,
-    )
+    accent = team_theme(team_id)
 
     if st.button("← Back to dashboard"):
         back_to_main()
@@ -668,8 +731,8 @@ def player_table(players: pd.DataFrame, colour: str) -> None:
         return
     table(
         players[["player_name", "position", "matches", "starts", "points", "tries", "conversions",
-                 "conversion_rate"]],
-        left=2,
+                 "conversion_rate", "player_id"]],
+        left=2, player_link=True,
         column_config={
             "player_name": "Player", "position": "Position",
             "matches": st.column_config.NumberColumn(
@@ -732,14 +795,106 @@ def is_light(hex_colour: str) -> bool:
     return luminance(hex_colour) > 150
 
 
+def back_from_player() -> None:
+    st.query_params.pop("player", None)
+    st.rerun()
+
+
+def player_page(player_id: str) -> None:
+    players = data["dim_player"].set_index("player_id")
+    if player_id not in players.index:
+        st.error("Player not found.")
+        if st.button("← Back"):
+            back_from_player()
+        return
+    player = players.loc[player_id]
+    team_id = str(player["team_id"])
+    team = teams.loc[team_id] if team_id in teams.index else None
+    accent = team_theme(team_id) if team is not None else "#C8102E"
+    flag = team_style(team)[2] if team is not None else ""
+
+    back_label = f"← Back to {team['short_name']}" if st.query_params.get("team") and team is not None \
+        else "← Back"
+    if st.button(back_label):
+        back_from_player()
+
+    log = data["fact_player_match"]
+    log = log[(log["player_id"] == player_id) & log["is_in_matchday_squad"].astype(bool)]
+    gender_label = "Men's" if player["gender"] == "men" else "Women's"
+    comp = log["competition"].iloc[0] if not log.empty else "SVNS"
+    bio = [b for b in (
+        f"{int(player['height_cm'])} cm" if pd.notna(player.get("height_cm")) else "",
+        f"born {player['birth_date']}" if pd.notna(player.get("birth_date")) else "",
+    ) if b]
+    team_link = (f"<a href='{url_with(team=team_id, player='')}' target='_self' style='color:inherit'>"
+                 f"{html.escape(str(player['team_name']))}</a>")
+    st.markdown(
+        f"<div class='team-hero'><h1>{html.escape(str(player['player_name']))}</h1>"
+        f"<p>{team_link} · {html.escape(str(player['position']))} · {gender_label} {comp}"
+        f"{' · ' + ' · '.join(bio) if bio else ''}</p>{flag}</div>",
+        unsafe_allow_html=True,
+    )
+    if log.empty:
+        st.info("No matches in a matchday squad yet.")
+        return
+
+    attempts = int(log["conversions"].sum() + log["missed_conversions"].sum())
+    k = st.columns(6)
+    k[0].metric("Matches", len(log), help="Named in the matchday 12 (starter or replacement)")
+    k[1].metric("Starts", int(log["is_starter"].astype(bool).sum()))
+    k[2].metric("Points", int(log["points"].sum()))
+    k[3].metric("Tries", int(log["tries"].sum()))
+    k[4].metric("Conversions", int(log["conversions"].sum()))
+    k[5].metric("Conversion %", f"{log['conversions'].sum() / attempts:.0%}" if attempts else "N/A")
+
+    # Points per tournament, in the team's colour.
+    by_event = log.groupby(["event_id", "event_city"], as_index=False).agg(
+        kickoff=("kickoff_utc", "min"), points=("points", "sum"), tries=("tries", "sum"),
+        conversions=("conversions", "sum"), matches=("match_id", "count")).sort_values("kickoff")
+    by_event["label"] = by_event["points"].astype(str) + " pts · " + by_event["tries"].astype(str) + " tries"
+    order = list(by_event["event_city"])
+    x = alt.X("event_city:N", sort=order, title=None, axis=alt.Axis(labelAngle=0, labelFontSize=13))
+    y = alt.Y("points:Q", title=None, axis=None,
+              scale=alt.Scale(domain=[0, max(10, by_event["points"].max() * 1.25)]))
+    bars = alt.Chart(by_event).mark_bar(cornerRadiusTopLeft=4, cornerRadiusTopRight=4, color=accent,
+                                        size=70).encode(
+        x=x, y=y, tooltip=[alt.Tooltip("event_city:N", title="Tournament"), "matches:Q", "points:Q",
+                           "tries:Q", "conversions:Q"])
+    labels = alt.Chart(by_event).mark_text(dy=-10, fontWeight="bold", fontSize=13, color="#111827").encode(
+        x=x, y=y, text="label:N")
+    st.subheader("Points by tournament")
+    st.altair_chart((bars + labels).properties(height=220).configure_view(stroke=None)
+                    .configure_axis(grid=False, domain=False, ticks=False), width="stretch")
+
+    # Match log.
+    tm = data["fact_team_match"].set_index(["match_id", "team_id"])
+    rows = []
+    for r in log.sort_values("kickoff_utc").itertuples():
+        m = tm.loc[(r.match_id, r.team_id)] if (r.match_id, r.team_id) in tm.index else None
+        rows.append({
+            "Tournament": r.event_city, "Phase": r.phase,
+            "opponent_name": teams["short_name"].get(m["opponent_id"], "") if m is not None else "",
+            "opponent_id": m["opponent_id"] if m is not None else None,
+            "Result": f"{m['result']} {m['points_for']}-{m['points_against']}" if m is not None else "",
+            "Role": r.squad_role, "Points": r.points, "Tries": r.tries, "Conversions": r.conversions,
+        })
+    st.subheader("Match log")
+    st.caption("Click an opponent to open their page.")
+    table(pd.DataFrame(rows), left=3, link=("opponent_id", "opponent_name"),
+          column_config={"opponent_name": "Opponent"})
+
+
 def ordinal(n: int) -> str:
     return f"{n}{'th' if 10 <= n % 100 <= 20 else {1: 'st', 2: 'nd', 3: 'rd'}.get(n % 10, 'th')}"
 
 
 # --------------------------------------------------------------------------- entry
 
+player_param = st.query_params.get("player")
 team_param = st.query_params.get("team")
-if team_param:
+if player_param:
+    player_page(str(player_param))
+elif team_param:
     team_page(str(team_param))
 else:
     main_page()

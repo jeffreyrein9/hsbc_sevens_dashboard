@@ -37,6 +37,8 @@ def load() -> dict[str, pd.DataFrame]:
     styles = pd.read_csv(SEEDS / "team_styles.csv")
     d["dim_team"] = d["dim_team"].merge(styles, on="abbreviation", how="left")
     d["events"] = pd.read_csv(SEEDS / "events.csv", dtype={"event_id": str})
+    log = ROOT / "data" / "ingest_log.csv"
+    d["ingest_log"] = pd.read_csv(log, usecols=["changed_at"]) if log.exists() else pd.DataFrame()
     return d
 
 

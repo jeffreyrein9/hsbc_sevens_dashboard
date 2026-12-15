@@ -72,3 +72,18 @@ def test_every_team_has_a_flag():
     for code, abbr in zip(styles["country_code"], styles["abbreviation"]):
         assert "<img class='team-flag'" in data.flag_html(code, abbr, abbr), abbr
     assert "team-badge" in data.flag_html("", "XYZ", "Nowhere")
+
+
+def test_every_player_page():
+    players = pd.read_csv(MARTS / "dim_player.csv", dtype={"player_id": str})["player_id"]
+    for player_id in players.head(40):
+        at = run(player=player_id)
+        assert at.markdown
+
+
+def test_player_page_from_team_and_unknown():
+    pid = pd.read_csv(MARTS / "mart_player_leaders.csv", dtype={"player_id": str, "team_id": str}).iloc[0]
+    at = run(player=pid["player_id"], team=pid["team_id"])
+    assert any("Match log" in h.value for h in at.subheader)
+    at = run(player="nobody")
+    assert at.error
