@@ -1,0 +1,277 @@
+"""Fetch HSBC SVNS data from World Rugby's public JSON API into data/raw/.
+
+The pipeline is idempotent:
+  * every item has one fixed path, so a re-run overwrites rather than duplicates;
+  * files are written to a temp file and renamed, so a crash never leaves half a file;
+  * a file is only rewritten when its content changes (compared by sha256);
+  * completed matches (status "C") are fetched once and then skipped;
+  * fields that change on every request (match clock, player age) are stripped
+    before saving, so re-fetching unchanged data gives byte-identical files;
+  * data/ingest_log.csv is upserted by (endpoint, id), never appended.
+
+Running it twice in a row leaves `git status` clean the second time.
+
+Usage:
+    python -m ingest.fetch                 # all events in data/seeds/events.csv
+    python -m ingest.fetch --event <id>    # one event only
+"""
+
+from __future__ import annotations
+
+import argparse
+import csv
+import hashlib
+import json
+import logging
+import os
+import tempfile
+import time
+from dataclasses import dataclass
+from datetime import datetime, timezone
+from pathlib import Path
+from typing import Any, Callable
+
+import requests
+
+API_BASE = "https://api.wr-rims-prod.pulselive.com/rugby/v3"
+ROOT = Path(__file__).resolve().parent.parent
+SEEDS_DIR = ROOT / "data" / "seeds"
+RAW_DIR = ROOT / "data" / "raw"
+LOG_PATH = ROOT / "data" / "ingest_log.csv"
+
+MATCH_ENDPOINTS = ("stats", "timeline", "summary")
+COMPLETED = "C"
+# Keys whose values change on every request even when nothing happened.
+VOLATILE_KEYS = frozenset({"clock", "age"})
+
+log = logging.getLogger("ingest")
+
+FetchJson = Callable[[str], Any]
+
+
+# --------------------------------------------------------------------------- helpers
+
+def slug(value: str) -> str:
+    return value.strip().lower().replace(" ", "")
+
+
+def strip_volatile(obj: Any) -> Any:
+    """Recursively drop keys that change between identical requests."""
+    if isinstance(obj, dict):
+        return {k: strip_volatile(v) for k, v in obj.items() if k not in VOLATILE_KEYS}
+    if isinstance(obj, list):
+        return [strip_volatile(v) for v in obj]
+    return obj
+
+
+def canonical_bytes(obj: Any) -> bytes:
+    """Stable serialisation: same data in, same bytes out."""
+    return (json.dumps(obj, sort_keys=True, indent=2, ensure_ascii=False) + "\n").encode("utf-8")
+
+
+def sha256(data: bytes) -> str:
+    return hashlib.sha256(data).hexdigest()
+
+
+def atomic_write(path: Path, data: bytes) -> None:
+    path.parent.mkdir(parents=True, exist_ok=True)
+    fd, tmp = tempfile.mkstemp(dir=path.parent, prefix=f".{path.name}.", suffix=".tmp")
+    try:
+        with os.fdopen(fd, "wb") as fh:
+            fh.write(data)
+            fh.flush()
+            os.fsync(fh.fileno())
+        os.replace(tmp, path)
+    except BaseException:
+        Path(tmp).unlink(missing_ok=True)
+        raise
+
+
+def http_fetcher(session: requests.Session | None = None, pause: float = 0.5,
+                 retries: int = 4) -> FetchJson:
+    """Polite JSON fetcher: one request at a time, retries with backoff on errors."""
+    session = session or requests.Session()
+    session.headers.update({"User-Agent": "svns-portfolio-pipeline/1.0", "Accept": "application/json"})
+
+    def fetch(url: str) -> Any:
+        for attempt in range(retries):
+            try:
+                resp = session.get(url, timeout=30)
+                if resp.status_code >= 500:
+                    raise requests.HTTPError(f"{resp.status_code} from {url}")
+                resp.raise_for_status()
+                return resp.json()
+            except (requests.ConnectionError, requests.Timeout, requests.HTTPError) as exc:
+                if attempt == retries - 1 or (
+                    isinstance(exc, requests.HTTPError) and exc.response is not None
+                    and exc.response.status_code < 500
+                ):
+                    raise
+                wait = 2 ** attempt
+                log.warning("retrying %s in %ss (%s)", url, wait, exc)
+                time.sleep(wait)
+            finally:
+                time.sleep(pause)
+        raise RuntimeError("unreachable")
+
+    return fetch
+
+
+# --------------------------------------------------------------------------- seeds
+
+@dataclass(frozen=True)
+class Event:
+    event_id: str
+    season: str
+    competition: str
+    gender: str
+    city: str
+
+    @property
+    def folder(self) -> Path:
+        return Path(self.season) / slug(self.competition) / self.gender / self.event_id
+
+
+@dataclass(frozen=True)
+class Series:
+    series_id: str
+    season: str
+    competition: str
+    gender: str
+
+    @property
+    def folder(self) -> Path:
+        return Path(self.season) / slug(self.competition) / self.gender
+
+
+def read_csv(path: Path) -> list[dict[str, str]]:
+    with path.open(newline="", encoding="utf-8") as fh:
+        return list(csv.DictReader(fh))
+
+
+def load_events(path: Path = SEEDS_DIR / "events.csv") -> list[Event]:
+    return [Event(r["event_id"], r["season"], r["competition"], r["gender"], r["city"])
+            for r in read_csv(path)]
+
+
+def load_series(path: Path = SEEDS_DIR / "series.csv") -> list[Series]:
+    return [Series(r["series_id"], r["season"], r["competition"], r["gender"])
+            for r in read_csv(path)]
+
+
+# --------------------------------------------------------------------------- ingest
+
+class IngestLog:
+    """CSV keyed by (endpoint, id). Rows change only when the content changes."""
+
+    FIELDS = ("endpoint", "id", "path", "sha256", "changed_at")
+
+    def __init__(self, path: Path):
+        self.path = path
+        self.rows: dict[tuple[str, str], dict[str, str]] = {}
+        if path.exists():
+            for row in read_csv(path):
+                self.rows[(row["endpoint"], row["id"])] = row
+
+    def upsert(self, endpoint: str, item_id: str, path: str, digest: str, now: str) -> None:
+        key = (endpoint, item_id)
+        old = self.rows.get(key)
+        if old and old["sha256"] == digest and old["path"] == path:
+            return
+        self.rows[key] = {"endpoint": endpoint, "id": item_id, "path": path,
+                          "sha256": digest, "changed_at": now}
+
+    def save(self) -> None:
+        lines = [",".join(self.FIELDS)]
+        for key in sorted(self.rows):
+            lines.append(",".join(self.rows[key][f] for f in self.FIELDS))
+        data = ("\n".join(lines) + "\n").encode("utf-8")
+        if self.path.exists() and self.path.read_bytes() == data:
+            return
+        atomic_write(self.path, data)
+
+
+@dataclass
+class RunStats:
+    fetched: int = 0
+    written: int = 0
+    unchanged: int = 0
+    skipped: int = 0
+
+
+class Ingestor:
+    def __init__(self, fetch_json: FetchJson, raw_dir: Path = RAW_DIR, log_path: Path = LOG_PATH,
+                 now: Callable[[], str] | None = None):
+        self.fetch_json = fetch_json
+        self.raw_dir = raw_dir
+        self.log = IngestLog(log_path)
+        self.now = now or (lambda: datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"))
+        self.stats = RunStats()
+
+    def _save(self, endpoint: str, item_id: str, rel_path: Path, payload: Any) -> None:
+        data = canonical_bytes(strip_volatile(payload))
+        digest = sha256(data)
+        path = self.raw_dir / rel_path
+        if path.exists() and sha256(path.read_bytes()) == digest:
+            self.stats.unchanged += 1
+        else:
+            atomic_write(path, data)
+            self.stats.written += 1
+        self.log.upsert(endpoint, item_id, rel_path.as_posix(), digest, self.now())
+
+    def _get(self, url: str) -> Any:
+        self.stats.fetched += 1
+        return self.fetch_json(url)
+
+    def ingest_standings(self, series: Series) -> None:
+        payload = self._get(f"{API_BASE}/series/{series.series_id}/standings")
+        self._save("standings", series.series_id, series.folder / "standings.json", payload)
+
+    def ingest_event(self, event: Event) -> None:
+        schedule = self._get(f"{API_BASE}/event/{event.event_id}/schedule")
+        self._save("schedule", event.event_id, event.folder / "schedule.json", schedule)
+
+        for match in schedule.get("matches", []):
+            match_id = match["matchId"]
+            completed = match.get("status") == COMPLETED
+            paths = {ep: event.folder / "matches" / f"{match_id}.{ep}.json" for ep in MATCH_ENDPOINTS}
+            if not completed:
+                # Not finished yet: the schedule already holds it; details come once it's done.
+                continue
+            if all((self.raw_dir / p).exists() for p in paths.values()):
+                self.stats.skipped += 1
+                continue
+            for ep, rel in paths.items():
+                payload = self._get(f"{API_BASE}/match/{match_id}/{ep}")
+                self._save(f"match_{ep}", match_id, rel, payload)
+
+    def run(self, events: list[Event], series: list[Series]) -> RunStats:
+        for s in series:
+            log.info("standings: %s %s %s", s.season, s.competition, s.gender)
+            self.ingest_standings(s)
+        for e in events:
+            log.info("event: %s %s %s %s", e.season, e.competition, e.gender, e.city)
+            self.ingest_event(e)
+        self.log.save()
+        return self.stats
+
+
+def main(argv: list[str] | None = None) -> int:
+    parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    parser.add_argument("--event", help="only ingest this event_id")
+    parser.add_argument("--pause", type=float, default=0.5, help="seconds between requests")
+    args = parser.parse_args(argv)
+    logging.basicConfig(level=logging.INFO, format="%(levelname)s %(message)s")
+
+    events = load_events()
+    series = load_series()
+    if args.event:
+        events = [e for e in events if e.event_id == args.event]
+        series = []
+    stats = Ingestor(http_fetcher(pause=args.pause)).run(events, series)
+    log.info("done: %s", stats)
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

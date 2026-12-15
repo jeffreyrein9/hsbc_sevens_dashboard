@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+dbt/target/
+dbt/logs/
+dbt/dbt_packages/
+*.duckdb.wal
+.env
+service_account*.json
+.streamlit/secrets.toml
