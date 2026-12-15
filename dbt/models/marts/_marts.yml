@@ -28,6 +28,11 @@ models:
   - name: fact_player_match
     tests:
       - unique_combo: {columns: [match_id, player_id]}
+    columns:
+      - name: squad_role
+        tests:
+          - accepted_values:
+              values: ['Starter', 'Replacement', 'Non-Playing Reserve', 'Injured']
   - name: mart_finishes
     tests:
       - unique_combo: {columns: [event_id, finish_place]}

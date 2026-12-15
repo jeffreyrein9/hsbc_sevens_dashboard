@@ -14,6 +14,10 @@ select
     sq.position,
     sq.shirt_number,
     sq.is_replacement,
+    case
+        when sq.position in ('Forward', 'Back') then 'Starter'
+        else sq.position
+    end                                                as squad_role,
     sq.position in ('Forward', 'Back', 'Replacement')  as is_in_matchday_squad,
     sq.position in ('Forward', 'Back')                 as is_starter,
     coalesce(ps.points, 0)              as points,

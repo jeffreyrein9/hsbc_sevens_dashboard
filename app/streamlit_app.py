@@ -158,8 +158,8 @@ def leaders_tab(comp: str, gender: str) -> None:
         p = p[p["team_name"].isin(picked)]
     p = p[p["points"] >= min_points].sort_values(["points", "tries"], ascending=False)
 
-    view = p[["player_name", "team_name", "position", "matches", "starts", "points", "tries",
-              "conversions", "conversion_rate", "team_id"]]
+    view = p[["player_name", "team_name", "position", "matches", "starts", "replacement_apps",
+              "non_playing_reserve", "points", "tries", "conversions", "conversion_rate", "team_id"]]
     st.caption("Click any column header to sort by it. Click a row to open the player's team.")
     event = st.dataframe(
         view.drop(columns="team_id"),
@@ -167,7 +167,13 @@ def leaders_tab(comp: str, gender: str) -> None:
         on_select="rerun", selection_mode="single-row", key=f"leaders-{comp}-{gender}",
         column_config={
             "player_name": "Player", "team_name": "Team", "position": "Position",
-            "matches": "Matches", "starts": "Starts", "points": "Points", "tries": "Tries",
+            "matches": st.column_config.NumberColumn("Matches", help="Starts + replacement selections"),
+            "starts": st.column_config.NumberColumn("Starts", help="Named in the starting 7"),
+            "replacement_apps": st.column_config.NumberColumn(
+                "Replacement", help="Named as a replacement (the API doesn't say if they came on)"),
+            "non_playing_reserve": st.column_config.NumberColumn(
+                "Non-playing reserve", help="Travelling reserve, not in the matchday 12"),
+            "points": "Points", "tries": "Tries",
             "conversions": "Conversions",
             "conversion_rate": st.column_config.ProgressColumn(
                 "Conversion %", min_value=0, max_value=1, format="percent"),
@@ -290,11 +296,18 @@ def team_page(team_id: str) -> None:
         players = data["mart_player_leaders"]
         players = players[players["team_id"] == team_id].sort_values(["points", "tries"], ascending=False)
         st.dataframe(
-            players[["player_name", "position", "matches", "starts", "points", "tries", "conversions", "conversion_rate"]],
+            players[["player_name", "position", "matches", "starts", "replacement_apps", "non_playing_reserve",
+                     "points", "tries", "conversions", "conversion_rate"]],
             hide_index=True, use_container_width=True,
             column_config={
-                "player_name": "Player", "position": "Position", "matches": "Matches",
-                "starts": "Starts", "points": "Points", "tries": "Tries", "conversions": "Conversions",
+                "player_name": "Player", "position": "Position",
+                "matches": st.column_config.NumberColumn("Matches", help="Starts + replacement selections"),
+                "starts": st.column_config.NumberColumn("Starts", help="Named in the starting 7"),
+                "replacement_apps": st.column_config.NumberColumn(
+                    "Replacement", help="Named as a replacement (the API doesn't say if they came on)"),
+                "non_playing_reserve": st.column_config.NumberColumn(
+                    "Non-playing reserve", help="Travelling reserve, not in the matchday 12"),
+                "points": "Points", "tries": "Tries", "conversions": "Conversions",
                 "conversion_rate": st.column_config.ProgressColumn(
                     "Conversion %", min_value=0, max_value=1, format="percent"),
             },

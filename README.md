@@ -43,7 +43,7 @@ dbt builds everything from the raw JSON, in two layers. Staging models flatten t
 | `mart_head_to_head` | team × opponent | opponent summaries |
 | `mart_finishes` | team × tournament (every team's finishing place) | podium strip, medal table, team finishing history |
 
-There are 45 dbt tests: unique and not-null keys, plus data checks such as:
+There are 46 dbt tests: unique and not-null keys, plus data checks such as:
 - a player's points equal 5 per try + 2 per conversion (+ 3 per penalty or drop goal)
 - the stats feed's team points match the official scoreline
 - players' points add up to their team's score
@@ -61,7 +61,7 @@ streamlit run app/streamlit_app.py      # from the repo root, opens http://local
 
 - **Main page:** Competition (SVNS / SVNS 2 / Championship) and Men's / Women's filters, then three tabs:
   - **Standings:** top 3 at each tournament, a medal table, and the series table with points per tournament, W-L and points difference
-  - **Point leaders:** every player's matches, starts, points, tries, conversions and conversion %, sortable by any column, with search, team and minimum-points filters
+  - **Point leaders:** every player's matches, starts, replacement and non-playing-reserve selections, points, tries, conversions and conversion %, sortable by any column, with search, team and minimum-points filters
   - **Results:** every match of a chosen tournament
 - **Team pages:** click a team, or a player's row, to open the team's page. It has a banner in the team's colours with its logo (from `app/logos/`, or a badge with the abbreviation until one is added), and shows key numbers, finishing places, players, record against each opponent and results. Links are shareable, e.g. `?team=2413`.
 - Team colours live in `data/seeds/team_styles.csv`. To add logos, see `app/logos/README.md`.
