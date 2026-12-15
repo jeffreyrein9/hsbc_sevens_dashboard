@@ -13,11 +13,11 @@ models:
     columns:
       - name: player_id
         tests: [unique, not_null]
-  - name: fct_match
+  - name: fact_match
     columns:
       - name: match_id
         tests: [unique, not_null]
-  - name: fct_team_match
+  - name: fact_team_match
     description: Each completed match twice, once from each side.
     tests:
       - unique_combo: {columns: [match_id, team_id]}
@@ -25,12 +25,13 @@ models:
       - name: result
         tests:
           - accepted_values: {values: ['W', 'L', 'D']}
-  - name: fct_player_match
+  - name: fact_player_match
     tests:
       - unique_combo: {columns: [match_id, player_id]}
-  - name: mart_podiums
+  - name: mart_finishes
     tests:
       - unique_combo: {columns: [event_id, finish_place]}
+      - unique_combo: {columns: [event_id, team_id]}
   - name: mart_standings
     tests:
       - unique_combo: {columns: [season, competition, gender, team_id]}

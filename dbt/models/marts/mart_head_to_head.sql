@@ -16,7 +16,7 @@ select
     sum(f.points_against)::integer                       as points_against,
     sum(f.point_diff)::integer                           as point_diff,
     max(f.kickoff_utc)                          as last_met_utc
-from {{ ref('fct_team_match') }} as f
+from {{ ref('fact_team_match') }} as f
 join {{ ref('dim_team') }} as t on t.team_id = f.team_id
 join {{ ref('dim_team') }} as o on o.team_id = f.opponent_id
 group by all

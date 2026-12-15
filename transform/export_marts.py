@@ -24,13 +24,13 @@ OUT_DIR = ROOT / "data" / "marts"
 TABLES = {
     "dim_team": ["team_id"],
     "dim_player": ["player_id"],
-    "fct_match": ["match_id"],
-    "fct_team_match": ["match_id", "team_id"],
-    "fct_player_match": ["match_id", "player_id"],
+    "fact_match": ["match_id"],
+    "fact_team_match": ["match_id", "team_id"],
+    "fact_player_match": ["match_id", "player_id"],
     "mart_standings": ["season", "competition", "gender", "team_id"],
     "mart_player_leaders": ["season", "competition", "gender", "player_id", "team_id"],
     "mart_head_to_head": ["season", "competition", "gender", "team_id", "opponent_id"],
-    "mart_podiums": ["event_id", "finish_place"],
+    "mart_finishes": ["event_id", "finish_place"],
 }
 
 

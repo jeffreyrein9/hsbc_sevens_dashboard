@@ -11,6 +11,6 @@ select
     s.height_cm,
     s.weight_kg
 from {{ ref('stg_squads') }} as s
-join {{ ref('fct_match') }} as m using (match_id)
+join {{ ref('fact_match') }} as m using (match_id)
 join {{ ref('dim_team') }} as t on t.team_id = s.team_id
 qualify row_number() over (partition by s.player_id order by m.kickoff_utc desc) = 1

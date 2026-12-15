@@ -1,0 +1,33 @@
+event_id,season,competition,gender,event_city,event_number,finish_place,is_podium,team_id,team_name,abbreviation,series_points_earned,decided_in,decider_score,decider_match_id
+26a10704-1b2c-4ae5-84ea-313302343337,2027,SVNS,women,Cape Town,2,1,true,3954,New Zealand,NZL,20,Cup Final,41-10,7098b85c-a847-4426-89a9-4728676ca66e
+26a10704-1b2c-4ae5-84ea-313302343337,2027,SVNS,women,Cape Town,2,2,true,3927,Australia,AUS,18,Cup Final,41-10,7098b85c-a847-4426-89a9-4728676ca66e
+26a10704-1b2c-4ae5-84ea-313302343337,2027,SVNS,women,Cape Town,2,3,true,3974,USA,USA,16,3rd Place Play-Off,5-26,667049fd-c464-4011-a751-518c0f9f7b9a
+26a10704-1b2c-4ae5-84ea-313302343337,2027,SVNS,women,Cape Town,2,4,false,3937,France,FRA,14,3rd Place Play-Off,5-26,667049fd-c464-4011-a751-518c0f9f7b9a
+26a10704-1b2c-4ae5-84ea-313302343337,2027,SVNS,women,Cape Town,2,5,false,3936,Fiji,FIJ,12,5th Place Play-Off,36-19,895bfdfa-1386-4fd5-9b05-0f6313440bf2
+26a10704-1b2c-4ae5-84ea-313302343337,2027,SVNS,women,Cape Town,2,6,false,3944,Japan,JPN,10,5th Place Play-Off,36-19,895bfdfa-1386-4fd5-9b05-0f6313440bf2
+26a10704-1b2c-4ae5-84ea-313302343337,2027,SVNS,women,Cape Town,2,7,false,3929,Canada,CAN,8,7th Place Play-Off,27-0,ba6b5c3c-13ed-4404-bb14-2594c74a5798
+26a10704-1b2c-4ae5-84ea-313302343337,2027,SVNS,women,Cape Town,2,8,false,3967,Spain,ESP,6,7th Place Play-Off,27-0,ba6b5c3c-13ed-4404-bb14-2594c74a5798
+399c1cb8-594b-4899-907a-05a390367251,2027,SVNS,women,Dubai,1,1,true,3954,New Zealand,NZL,20,Cup Final,0-27,2f2f6f4c-c8c3-4338-be61-c34d64040860
+399c1cb8-594b-4899-907a-05a390367251,2027,SVNS,women,Dubai,1,2,true,3944,Japan,JPN,18,Cup Final,0-27,2f2f6f4c-c8c3-4338-be61-c34d64040860
+399c1cb8-594b-4899-907a-05a390367251,2027,SVNS,women,Dubai,1,3,true,3927,Australia,AUS,16,3rd Place Play-Off,17-12,da89af6a-98a3-4856-abf2-724b594f9626
+399c1cb8-594b-4899-907a-05a390367251,2027,SVNS,women,Dubai,1,4,false,3974,USA,USA,14,3rd Place Play-Off,17-12,da89af6a-98a3-4856-abf2-724b594f9626
+399c1cb8-594b-4899-907a-05a390367251,2027,SVNS,women,Dubai,1,5,false,3937,France,FRA,12,5th Place Play-Off,10-5,061231ff-e36e-406c-a09b-4682a1b5e367
+399c1cb8-594b-4899-907a-05a390367251,2027,SVNS,women,Dubai,1,6,false,3967,Spain,ESP,10,5th Place Play-Off,10-5,061231ff-e36e-406c-a09b-4682a1b5e367
+399c1cb8-594b-4899-907a-05a390367251,2027,SVNS,women,Dubai,1,7,false,3929,Canada,CAN,8,7th Place Play-Off,24-12,61a83198-3a8b-41f9-8df9-4e039cd3d094
+399c1cb8-594b-4899-907a-05a390367251,2027,SVNS,women,Dubai,1,8,false,3936,Fiji,FIJ,6,7th Place Play-Off,24-12,61a83198-3a8b-41f9-8df9-4e039cd3d094
+92263486-d635-4cd8-866d-ac0563c9250e,2027,SVNS,men,Dubai,1,1,true,2413,Fiji,FIJ,20,Cup Final,14-21,18a06388-99b9-461b-b8fa-d013deaad5b4
+92263486-d635-4cd8-866d-ac0563c9250e,2027,SVNS,men,Dubai,1,2,true,2408,Argentina,ARG,18,Cup Final,14-21,18a06388-99b9-461b-b8fa-d013deaad5b4
+92263486-d635-4cd8-866d-ac0563c9250e,2027,SVNS,men,Dubai,1,3,true,2420,South Africa,RSA,16,3rd Place Play-Off,14-19,42df44de-567a-4aef-a693-63a77e4d55a6
+92263486-d635-4cd8-866d-ac0563c9250e,2027,SVNS,men,Dubai,1,4,false,2414,France,FRA,14,3rd Place Play-Off,14-19,42df44de-567a-4aef-a693-63a77e4d55a6
+92263486-d635-4cd8-866d-ac0563c9250e,2027,SVNS,men,Dubai,1,5,false,2416,New Zealand,NZL,12,5th Place Play-Off,21-14,a4325139-15dd-42d8-a8e6-d7902350e8ae
+92263486-d635-4cd8-866d-ac0563c9250e,2027,SVNS,men,Dubai,1,6,false,3913,Spain,ESP,10,5th Place Play-Off,21-14,a4325139-15dd-42d8-a8e6-d7902350e8ae
+92263486-d635-4cd8-866d-ac0563c9250e,2027,SVNS,men,Dubai,1,7,false,2409,Australia,AUS,8,7th Place Play-Off,17-7,f1351438-dc5c-408b-bb1a-7aa5afaa7d85
+92263486-d635-4cd8-866d-ac0563c9250e,2027,SVNS,men,Dubai,1,8,false,2422,USA,USA,6,7th Place Play-Off,17-7,f1351438-dc5c-408b-bb1a-7aa5afaa7d85
+d45db457-09c9-4603-8991-5abbcb94277b,2027,SVNS,men,Cape Town,2,1,true,2408,Argentina,ARG,20,Cup Final,24-17,5e861c90-7578-40cc-90d5-85f4d21451fb
+d45db457-09c9-4603-8991-5abbcb94277b,2027,SVNS,men,Cape Town,2,2,true,2420,South Africa,RSA,18,Cup Final,24-17,5e861c90-7578-40cc-90d5-85f4d21451fb
+d45db457-09c9-4603-8991-5abbcb94277b,2027,SVNS,men,Cape Town,2,3,true,2414,France,FRA,16,3rd Place Play-Off,38-17,10996981-3304-4739-8f5e-4b0442e80b17
+d45db457-09c9-4603-8991-5abbcb94277b,2027,SVNS,men,Cape Town,2,4,false,2413,Fiji,FIJ,14,3rd Place Play-Off,38-17,10996981-3304-4739-8f5e-4b0442e80b17
+d45db457-09c9-4603-8991-5abbcb94277b,2027,SVNS,men,Cape Town,2,5,false,2416,New Zealand,NZL,12,5th Place Play-Off,17-12,8d2ae4f8-2705-45d5-a536-5ceb7643cf23
+d45db457-09c9-4603-8991-5abbcb94277b,2027,SVNS,men,Cape Town,2,6,false,2409,Australia,AUS,10,5th Place Play-Off,17-12,8d2ae4f8-2705-45d5-a536-5ceb7643cf23
+d45db457-09c9-4603-8991-5abbcb94277b,2027,SVNS,men,Cape Town,2,7,false,2422,USA,USA,8,7th Place Play-Off,5-7,460df43e-a767-45ab-987a-1397939a8a9b
+d45db457-09c9-4603-8991-5abbcb94277b,2027,SVNS,men,Cape Town,2,8,false,3913,Spain,ESP,6,7th Place Play-Off,5-7,460df43e-a767-45ab-987a-1397939a8a9b

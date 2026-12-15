@@ -10,7 +10,7 @@ with record as (
         sum(points_against)::integer                         as points_against,
         sum(point_diff)::integer                             as point_diff,
         sum(tries_for)::integer                              as tries_for
-    from {{ ref('fct_team_match') }}
+    from {{ ref('fact_team_match') }}
     group by all
 ),
 
@@ -20,7 +20,7 @@ medals as (
         count(*) filter (where finish_place = 1) as golds,
         count(*) filter (where finish_place = 2) as silvers,
         count(*) filter (where finish_place = 3) as bronzes
-    from {{ ref('mart_podiums') }}
+    from {{ ref('mart_finishes') }}
     group by all
 ),
 

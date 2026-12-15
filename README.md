@@ -35,19 +35,20 @@ dbt builds everything from the raw JSON, in two layers. Staging models flatten t
 | --- | --- | --- |
 | `dim_team` | team (men's and women's ids differ) | names, abbreviations |
 | `dim_player` | player | name, team, position, bio |
-| `fct_match` | match | results, tournament context |
-| `fct_team_match` | team × match (each match twice, once from each side) | team pages |
-| `fct_player_match` | player × match (whole matchday squad) | player stats |
+| `fact_match` | match | results, tournament context |
+| `fact_team_match` | team × match (each match twice, once from each side) | team pages |
+| `fact_player_match` | player × match (whole matchday squad) | player stats |
 | `mart_standings` | team × competition × season | standings, with W-L, points difference and medals |
 | `mart_player_leaders` | player × competition × season | sortable point leaders |
 | `mart_head_to_head` | team × opponent | opponent summaries |
-| `mart_podiums` | tournament × place (1st to 3rd) | podium strip, medal table |
+| `mart_finishes` | team × tournament (every team's finishing place) | podium strip, medal table, team finishing history |
 
-There are 42 dbt tests: unique and not-null keys, plus data checks such as:
+There are 44 dbt tests: unique and not-null keys, plus data checks such as:
 - a player's points equal 5 per try + 2 per conversion (+ 3 per penalty or drop goal)
 - the stats feed's team points match the official scoreline
 - players' points add up to their team's score
-- every finished tournament has exactly three podium places
+- every team at a finished tournament gets exactly one place, numbered 1 to n with no gaps
+- finishing places agree with the official series points (a better finish never earns fewer points)
 
 The marts are exported to sorted CSVs in `data/marts/`, and the dashboards read those.
 

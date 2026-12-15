@@ -18,7 +18,7 @@ select
                                                     as conversion_rate,
     sum(f.yellow_cards)::integer                             as yellow_cards,
     sum(f.red_cards)::integer                                as red_cards
-from {{ ref('fct_player_match') }} as f
+from {{ ref('fact_player_match') }} as f
 join {{ ref('dim_player') }} as p using (player_id)
 join {{ ref('dim_team') }} as t on t.team_id = f.team_id
 group by all

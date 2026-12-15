@@ -22,7 +22,7 @@ select
     coalesce(ps.yellow_cards, 0)        as yellow_cards,
     coalesce(ps.red_cards, 0)           as red_cards
 from {{ ref('stg_squads') }} as sq
-join {{ ref('fct_match') }} as m using (match_id)
+join {{ ref('fact_match') }} as m using (match_id)
 left join {{ ref('stg_player_match_stats') }} as ps
     on ps.match_id = sq.match_id and ps.player_id = sq.player_id
 where m.is_completed
