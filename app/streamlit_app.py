@@ -15,6 +15,9 @@ from data import CHAMPIONSHIP_DATE, COMPETITIONS, GENDERS, load, logo_data_uri, 
 st.set_page_config(page_title="HSBC SVNS Sevens Dashboard", page_icon="🏉", layout="wide")
 
 MEDALS = {1: "🥇", 2: "🥈", 3: "🥉"}
+STAR = ("M0,-1L0.2245,-0.309L0.9511,-0.309L0.3633,0.118L0.5878,0.809L0,0.382L-0.5878,0.809"
+        "L-0.3633,0.118L-0.9511,-0.309L-0.2245,-0.309Z")  # selected tournament marker on the race chart
+NEUTRAL = "#334155"  # one bar colour on the main page; team colours stay on team pages
 
 st.markdown(
     """
@@ -125,7 +128,41 @@ def series_table(comp: str, gender: str) -> tuple[pd.DataFrame, list[str]]:
     return s, cities
 
 
-def standings_tab(comp: str, gender: str) -> None:
+def leg_standings(comp: str, gender: str, leg: str, event_id: str) -> None:
+    """Final placings at one tournament, with its podium."""
+    finishes = data["mart_finishes"]
+    finishes = finishes[finishes["event_id"] == event_id]
+    latest_podium(finishes)
+    tm = data["fact_team_match"]
+    tm = tm[tm["event_id"] == event_id]
+    rec = tm.groupby("team_id").agg(
+        won=("result", lambda r: int((r == "W").sum())), lost=("result", lambda r: int((r == "L").sum())),
+        points_for=("points_for", "sum"), points_against=("points_against", "sum")).reset_index()
+    t = finishes.merge(rec, on="team_id", how="left").sort_values("finish_place")
+    t["point_diff"] = t["points_for"] - t["points_against"]
+    t["Finish"] = t["finish_place"].map(lambda n: f"{MEDALS.get(n, '')} {ordinal(n)}".strip())
+    view = t[["Finish", "team_name", "series_points_earned", "won", "lost", "points_for", "points_against",
+              "point_diff", "team_id"]]
+    st.subheader(f"Final placings at {leg}")
+    st.caption("Click a row to open that team's page.")
+    event = st.dataframe(
+        view.drop(columns="team_id"), hide_index=True, width="stretch", on_select="rerun",
+        selection_mode="single-row", key=f"leg-{event_id}",
+        column_config={
+            "team_name": "Team", "series_points_earned": st.column_config.NumberColumn("Series pts"),
+            "won": "W", "lost": "L", "points_for": "PF", "points_against": "PA",
+            "point_diff": st.column_config.NumberColumn("PD", format="%+d"),
+        },
+    )
+    row = selected_row(event, view)
+    if row is not None:
+        go_to_team(row["team_id"])
+
+
+def standings_tab(comp: str, gender: str, leg: str = "Season", event_id: str | None = None) -> None:
+    if event_id is not None:
+        leg_standings(comp, gender, leg, event_id)
+        return
     s, cities = series_table(comp, gender)
     finishes = data["mart_finishes"]
     finishes = finishes[(finishes["competition"] == comp) & (finishes["gender"] == gender)]
@@ -195,9 +232,6 @@ def race_chart(s: pd.DataFrame, cities: list[str], focus_id: str, key: str,
     tooltip = [alt.Tooltip("team_name:N", title="Team"), "Tournament:N",
                alt.Tooltip("Points:Q", title="Earned"), "Series points:Q"]
     layers = []
-    if selected_city:
-        layers.append(alt.Chart(pd.DataFrame({"Tournament": [selected_city]})).mark_rule(
-            color=colour, opacity=0.12, size=60).encode(x=x))
     layers.append(alt.Chart(long[~long["is_focus"]]).mark_line(color="#D1D5DB", strokeWidth=1.5).encode(
         x=x, y=y, detail="team_name:N", tooltip=tooltip))
     layers.append(alt.Chart(mine).mark_line(color=colour, strokeWidth=4).encode(x=x, y=y))
@@ -206,8 +240,12 @@ def race_chart(s: pd.DataFrame, cities: list[str], focus_id: str, key: str,
                                          cursor="pointer" if pick_key else "default").encode(
         x=x, y=y, tooltip=tooltip)
     layers.append(points.add_params(dot) if pick_key else points)
+    if selected_city:
+        layers.append(alt.Chart(mine[mine["Tournament"] == selected_city]).mark_point(
+            shape=STAR, size=1500, filled=True, color=colour, stroke="white", strokeWidth=2.5,
+            opacity=1).encode(x=x, y=y, tooltip=tooltip))
     layers.append(alt.Chart(mine[mine["step"] >= 0]).mark_text(
-        dy=-15, fontWeight="bold", fontSize=13, color="#111827").encode(x=x, y=y, text="Series points:Q"))
+        dy=-20, fontWeight="bold", fontSize=13, color="#111827").encode(x=x, y=y, text="Series points:Q"))
     chart = alt.layer(*layers).properties(height=320).configure_view(stroke=None)
 
     if not pick_key:
@@ -224,9 +262,13 @@ def race_chart(s: pd.DataFrame, cities: list[str], focus_id: str, key: str,
     st.altair_chart(chart, width="stretch", on_select=on_click, key=key)
 
 
-def leaders_tab(comp: str, gender: str) -> None:
-    p = data["mart_player_leaders"]
-    p = p[(p["competition"] == comp) & (p["gender"] == gender)].copy()
+def leaders_tab(comp: str, gender: str, leg: str, event_id: str | None) -> None:
+    where = "" if event_id is None else f" at {leg}"
+    if event_id is None:
+        p = data["mart_player_leaders"]
+        p = p[(p["competition"] == comp) & (p["gender"] == gender)].copy()
+    else:
+        p = player_stats(None, event_id)
     if p.empty:
         st.info("No player stats yet for this competition.")
         return
@@ -243,7 +285,7 @@ def leaders_tab(comp: str, gender: str) -> None:
         p = p[p["team_name"].isin(picked)]
     p = p[p["points"] >= min_points].sort_values(["points", "tries"], ascending=False)
 
-    scorers_chart(p, key=f"{comp}-{gender}", title="Top 10")
+    scorers_chart(p, key=f"{comp}-{gender}-{leg}", title="Top 10" + where, colour=NEUTRAL)
 
     view = p[["player_name", "team_name", "position", "matches", "starts", "replacement_apps",
               "non_playing_reserve", "points", "tries", "conversions", "conversion_rate", "team_id"]]
@@ -251,7 +293,7 @@ def leaders_tab(comp: str, gender: str) -> None:
     event = st.dataframe(
         view.drop(columns="team_id"),
         hide_index=True, width="stretch", height=560,
-        on_select="rerun", selection_mode="single-row", key=f"leaders-{comp}-{gender}",
+        on_select="rerun", selection_mode="single-row", key=f"leaders-{comp}-{gender}-{leg}",
         column_config={
             "player_name": "Player", "team_name": "Team", "position": "Position",
             "matches": st.column_config.NumberColumn("Matches", help="Starts + replacement selections"),
@@ -274,8 +316,12 @@ def leaders_tab(comp: str, gender: str) -> None:
 METRICS = {"Points": "points", "Tries": "tries", "Conversions": "conversions"}
 
 
-def scorers_chart(p: pd.DataFrame, key: str, title: str, n: int = 10, badges: bool = True) -> None:
-    """Top players for one metric: bars in each team's colour, logo or abbreviation inside the bar."""
+def scorers_chart(p: pd.DataFrame, key: str, title: str, n: int = 10, badges: bool = True,
+                  colour: str | None = None) -> None:
+    """Top players for one metric, logo or abbreviation inside the bar.
+
+    Bars use one colour when `colour` is given (main page), otherwise each player's team colour.
+    """
     if p.empty:
         return
     st.subheader(title)
@@ -286,7 +332,7 @@ def scorers_chart(p: pd.DataFrame, key: str, title: str, n: int = 10, badges: bo
         st.caption(f"No {label.lower()} yet.")
         return
     top["value"] = top[metric]
-    top["colour"] = top["team_id"].map(team_colour)
+    top["colour"] = colour if colour else top["team_id"].map(team_colour)
     top["outline"] = top["colour"].map(lambda c: "#1F2937" if is_light(c) else c)
     top["text_colour"] = top["colour"].map(lambda c: "#111827" if is_light(c) else "#FFFFFF")
     top["logo"] = top["abbreviation"].map(logo_data_uri)
@@ -315,15 +361,19 @@ def scorers_chart(p: pd.DataFrame, key: str, title: str, n: int = 10, badges: bo
     st.altair_chart(chart, width="stretch")
 
 
-def results_tab(comp: str, gender: str) -> None:
+def results_tab(comp: str, gender: str, leg: str, event_id: str | None) -> None:
     m = data["fact_match"]
     m = m[(m["competition"] == comp) & (m["gender"] == gender) & m["is_completed"]]
     if m.empty:
         st.info("No results yet.")
         return
-    cities = m.sort_values("event_number")["event_city"].unique().tolist()
-    city = st.selectbox("Tournament", cities, index=len(cities) - 1)
-    m = m[m["event_city"] == city].sort_values("match_number")
+    if event_id is None:
+        cities = m.sort_values("event_number")["event_city"].unique().tolist()
+        city = st.selectbox("Tournament", cities, index=len(cities) - 1)
+        m = m[m["event_city"] == city]
+    else:
+        m = m[m["event_id"] == event_id]
+    m = m.sort_values("match_number")
     name = teams["short_name"]
     view = pd.DataFrame({
         "Match": m["match_number"],
@@ -358,13 +408,28 @@ def main_page() -> None:
                  "This tab fills in automatically once its results are published.")
         return
 
+    # Season or one leg of the series; filters every tab.
+    finishes = data["mart_finishes"]
+    legs = (finishes[(finishes["competition"] == comp) & (finishes["gender"] == gender)]
+            [["event_city", "event_number", "event_id"]].drop_duplicates().sort_values("event_number"))
+    leg_ids = dict(zip(legs["event_city"], legs["event_id"]))
+    leg_key = f"leg-{comp}-{gender}"
+    wanted = st.query_params.get("leg", "Season")
+    if st.session_state.get(leg_key) not in ["Season", *leg_ids]:
+        st.session_state[leg_key] = wanted if wanted in leg_ids else "Season"
+    if leg_ids:
+        st.segmented_control("Show", ["Season", *leg_ids], key=leg_key)
+    leg = st.session_state.get(leg_key) or "Season"
+    st.query_params["leg"] = leg
+    event_id = leg_ids.get(leg)
+
     t1, t2, t3 = st.tabs(["Standings", "Point leaders", "Results"])
     with t1:
-        standings_tab(comp, gender)
+        standings_tab(comp, gender, leg, event_id)
     with t2:
-        leaders_tab(comp, gender)
+        leaders_tab(comp, gender, leg, event_id)
     with t3:
-        results_tab(comp, gender)
+        results_tab(comp, gender, leg, event_id)
 
 
 # --------------------------------------------------------------------------- team page
@@ -479,10 +544,11 @@ def tournament_matches(team_id: str, event_id: str) -> None:
     )
 
 
-def player_stats(team_id: str, event_id: str | None) -> pd.DataFrame:
-    """Per-player totals for the season or one tournament (same rules as mart_player_leaders)."""
+def player_stats(team_id: str | None, event_id: str | None) -> pd.DataFrame:
+    """Per-player totals for a team and/or one tournament (same rules as mart_player_leaders)."""
     f = data["fact_player_match"]
-    f = f[f["team_id"] == team_id]
+    if team_id is not None:
+        f = f[f["team_id"] == team_id]
     if event_id is not None:
         f = f[f["event_id"] == event_id]
     if f.empty:
@@ -492,16 +558,15 @@ def player_stats(team_id: str, event_id: str | None) -> pd.DataFrame:
         starts=f["squad_role"].eq("Starter"),
         replacement_apps=f["squad_role"].eq("Replacement"),
         non_playing_reserve=f["squad_role"].eq("Non-Playing Reserve"),
-    ).groupby("player_id")[["matches", "starts", "replacement_apps", "non_playing_reserve",
+    ).groupby(["player_id", "team_id"])[["matches", "starts", "replacement_apps", "non_playing_reserve",
                              "points", "tries", "conversions", "missed_conversions"]].sum()
     g = g[g["matches"] > 0]
     attempts = g["conversions"] + g["missed_conversions"]
     g["conversion_rate"] = (g["conversions"] / attempts.where(attempts > 0)).round(3)
     players = data["dim_player"].set_index("player_id")[["player_name", "position"]]
-    g = g.join(players).reset_index()
-    g["team_id"] = team_id
-    g["team_name"] = teams.loc[team_id, "short_name"]
-    g["abbreviation"] = teams.loc[team_id, "abbreviation"]
+    g = g.reset_index().join(players, on="player_id")
+    g["team_name"] = g["team_id"].map(teams["short_name"])
+    g["abbreviation"] = g["team_id"].map(teams["abbreviation"])
     return g.sort_values(["points", "tries", "player_name"], ascending=[False, False, True])
 
 
