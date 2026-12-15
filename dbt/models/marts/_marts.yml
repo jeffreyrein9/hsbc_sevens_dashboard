@@ -28,11 +28,6 @@ models:
   - name: fact_player_match
     tests:
       - unique_combo: {columns: [match_id, player_id]}
-    columns:
-      - name: played_status
-        tests:
-          - accepted_values:
-              values: ['Started', 'Came on', 'On the bench, not seen', 'Not in matchday squad']
   - name: mart_finishes
     tests:
       - unique_combo: {columns: [event_id, finish_place]}

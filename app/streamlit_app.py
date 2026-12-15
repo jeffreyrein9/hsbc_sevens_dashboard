@@ -13,9 +13,6 @@ from data import CHAMPIONSHIP_DATE, COMPETITIONS, GENDERS, load, team_style
 
 st.set_page_config(page_title="HSBC SVNS Sevens Dashboard", page_icon="🏉", layout="wide")
 
-SUB_HELP = ("Times they came off the bench and the data proves it (they scored, got a card or came on "
-            "for a head injury). The API doesn't record other substitutions or minutes played.")
-
 MEDALS = {1: "🥇", 2: "🥈", 3: "🥉"}
 
 st.markdown(
@@ -161,8 +158,8 @@ def leaders_tab(comp: str, gender: str) -> None:
         p = p[p["team_name"].isin(picked)]
     p = p[p["points"] >= min_points].sort_values(["points", "tries"], ascending=False)
 
-    view = p[["player_name", "team_name", "position", "matches", "starts", "confirmed_sub_appearances",
-              "points", "tries", "conversions", "conversion_rate", "team_id"]]
+    view = p[["player_name", "team_name", "position", "matches", "starts", "points", "tries",
+              "conversions", "conversion_rate", "team_id"]]
     st.caption("Click any column header to sort by it. Click a row to open the player's team.")
     event = st.dataframe(
         view.drop(columns="team_id"),
@@ -170,10 +167,7 @@ def leaders_tab(comp: str, gender: str) -> None:
         on_select="rerun", selection_mode="single-row", key=f"leaders-{comp}-{gender}",
         column_config={
             "player_name": "Player", "team_name": "Team", "position": "Position",
-            "matches": st.column_config.NumberColumn("Matches", help="Named in the matchday 12"),
-            "starts": "Starts",
-            "confirmed_sub_appearances": st.column_config.NumberColumn("Sub apps (confirmed)", help=SUB_HELP),
-            "points": "Points", "tries": "Tries",
+            "matches": "Matches", "starts": "Starts", "points": "Points", "tries": "Tries",
             "conversions": "Conversions",
             "conversion_rate": st.column_config.ProgressColumn(
                 "Conversion %", min_value=0, max_value=1, format="percent"),
@@ -296,14 +290,11 @@ def team_page(team_id: str) -> None:
         players = data["mart_player_leaders"]
         players = players[players["team_id"] == team_id].sort_values(["points", "tries"], ascending=False)
         st.dataframe(
-            players[["player_name", "position", "matches", "starts", "confirmed_sub_appearances",
-                     "points", "tries", "conversions", "conversion_rate"]],
+            players[["player_name", "position", "matches", "starts", "points", "tries", "conversions", "conversion_rate"]],
             hide_index=True, use_container_width=True,
             column_config={
                 "player_name": "Player", "position": "Position", "matches": "Matches",
-                "starts": "Starts",
-                "confirmed_sub_appearances": st.column_config.NumberColumn("Sub apps (confirmed)", help=SUB_HELP),
-                "points": "Points", "tries": "Tries", "conversions": "Conversions",
+                "starts": "Starts", "points": "Points", "tries": "Tries", "conversions": "Conversions",
                 "conversion_rate": st.column_config.ProgressColumn(
                     "Conversion %", min_value=0, max_value=1, format="percent"),
             },

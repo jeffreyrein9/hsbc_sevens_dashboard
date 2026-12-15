@@ -37,21 +37,19 @@ dbt builds everything from the raw JSON, in two layers. Staging models flatten t
 | `dim_player` | player | name, team, position, bio |
 | `fact_match` | match | results, tournament context |
 | `fact_team_match` | team × match (each match twice, once from each side) | team pages |
-| `fact_player_match` | player × match (everyone listed) | player stats, played status |
+| `fact_player_match` | player × match (whole matchday squad) | player stats |
 | `mart_standings` | team × competition × season | standings, with W-L, points difference and medals |
 | `mart_player_leaders` | player × competition × season | sortable point leaders |
 | `mart_head_to_head` | team × opponent | opponent summaries |
 | `mart_finishes` | team × tournament (every team's finishing place) | podium strip, medal table, team finishing history |
 
-There are 47 dbt tests: unique and not-null keys, plus data checks such as:
+There are 45 dbt tests: unique and not-null keys, plus data checks such as:
 - a player's points equal 5 per try + 2 per conversion (+ 3 per penalty or drop goal)
 - the stats feed's team points match the official scoreline
 - players' points add up to their team's score
 - every team at a finished tournament gets exactly one place, numbered 1 to n with no gaps
 - finishing places agree with the official series points (a better finish never earns fewer points)
 - anyone who scored was in the matchday squad
-
-**Known data gap:** the API has no minutes played and doesn't log ordinary substitutions, only head-injury (HIA) replacements. So `played_status` marks a replacement as "Came on" only when the timeline proves it (a score, a card or an HIA sub). Otherwise it's "On the bench, not seen".
 
 The marts are exported to sorted CSVs in `data/marts/`, and the dashboards read those.
 
