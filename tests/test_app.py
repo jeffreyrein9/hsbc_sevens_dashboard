@@ -53,3 +53,11 @@ def test_logo_file_used_when_present(tmp_path, monkeypatch):
     (tmp_path / "NZL.svg").write_text("<svg xmlns='http://www.w3.org/2000/svg'/>")
     html = data.logo_html("NZL", "New Zealand")
     assert "<img" in html and "image/svg+xml" in html
+
+
+@pytest.mark.parametrize("gender", ["Men's", "Women's"])
+@pytest.mark.parametrize("leg", ["Dubai", "Cape Town", "Nowhere"])
+def test_main_page_one_leg(gender, leg):
+    at = run(comp="SVNS", gender=gender, leg=leg)
+    if leg != "Nowhere":
+        assert any(f"Final placings at {leg}" in h.value for h in at.subheader)
