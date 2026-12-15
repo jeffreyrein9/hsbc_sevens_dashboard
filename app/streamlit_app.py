@@ -15,7 +15,7 @@ import streamlit as st
 
 from data import CHAMPIONSHIP_DATE, COMPETITIONS, GENDERS, load, logo_data_uri, team_style
 
-st.set_page_config(page_title="HSBC SVNS Sevens Dashboard", page_icon="🏉", layout="wide")
+st.set_page_config(page_title="HSBC SVNS Dashboard", page_icon="🏉", layout="wide")
 
 MEDALS = {1: "🥇", 2: "🥈", 3: "🥉"}
 STAR = ("M0,-1L0.2245,-0.309L0.9511,-0.309L0.3633,0.118L0.5878,0.809L0,0.382L-0.5878,0.809"
@@ -476,7 +476,7 @@ def results_tab(comp: str, gender: str, leg: str, event_id: str | None) -> None:
 
 
 def main_page() -> None:
-    st.title("🏉 HSBC SVNS Sevens Dashboard")
+    st.title("🏉 HSBC SVNS Dashboard")
     st.caption("Standings, point leaders and team pages for the 2026/27 HSBC SVNS series, refreshed daily.")
 
     c1, c2 = st.columns([2, 1])
