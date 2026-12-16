@@ -87,6 +87,11 @@ def atomic_write(path: Path, data: bytes) -> None:
         raise
 
 
+# The API occasionally answers 401/403/429 for a few seconds (seen 2026-12-16 on a
+# public endpoint that needs no auth), so these are retried like 5xx errors.
+RETRYABLE_4XX = {401, 403, 429}
+
+
 def http_fetcher(session: requests.Session | None = None, pause: float = 0.5,
                  retries: int = 5) -> FetchJson:
     """Polite JSON fetcher: one request at a time, retries with backoff on errors."""
@@ -97,7 +102,7 @@ def http_fetcher(session: requests.Session | None = None, pause: float = 0.5,
         for attempt in range(retries):
             try:
                 resp = session.get(url, timeout=60)
-                if resp.status_code >= 500:
+                if resp.status_code >= 500 or resp.status_code in RETRYABLE_4XX:
                     raise requests.HTTPError(f"{resp.status_code} from {url}")
                 resp.raise_for_status()
                 return resp.json()
