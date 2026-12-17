@@ -8,11 +8,15 @@ The pipeline is idempotent:
   * fields that change on every request (match clock, player age) are stripped
     before saving, so re-fetching unchanged data gives byte-identical files;
   * data/ingest_log.csv is upserted by (endpoint, id), never appended.
+  * new tournaments are found in each series' standings (its `events` list) and
+    added to data/seeds/events.csv once they have started; the seed is rewritten
+    sorted, and only when a new event appears.
 
 Running it twice in a row leaves `git status` clean the second time.
 
 Usage:
-    python -m ingest.fetch                 # all events in data/seeds/events.csv
+    python -m ingest.fetch                 # all events in data/seeds/events.csv, plus any
+                                           # newly started ones found in the standings
     python -m ingest.fetch --event <id>    # one event only
 """
 
@@ -21,6 +25,7 @@ from __future__ import annotations
 import argparse
 import csv
 import hashlib
+import io
 import json
 import logging
 import os
@@ -159,6 +164,54 @@ def load_events(path: Path = SEEDS_DIR / "events.csv") -> list[Event]:
             for r in read_csv(path)]
 
 
+EVENT_FIELDS = ("event_id", "season", "competition", "gender", "city", "start_date", "end_date")
+
+
+def discover_events(standings: Any, series: Series, now_ms: int) -> list[dict[str, str]]:
+    """Seed rows for every tournament in a series' standings that has started.
+
+    The standings payload lists each leg of the season (`events`), including
+    future ones. A leg is only taken once its start time has passed, so the
+    dashboard never shows a tournament with no matches yet.
+    """
+    rows = []
+    for ev in standings.get("events") or []:
+        start, end = ev.get("start") or {}, ev.get("end") or {}
+        if not ev.get("id") or start.get("millis") is None or start["millis"] > now_ms:
+            continue
+        rows.append({
+            "event_id": str(ev["id"]), "season": series.season, "competition": series.competition,
+            "gender": series.gender, "city": ev.get("abbr") or ev.get("label") or "",
+            "start_date": start.get("label") or "", "end_date": end.get("label") or "",
+        })
+    return rows
+
+
+def add_events_to_seed(path: Path, rows: list[dict[str, str]]) -> list[Event]:
+    """Add rows whose event_id isn't in the seed yet. Returns the events added.
+
+    Existing rows are never changed (a hand edit stays put). The file is rewritten
+    sorted by series and start date, and only when something new was added.
+    """
+    existing = read_csv(path) if path.exists() else []
+    known = {r["event_id"] for r in existing}
+    new = []
+    for r in rows:
+        if r["event_id"] not in known:
+            known.add(r["event_id"])
+            new.append(r)
+    if not new:
+        return []
+    merged = sorted(existing + new, key=lambda r: (r["season"], r["competition"], r["start_date"],
+                                                   r["gender"], r["event_id"]))
+    buf = io.StringIO()
+    writer = csv.DictWriter(buf, fieldnames=EVENT_FIELDS, lineterminator="\n", extrasaction="ignore")
+    writer.writeheader()
+    writer.writerows(merged)
+    atomic_write(path, buf.getvalue().encode("utf-8"))
+    return [Event(r["event_id"], r["season"], r["competition"], r["gender"], r["city"]) for r in new]
+
+
 def load_series(path: Path = SEEDS_DIR / "series.csv") -> list[Series]:
     return [Series(r["series_id"], r["season"], r["competition"], r["gender"])
             for r in read_csv(path)]
@@ -207,8 +260,12 @@ class RunStats:
 
 class Ingestor:
     def __init__(self, fetch_json: FetchJson, raw_dir: Path = RAW_DIR, log_path: Path = LOG_PATH,
-                 now: Callable[[], str] | None = None):
+                 now: Callable[[], str] | None = None, events_seed: Path | None = None,
+                 now_ms: Callable[[], int] | None = None):
         self.fetch_json = fetch_json
+        # Where discovered events are recorded. None turns discovery off.
+        self.events_seed = events_seed
+        self.now_ms = now_ms or (lambda: int(time.time() * 1000))
         self.raw_dir = raw_dir
         self.log = IngestLog(log_path)
         self.now = now or (lambda: datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"))
@@ -229,9 +286,10 @@ class Ingestor:
         self.stats.fetched += 1
         return self.fetch_json(url)
 
-    def ingest_standings(self, series: Series) -> None:
+    def ingest_standings(self, series: Series) -> Any:
         payload = self._get(f"{API_BASE}/series/{series.series_id}/standings")
         self._save("standings", series.series_id, series.folder / "standings.json", payload)
+        return payload
 
     def ingest_event(self, event: Event) -> None:
         schedule = self._get(f"{API_BASE}/event/{event.event_id}/schedule")
@@ -260,9 +318,18 @@ class Ingestor:
                 self._save(f"match_{ep}", match_id, rel, payload)
 
     def run(self, events: list[Event], series: list[Series]) -> RunStats:
+        discovered: list[dict[str, str]] = []
         for s in series:
             log.info("standings: %s %s %s", s.season, s.competition, s.gender)
-            self.ingest_standings(s)
+            standings = self.ingest_standings(s)
+            discovered += discover_events(standings, s, self.now_ms())
+        if self.events_seed is not None and discovered:
+            known = {e.event_id for e in events}
+            for e in add_events_to_seed(self.events_seed, discovered):
+                if e.event_id not in known:
+                    log.info("new event found in standings: %s %s %s %s",
+                             e.season, e.competition, e.gender, e.city)
+                    events = [*events, e]
         for e in events:
             log.info("event: %s %s %s %s", e.season, e.competition, e.gender, e.city)
             self.ingest_event(e)
@@ -282,7 +349,8 @@ def main(argv: list[str] | None = None) -> int:
     if args.event:
         events = [e for e in events if e.event_id == args.event]
         series = []
-    stats = Ingestor(http_fetcher(pause=args.pause)).run(events, series)
+    seed = None if args.event else SEEDS_DIR / "events.csv"
+    stats = Ingestor(http_fetcher(pause=args.pause), events_seed=seed).run(events, series)
     log.info("done: fetched=%d written=%d unchanged=%d skipped=%d failed=%d",
              stats.fetched, stats.written, stats.unchanged, stats.skipped, len(stats.failed))
     if stats.failed:
