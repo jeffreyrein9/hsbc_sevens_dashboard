@@ -76,6 +76,8 @@ streamlit run app/streamlit_app.py      # from the repo root, opens http://local
 
 **Deploying (free):** on [Streamlit Community Cloud](https://share.streamlit.io), choose **Create app**, pick this repo and branch `main`, and set the main file to `app/streamlit_app.py`. It redeploys on every push, including the daily data commit.
 
+**Keeping it awake:** free Streamlit apps sleep after ~12 hours without visitors. The `Keep Streamlit app awake` workflow (`.github/workflows/keep-awake.yml`) opens the app every 6 hours in a headless browser and clicks the wake-up button if it shows.
+
 ## Browse and query the tables
 
 ### On GitHub, with no setup
