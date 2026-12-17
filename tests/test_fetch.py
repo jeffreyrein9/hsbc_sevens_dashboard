@@ -143,3 +143,73 @@ def test_failed_match_is_skipped_then_retried(setup):
         assert second.written == 1  # only the missing file; stats/timeline unchanged
     finally:
         FakeApi.__call__ = real_call
+
+
+# --------------------------------------------------------------------------- event discovery
+
+DAY = 86_400_000
+NOW = 1_800_000_000_000
+SEED_HEADER = "event_id,season,competition,gender,city,start_date,end_date\n"
+
+
+def _leg(eid: str, city: str, start_ms: int) -> dict:
+    return {"id": eid, "abbr": city, "start": {"millis": start_ms, "label": f"d{start_ms // DAY}"},
+            "end": {"millis": start_ms + DAY, "label": f"d{start_ms // DAY + 1}"}}
+
+
+@pytest.fixture
+def discovery(tmp_path):
+    api = FakeApi()
+    api.responses[f"{API_BASE}/series/ser1/standings"] = {"entries": [], "events": [
+        _leg("ev1", "Dubai", NOW - 30 * DAY),      # already in the seed
+        _leg("ev2", "Singapore", NOW - DAY),       # started: should be found
+        _leg("ev3", "Perth", NOW + 7 * DAY),       # future: not yet
+    ]}
+    api.responses[f"{API_BASE}/event/ev2/schedule"] = {"event": {"id": "ev2"}, "matches": []}
+    seed = tmp_path / "events.csv"
+    seed.write_text(SEED_HEADER + "ev1,2027,SVNS,men,Dubai,d0,d1\n")
+    clock = {"now": NOW}
+
+    def run():
+        from ingest.fetch import load_events
+        return Ingestor(api, raw_dir=tmp_path / "raw", log_path=tmp_path / "log.csv", now=lambda: "t",
+                        events_seed=seed, now_ms=lambda: clock["now"]).run(load_events(seed), [SERIES])
+
+    return api, seed, clock, run
+
+
+def test_started_event_is_added_and_ingested(discovery):
+    api, seed, _, run = discovery
+    run()
+    lines = seed.read_text().splitlines()
+    assert [l.split(",")[0] for l in lines[1:]] == ["ev1", "ev2"]
+    assert lines[2].split(",")[1:5] == ["2027", "SVNS", "men", "Singapore"]
+    assert f"{API_BASE}/event/ev2/schedule" in api.calls
+    assert f"{API_BASE}/event/ev3/schedule" not in api.calls
+
+
+def test_hand_edited_row_is_kept(discovery):
+    _, seed, _, run = discovery
+    seed.write_text(SEED_HEADER + "ev1,2027,SVNS,men,Dubai (edited),d0,d1\n")
+    run()
+    assert "Dubai (edited)" in seed.read_text()
+
+
+def test_discovery_is_idempotent(discovery):
+    _, seed, _, run = discovery
+    run()
+    before = seed.read_bytes()
+    mtime = seed.stat().st_mtime_ns
+    run()
+    assert seed.read_bytes() == before
+    assert seed.stat().st_mtime_ns == mtime  # not even rewritten
+
+
+def test_future_event_added_once_it_starts(discovery):
+    api, seed, clock, run = discovery
+    api.responses[f"{API_BASE}/event/ev3/schedule"] = {"event": {"id": "ev3"}, "matches": []}
+    run()
+    assert "ev3" not in seed.read_text()
+    clock["now"] = NOW + 8 * DAY
+    run()
+    assert [l.split(",")[0] for l in seed.read_text().splitlines()[1:]] == ["ev1", "ev2", "ev3"]

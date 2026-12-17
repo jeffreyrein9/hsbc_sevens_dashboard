@@ -125,14 +125,14 @@ Running the pipeline twice changes nothing the second time, and CI checks for th
 python -m venv .venv && source .venv/bin/activate   # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
 python -m pytest tests -q        # unit tests, no network
-python -m ingest.fetch           # pulls every event listed in data/seeds/events.csv
+python -m ingest.fetch           # pulls every event in data/seeds/events.csv, adding new ones
 dbt build --project-dir dbt --profiles-dir dbt   # models + tests -> data/svns.duckdb
 python -m transform.export_marts                 # marts -> data/marts/*.csv
 ```
 
 Run every command from the repo root.
 
-When a new tournament is published, add its event IDs to `data/seeds/events.csv`.
+New tournaments are picked up automatically: each series' standings list every leg of the season, and the refresh adds a leg to `data/seeds/events.csv` once it has started. You can still add an event by hand.
 
 ## Data source
 
