@@ -531,15 +531,15 @@ def last_refresh_run() -> pd.Timestamp | None:
 
 
 def freshness_line() -> str:
-    """'Refreshed daily · last run ... · latest tournament ...' under the title."""
-    parts = ["🔄 Refreshed daily at 06:00 UTC"]
+    """'Last refreshed ... · latest tournament ...' under the title."""
+    parts = []
     run = last_refresh_run()
     if run is not None:
-        parts.append(f"last run {run:%b %-d, %H:%M} UTC")
+        parts.append(f"🔄 Last refreshed {run:%b %-d, %H:%M} UTC")
     else:
         changed = data["ingest_log"]["changed_at"].max() if not data["ingest_log"].empty else None
         if changed:
-            parts.append(f"data last changed {pd.Timestamp(changed):%b %-d, %Y}")
+            parts.append(f"🔄 Last refreshed {pd.Timestamp(changed):%b %-d, %Y}")
     played = data["events"][data["events"]["event_id"].isin(data["mart_finishes"]["event_id"])]
     if not played.empty:
         latest = played.sort_values("end_date").iloc[-1]
