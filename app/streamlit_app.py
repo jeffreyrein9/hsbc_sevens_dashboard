@@ -82,6 +82,23 @@ st.markdown(
                  vertical-align: middle; margin-right: .4rem; overflow: hidden;}
       .tbl .bar span {display: block; height: 100%;}
       .tbl small {color: #5B6170;}
+      /* Yellow / red card icons; a match with both gets one card split corner to corner. */
+      .cards {display: inline-flex; align-items: center; gap: 3px; margin-left: .4rem; vertical-align: -2px;}
+      .rcard {display: inline-block; width: 10px; height: 14px; border-radius: 2px;
+              box-shadow: 0 0 0 1px rgba(0,0,0,.18);}
+      .rcard.y {background: #FACC15;} .rcard.r {background: #DC2626;}
+      .rcard.yr {background: linear-gradient(135deg, #FACC15 0 50%, #DC2626 50% 100%);}
+      .cards small {font-size: .72rem; color: #5B6170; margin-left: 1px;}
+      .kpi-cards {font-family: inherit;}
+      .kpi-cards .lbl {font-size: .875rem; color: rgb(49,51,63); padding-top: 3px; margin-bottom: .25rem;}
+      .kpi-cards .val {font-size: 2.25rem; line-height: 1.2; display: flex; align-items: center; gap: .9rem;}
+      .kpi-cards .val span {display: inline-flex; align-items: center; gap: .35rem;}
+      .kpi-cards .rcard {width: 17px; height: 24px; border-radius: 3px;}
+      @media (max-width: 640px) {
+        .kpi-cards .val {font-size: 1.5rem; gap: .6rem;}
+        .kpi-cards .lbl {font-size: .75rem;}
+        .kpi-cards .rcard {width: 12px; height: 17px;}
+      }
     </style>
     """,
     unsafe_allow_html=True,
@@ -95,13 +112,14 @@ teams = data["dim_team"].set_index("team_id")
 
 def table(frame: pd.DataFrame, column_config: dict | None = None, left: int = 1,
           link: tuple[str, str] | None = None, player_link: bool = False, sort_key: str | None = None,
-          max_height: int | None = None, **_ignored) -> None:
+          max_height: int | None = None, html_cols: tuple[str, ...] = (), **_ignored) -> None:
     """An HTML table: the first `left` columns left-aligned, every other header and value centred.
 
     Streamlit's own grid can't centre headers, so tables are drawn as HTML.
     link=(id_col, name_col) turns name_col into a link to that team's page (id_col is not shown).
     player_link=True links player_name to that player's page (player_id is not shown).
     sort_key makes headers clickable; the sort column and direction live in the URL.
+    html_cols are trusted HTML built by this app (e.g. card icons) and are not escaped.
     """
     config = column_config or {}
     hidden = ({link[0]} if link else set()) | ({"player_id"} if player_link else set())
@@ -149,6 +167,8 @@ def table(frame: pd.DataFrame, column_config: dict | None = None, left: int = 1,
             kind, fmt, colour = kind_of(col)
             if pd.isna(value):
                 cell = ""
+            elif col in html_cols:
+                cell = str(value)
             elif kind == "progress":
                 pct = max(0.0, min(1.0, float(value)))
                 cell = (f"<div class='bar'><span style='width:{pct * 100:.0f}%;background:{colour or '#C8102E'}'>"
@@ -175,6 +195,35 @@ def url_with(**params) -> str:
     """A link to this app with the current query parameters plus the given ones."""
     merged = {k: st.query_params.get(k) for k in st.query_params} | {k: str(v) for k, v in params.items()}
     return "?" + urlencode({k: v for k, v in merged.items() if v not in (None, "")})
+
+
+def card_icons(yellow: int, red: int) -> str:
+    """Small card icons: yellow, red, or one card split yellow/red when a match had both."""
+    yellow = 0 if pd.isna(yellow) else int(yellow)
+    red = 0 if pd.isna(red) else int(red)
+    if not yellow and not red:
+        return ""
+    words = [f"{n} {colour} card{'s' if n > 1 else ''}" for n, colour in ((yellow, "yellow"), (red, "red")) if n]
+    tip = html.escape(" and ".join(words))
+    if yellow and red:
+        icon = "<span class='rcard yr'></span>"
+        extra = f"<small>{yellow}+{red}</small>" if yellow + red > 2 else ""
+    else:
+        icon = f"<span class='rcard {'y' if yellow else 'r'}'></span>"
+        n = yellow or red
+        extra = f"<small>×{n}</small>" if n > 1 else ""
+    return f"<span class='cards' title='{tip}'>{icon}{extra}</span>"
+
+
+def cards_kpi(col, yellow: int, red: int, help_text: str = "") -> None:
+    """A KPI card in the same style as st.metric, with card icons instead of a number."""
+    tip = f" title='{html.escape(help_text)}'" if help_text else ""
+    col.markdown(
+        f"<div class='kpi-cards'{tip}><div class='lbl'>Cards</div><div class='val'>"
+        f"<span><span class='rcard y'></span>{int(yellow)}</span>"
+        f"<span><span class='rcard r'></span>{int(red)}</span></div></div>",
+        unsafe_allow_html=True,
+    )
 
 
 # --------------------------------------------------------------------------- navigation
@@ -503,15 +552,25 @@ def results_tab(comp: str, gender: str, leg: str, event_id: str | None) -> None:
     else:
         m = m[m["event_id"] == event_id]
     m = m.sort_values("match_number")
-    name = teams["short_name"]
+    name = teams["short_name"].map(lambda n: html.escape(str(n)))
+    tm = data["fact_team_match"].set_index(["match_id", "team_id"])[["yellow_cards", "red_cards"]]
+
+    def with_cards(match_ids: pd.Series, team_ids: pd.Series) -> list[str]:
+        out = []
+        for mid, tid in zip(match_ids, team_ids):
+            c = tm.loc[(mid, tid)] if (mid, tid) in tm.index else None
+            out.append(name.get(tid, "") + (card_icons(c["yellow_cards"], c["red_cards"]) if c is not None else ""))
+        return out
+
     view = pd.DataFrame({
         "Match": m["match_number"],
         "Phase": m["phase"],
-        "Team A": m["team_a_id"].map(name),
+        "Team A": with_cards(m["match_id"], m["team_a_id"]),
         "Score": m["score_a"].astype(str) + " - " + m["score_b"].astype(str),
-        "Team B": m["team_b_id"].map(name),
+        "Team B": with_cards(m["match_id"], m["team_b_id"]),
     })
-    table(view, left=0)
+    table(view, left=0, html_cols=("Team A", "Team B"))
+    st.caption("Card icons show yellow and red cards; a split card means both in the same match.")
 
 
 REPO = "jeffreyrein9/hsbc_sevens_dashboard"
@@ -683,7 +742,7 @@ def kpi_cards(team_id: str, standings_row: pd.DataFrame, tournament: pd.Series |
         tm = tm[tm["event_id"] == tournament["event_id"]]
     won, lost = int((tm["result"] == "W").sum()), int((tm["result"] == "L").sum())
     pf, pa = int(tm["points_for"].sum()), int(tm["points_against"].sum())
-    k = st.columns(6)
+    k = st.columns(7)
     if tournament is None:
         if standings_row.empty:
             return
@@ -699,6 +758,7 @@ def kpi_cards(team_id: str, standings_row: pd.DataFrame, tournament: pd.Series |
     k[2].metric("Points for", pf)
     k[3].metric("Points against", pa)
     k[4].metric("Point difference", f"{pf - pa:+d}")
+    cards_kpi(k[6], tm["yellow_cards"].sum(), tm["red_cards"].sum(), "Yellow and red cards shown to the team")
 
 
 def tournament_matches(team_id: str, event_id: str) -> None:
@@ -708,11 +768,11 @@ def tournament_matches(team_id: str, event_id: str) -> None:
         pd.DataFrame({
             "Phase": tm["phase"],
             "Opponent": tm["opponent_id"].map(teams["short_name"]),
-            "Result": tm["result"],
+            "Result": tm["result"] + [card_icons(y, r) for y, r in zip(tm["yellow_cards"], tm["red_cards"])],
             "Score": tm["points_for"].astype(str) + " - " + tm["points_against"].astype(str),
             "Tries": tm["tries_for"].astype(str) + " - " + tm["tries_against"].astype(str),
         }),
-        left=2,
+        left=2, html_cols=("Result",),
     )
 
 
@@ -855,52 +915,78 @@ def player_page(player_id: str) -> None:
         st.info("No matches in a matchday squad yet.")
         return
 
-    attempts = int(log["conversions"].sum() + log["missed_conversions"].sum())
-    k = st.columns(6)
-    k[0].metric("Matches", len(log), help="Named in the matchday 12 (starter or replacement)")
-    k[1].metric("Starts", int(log["is_starter"].astype(bool).sum()))
-    k[2].metric("Points", int(log["points"].sum()))
-    k[3].metric("Tries", int(log["tries"].sum()))
-    k[4].metric("Conversions", int(log["conversions"].sum()))
-    k[5].metric("Conversion %", f"{log['conversions'].sum() / attempts:.0%}" if attempts else "N/A")
-
-    # Points per tournament, in the team's colour.
+    # Season or one tournament, like the team page; filters the KPIs and the match log.
     by_event = log.groupby(["event_id", "event_city"], as_index=False).agg(
         kickoff=("kickoff_utc", "min"), points=("points", "sum"), tries=("tries", "sum"),
         conversions=("conversions", "sum"), matches=("match_id", "count")).sort_values("kickoff")
-    by_event["label"] = by_event["points"].astype(str) + " pts · " + by_event["tries"].astype(str) + " tries"
     order = list(by_event["event_city"])
+    pick_key = f"tournament-player-{player_id}"
+    if st.session_state.get(pick_key) not in ["Season", *order]:
+        st.session_state[pick_key] = "Season"
+    st.segmented_control("Show", ["Season", *order], key=pick_key,
+                         help="Pick a tournament, or click its bar in the chart.")
+    choice = st.session_state.get(pick_key) or "Season"
+    shown = log if choice == "Season" else log[log["event_city"] == choice]
+    where = "" if choice == "Season" else f" at {choice}"
+
+    attempts = int(shown["conversions"].sum() + shown["missed_conversions"].sum())
+    k = st.columns(7)
+    k[0].metric("Matches", len(shown), help="Named in the matchday 12 (starter or replacement)")
+    k[1].metric("Starts", int(shown["is_starter"].astype(bool).sum()))
+    k[2].metric("Points", int(shown["points"].sum()))
+    k[3].metric("Tries", int(shown["tries"].sum()))
+    k[4].metric("Conversions", int(shown["conversions"].sum()))
+    k[5].metric("Conversion %", f"{shown['conversions'].sum() / attempts:.0%}" if attempts else "N/A")
+    cards_kpi(k[6], shown["yellow_cards"].sum(), shown["red_cards"].sum(), "Yellow and red cards shown to the player")
+
+    # Points per tournament, in the team's colour; the picked tournament stays bright.
+    by_event["label"] = by_event["points"].astype(str) + " pts · " + by_event["tries"].astype(str) + " tries"
+    by_event["is_picked"] = (by_event["event_city"] == choice) | (choice == "Season")
     x = alt.X("event_city:N", sort=order, title=None, axis=alt.Axis(labelAngle=0, labelFontSize=13))
     y = alt.Y("points:Q", title=None, axis=None,
               scale=alt.Scale(domain=[0, max(10, by_event["points"].max() * 1.25)]))
     event_tooltip = [alt.Tooltip("event_city:N", title="Tournament"), alt.Tooltip("matches:Q", title="Matches"),
                      alt.Tooltip("points:Q", title="Points"), alt.Tooltip("tries:Q", title="Tries"),
                      alt.Tooltip("conversions:Q", title="Conversions")]
+    bar_pick = alt.selection_point(fields=["event_city"], name="bar")
     bars = alt.Chart(by_event).mark_bar(cornerRadiusTopLeft=4, cornerRadiusTopRight=4, color=accent,
-                                        size=70).encode(
-        x=x, y=y, tooltip=event_tooltip)
+                                        size=70, cursor="pointer").encode(
+        x=x, y=y, tooltip=event_tooltip,
+        opacity=alt.condition("datum.is_picked", alt.value(1), alt.value(0.3))).add_params(bar_pick)
     labels = alt.Chart(by_event).mark_text(dy=-10, fontWeight="bold", fontSize=13, color="#111827").encode(
         x=x, y=y, text="label:N", tooltip=event_tooltip)
+    chart_key = f"player-bars-{player_id}"
+
+    def on_bar_click() -> None:
+        state = st.session_state.get(chart_key)
+        picked = (state.selection.get("bar") or []) if state else []
+        city = picked[0].get("event_city") if picked else None
+        if city:
+            st.session_state[pick_key] = city
+
     st.subheader("Points by tournament")
     st.altair_chart((bars + labels).properties(height=220).configure_view(stroke=None)
-                    .configure_axis(grid=False, domain=False, ticks=False), width="stretch")
+                    .configure_axis(grid=False, domain=False, ticks=False), width="stretch",
+                    on_select=on_bar_click, key=chart_key)
 
-    # Match log.
+    # Match log, with card icons next to the result.
     tm = data["fact_team_match"].set_index(["match_id", "team_id"])
     rows = []
-    for r in log.sort_values("kickoff_utc").itertuples():
+    for r in shown.sort_values("kickoff_utc").itertuples():
         m = tm.loc[(r.match_id, r.team_id)] if (r.match_id, r.team_id) in tm.index else None
+        result = f"{m['result']} {m['points_for']}-{m['points_against']}" if m is not None else ""
         rows.append({
             "Tournament": r.event_city, "Phase": r.phase,
             "opponent_name": teams["short_name"].get(m["opponent_id"], "") if m is not None else "",
             "opponent_id": m["opponent_id"] if m is not None else None,
-            "Result": f"{m['result']} {m['points_for']}-{m['points_against']}" if m is not None else "",
+            "Result": html.escape(result) + card_icons(r.yellow_cards, r.red_cards),
             "Role": r.squad_role, "Points": r.points, "Tries": r.tries, "Conversions": r.conversions,
         })
-    st.subheader("Match log")
-    st.caption("Click an opponent to open their page.")
+    st.subheader(f"Match log{where}")
+    st.caption("Click an opponent to open their page. Card icons next to a result are the player's "
+               "yellow or red cards in that match.")
     table(pd.DataFrame(rows), left=3, link=("opponent_id", "opponent_name"),
-          column_config={"opponent_name": "Opponent"})
+          column_config={"opponent_name": "Opponent"}, html_cols=("Result",))
 
 
 def ordinal(n: int) -> str:

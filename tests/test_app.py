@@ -87,3 +87,27 @@ def test_player_page_from_team_and_unknown():
     assert any("Match log" in h.value for h in at.subheader)
     at = run(player="nobody")
     assert at.error
+
+
+def _all_markdown(at: AppTest) -> str:
+    return " ".join(m.value for m in at.markdown)
+
+
+def test_card_icons_on_results_and_player_log():
+    # Cape Town women's: one team had two yellows and a red in the same match.
+    at = run(comp="SVNS", gender="Women's", leg="Cape Town")
+    assert "rcard yr" in _all_markdown(at)
+    # This player got 2 yellows and a red in one Cape Town match: split card plus "2+1".
+    at = run(player="0211633b-78a5-43ea-b1b1-0fca182bc447")
+    md = _all_markdown(at)
+    assert "rcard yr" in md and "<small>2+1</small>" in md
+    assert "kpi-cards" in md
+
+
+def test_player_page_tournament_filter():
+    pid = "0211633b-78a5-43ea-b1b1-0fca182bc447"
+    at = run(player=pid)
+    at.session_state[f"tournament-player-{pid}"] = "Cape Town"
+    at.run()
+    assert not at.exception, at.exception
+    assert any(h.value == "Match log at Cape Town" for h in at.subheader)
