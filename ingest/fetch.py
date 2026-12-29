@@ -92,37 +92,59 @@ def atomic_write(path: Path, data: bytes) -> None:
         raise
 
 
-# The API occasionally answers 401/403/429 for a few seconds (seen 2026-12-16 on a
-# public endpoint that needs no auth), so these are retried like 5xx errors.
+# The API sometimes answers 401/403/429 on public endpoints that need no auth.
+# These blocks can last a minute or more (2026-12-16 cleared within minutes;
+# 2026-12-29 outlasted 15s of retries, then a rerun ~5 min later passed), so
+# they get their own, much longer waits than 5xx errors.
 RETRYABLE_4XX = {401, 403, 429}
+BLOCK_WAITS = (30, 60, 120, 240, 300)  # seconds; ~12.5 minutes in total
+
+
+class _Blocked(requests.HTTPError):
+    """A 401/403/429 that is worth waiting out."""
 
 
 def http_fetcher(session: requests.Session | None = None, pause: float = 0.5,
-                 retries: int = 5) -> FetchJson:
-    """Polite JSON fetcher: one request at a time, retries with backoff on errors."""
+                 retries: int = 5, block_waits: tuple[int, ...] = BLOCK_WAITS) -> FetchJson:
+    """Polite JSON fetcher: one request at a time, retries with backoff on errors.
+
+    5xx and network errors retry up to `retries` times with 1, 2, 4... second
+    waits. 401/403/429 retry once per entry in `block_waits`.
+    """
     session = session or requests.Session()
     session.headers.update({"User-Agent": "svns-portfolio-pipeline/1.0", "Accept": "application/json"})
 
     def fetch(url: str) -> Any:
-        for attempt in range(retries):
+        attempt = blocked = 0
+        while True:
             try:
                 resp = session.get(url, timeout=60)
-                if resp.status_code >= 500 or resp.status_code in RETRYABLE_4XX:
+                if resp.status_code in RETRYABLE_4XX:
+                    raise _Blocked(f"{resp.status_code} from {url}")
+                if resp.status_code >= 500:
                     raise requests.HTTPError(f"{resp.status_code} from {url}")
                 resp.raise_for_status()
                 return resp.json()
+            except _Blocked as exc:
+                if blocked >= len(block_waits):
+                    raise
+                wait = block_waits[blocked]
+                blocked += 1
+                log.warning("API refused %s; waiting %ss before retry %s/%s (%s)",
+                            url, wait, blocked, len(block_waits), exc)
+                time.sleep(wait)
             except (requests.ConnectionError, requests.Timeout, requests.HTTPError) as exc:
-                if attempt == retries - 1 or (
+                attempt += 1
+                if attempt >= retries or (
                     isinstance(exc, requests.HTTPError) and exc.response is not None
                     and exc.response.status_code < 500
                 ):
                     raise
-                wait = 2 ** attempt
+                wait = 2 ** (attempt - 1)
                 log.warning("retrying %s in %ss (%s)", url, wait, exc)
                 time.sleep(wait)
             finally:
                 time.sleep(pause)
-        raise RuntimeError("unreachable")
 
     return fetch
 
